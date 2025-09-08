@@ -1,0 +1,722 @@
+[
+{
+  "root": {
+    "title": "미용사(네일)",
+    "children": [
+      {
+        "title": "공중위생학",
+        "children": [
+          {
+            "title": "감염병",
+            "children": [
+              {
+                "title": "발생",
+                "children": [
+                  { "title": "병원체" },
+                  { "title": "숙주" },
+                  { "title": "환경" }
+                ]
+              },
+              {
+                "title": "종류",
+                "children": [
+                  { "title": "수인성" },
+                  { "title": "호흡기계" },
+                  { "title": "매개곤충" },
+                  { "title": "기생충" }
+                ]
+              },
+              {
+                "title": "관리",
+                "children": [
+                  { "title": "타월소독" },
+                  { "title": "건강보균자" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "소독및멸균",
+            "children": [
+              {
+                "title": "방법",
+                "children": [
+                  { "title": "물리적" },
+                  { "title": "화학적" }
+                ]
+              },
+              {
+                "title": "특성",
+                "children": [
+                  { "title": "살균력" },
+                  { "title": "농도" },
+                  { "title": "구비조건" }
+                ]
+              },
+              {
+                "title": "대상별",
+                "children": [
+                  { "title": "기구" },
+                  { "title": "환경" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "보건행정",
+            "children": [
+              {
+                "title": "범위",
+                "children": [
+                  { "title": "환경위생" },
+                  { "title": "감염병관리" },
+                  { "title": "모자보건" }
+                ]
+              },
+              {
+                "title": "제도",
+                "children": [
+                  { "title": "의료보호" }
+                ]
+              },
+              {
+                "title": "인구",
+                "children": [
+                  { "title": "영아사망률" },
+                  { "title": "인구구성" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "환경위생",
+            "children": [
+              {
+                "title": "실내환경",
+                "children": [
+                  { "title": "습도" },
+                  { "title": "조명도" },
+                  { "title": "공기자정" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "피부학",
+        "children": [
+          {
+            "title": "피부구조",
+            "children": [
+              {
+                "title": "층별",
+                "children": [
+                  { "title": "표피" },
+                  { "title": "진피" },
+                  { "title": "피하조직" }
+                ]
+              },
+              {
+                "title": "세포",
+                "children": [
+                  { "title": "멜라노사이트" },
+                  { "title": "각질형성세포" },
+                  { "title": "B림프구" }
+                ]
+              },
+              {
+                "title": "기능",
+                "children": [
+                  { "title": "보호" },
+                  { "title": "영양교환" },
+                  { "title": "면역" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "피부질환",
+            "children": [
+              {
+                "title": "유형",
+                "children": [
+                  { "title": "원발진" },
+                  { "title": "바이러스성" },
+                  { "title": "진균성" },
+                  { "title": "색소침착" }
+                ]
+              },
+              {
+                "title": "원인",
+                "children": [
+                  { "title": "기계적손상" },
+                  { "title": "호르몬" }
+                ]
+              },
+              {
+                "title": "특징",
+                "children": [
+                  { "title": "다한증" },
+                  { "title": "비립종" },
+                  { "title": "노화" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "영양소",
+            "children": [
+              {
+                "title": "비타민",
+                "children": [
+                  { "title": "비타민A" },
+                  { "title": "비타민C" },
+                  { "title": "비타민D" },
+                  { "title": "비타민B2" }
+                ]
+              },
+              {
+                "title": "단백질",
+                "children": [
+                  { "title": "콜라겐" },
+                  { "title": "엘라스틴" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "피부관리",
+            "children": [
+              {
+                "title": "자외선",
+                "children": [
+                  { "title": "UV종류" },
+                  { "title": "영향" },
+                  { "title": "차단제" }
+                ]
+              },
+              {
+                "title": "건강유지",
+                "children": [
+                  { "title": "수분유지" },
+                  { "title": "각질제거" },
+                  { "title": "수면영양" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "공중위생법규",
+        "children": [
+          {
+            "title": "이미용업신고",
+            "children": [
+              {
+                "title": "변경신고",
+                "children": [
+                  { "title": "소재지" },
+                  { "title": "명칭" },
+                  { "title": "대표자" },
+                  { "title": "면적증감" }
+                ]
+              },
+              {
+                "title": "서류",
+                "children": [
+                  { "title": "면허증" },
+                  { "title": "영업시설" },
+                  { "title": "교육필증" }
+                ]
+              },
+              {
+                "title": "벌칙",
+                "children": [
+                  { "title": "미신고영업자" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "면허관리",
+            "children": [
+              {
+                "title": "발급",
+                "children": [
+                  { "title": "불가자" }
+                ]
+              },
+              {
+                "title": "정지취소",
+                "children": [
+                  { "title": "면허증반납" },
+                  { "title": "업무행위" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "위생관리",
+            "children": [
+              {
+                "title": "게시사항",
+                "children": [
+                  { "title": "신고증" },
+                  { "title": "개설자면허증" },
+                  { "title": "요금표" }
+                ]
+              },
+              {
+                "title": "시설기준",
+                "children": [
+                  { "title": "소독기" },
+                  { "title": "살균기" },
+                  { "title": "조명도" }
+                ]
+              },
+              {
+                "title": "준수사항",
+                "children": [
+                  { "title": "요금표준수" },
+                  { "title": "의료행위금지" },
+                  { "title": "면도날사용" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "위생교육",
+            "children": [
+              {
+                "title": "대상",
+                "children": [
+                  { "title": "영업자" }
+                ]
+              },
+              {
+                "title": "시간",
+                "children": [
+                  { "title": "연3시간" }
+                ]
+              },
+              {
+                "title": "과태료",
+                "children": [
+                  { "title": "미수료시" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "행정처분",
+            "children": [
+              {
+                "title": "과태료",
+                "children": [
+                  { "title": "미납징수" },
+                  { "title": "이의제기" }
+                ]
+              },
+              {
+                "title": "폐쇄명령",
+                "children": [
+                  { "title": "게시물부착" }
+                ]
+              },
+              {
+                "title": "포상",
+                "children": [
+                  { "title": "우수영업소" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "화장품학",
+        "children": [
+          {
+            "title": "화장품분류",
+            "children": [
+              {
+                "title": "요건",
+                "children": [
+                  { "title": "안전성" },
+                  { "title": "안정성" },
+                  { "title": "유효성" }
+                ]
+              },
+              {
+                "title": "목적",
+                "children": [
+                  { "title": "청결" },
+                  { "title": "미화" },
+                  { "title": "건강유지" }
+                ]
+              },
+              {
+                "title": "종류",
+                "children": [
+                  { "title": "기능성" },
+                  { "title": "모발용" },
+                  { "title": "방향" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "화장품성분",
+            "children": [
+              {
+                "title": "미백",
+                "children": [
+                  { "title": "비타민C" },
+                  { "title": "코직산" },
+                  { "title": "감초" }
+                ]
+              },
+              {
+                "title": "보습",
+                "children": [
+                  { "title": "보습제" },
+                  { "title": "라놀린" }
+                ]
+              },
+              {
+                "title": "기타",
+                "children": [
+                  { "title": "알코올" },
+                  { "title": "왁스" },
+                  { "title": "아줄렌" },
+                  { "title": "레티놀" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "화장품종류",
+            "children": [
+              {
+                "title": "기초",
+                "children": [
+                  { "title": "화장수" }
+                ]
+              },
+              {
+                "title": "메이크업",
+                "children": [
+                  { "title": "립스틱" }
+                ]
+              },
+              {
+                "title": "향수",
+                "children": [
+                  { "title": "부향률" },
+                  { "title": "구비요건" }
+                ]
+              },
+              {
+                "title": "바디",
+                "children": [
+                  { "title": "바디샴푸" },
+                  { "title": "데오도란트" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "네일개론",
+        "children": [
+          {
+            "title": "네일구조",
+            "children": [
+              {
+                "title": "부위",
+                "children": [
+                  { "title": "매트릭스" },
+                  { "title": "네일베드" },
+                  { "title": "루눌라" },
+                  { "title": "프리에지" },
+                  { "title": "하이포니키움" },
+                  { "title": "에포니키움" },
+                  { "title": "네일플레이트" }
+                ]
+              },
+              {
+                "title": "성분",
+                "children": [
+                  { "title": "케라틴" },
+                  { "title": "아미노산" },
+                  { "title": "수분" }
+                ]
+              },
+              {
+                "title": "특성",
+                "children": [
+                  { "title": "지각신경" },
+                  { "title": "각질판" },
+                  { "title": "산소공급" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "네일기능",
+            "children": [
+              {
+                "title": "보호",
+                "children": [
+                  { "title": "손끝보호" }
+                ]
+              },
+              {
+                "title": "실용",
+                "children": [
+                  { "title": "물건잡기" },
+                  { "title": "들어올리기" }
+                ]
+              },
+              {
+                "title": "미용",
+                "children": [
+                  { "title": "장식적기능" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "네일성장",
+            "children": [
+              {
+                "title": "속도",
+                "children": [
+                  { "title": "계절" },
+                  { "title": "성별" },
+                  { "title": "연령" },
+                  { "title": "손가락별" }
+                ]
+              },
+              {
+                "title": "발톱",
+                "children": [
+                  { "title": "성장속도" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "네일질환",
+            "children": [
+              {
+                "title": "종류",
+                "children": [
+                  { "title": "표피조막" },
+                  { "title": "교조증" },
+                  { "title": "조갑비대증" },
+                  { "title": "고랑파진" },
+                  { "title": "변색된" },
+                  { "title": "조갑종렬증" },
+                  { "title": "조갑박리증" },
+                  { "title": "네일몰드" }
+                ]
+              },
+              {
+                "title": "원인",
+                "children": [
+                  { "title": "푸셔손상" },
+                  { "title": "스트레스" },
+                  { "title": "파일링" }
+                ]
+              },
+              {
+                "title": "건강조건",
+                "children": [
+                  { "title": "광택" },
+                  { "title": "핑크빛" },
+                  { "title": "균일성" },
+                  { "title": "탄력성" },
+                  { "title": "수분함유" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "네일역사",
+            "children": [
+              {
+                "title": "기원",
+                "children": [
+                  { "title": "이집트" },
+                  { "title": "중국" }
+                ]
+              },
+              {
+                "title": "고대",
+                "children": [
+                  { "title": "헤나" },
+                  { "title": "연지" },
+                  { "title": "문신" },
+                  { "title": "매니큐어유래" }
+                ]
+              },
+              {
+                "title": "근현대",
+                "children": [
+                  { "title": "인조네일" },
+                  { "title": "페디큐어" },
+                  { "title": "시장성장" },
+                  { "title": "자격증" }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "title": "네일미용기술",
+        "children": [
+          {
+            "title": "매니큐어",
+            "children": [
+              {
+                "title": "시술과정",
+                "children": [
+                  { "title": "습식" },
+                  { "title": "남자" }
+                ]
+              },
+              {
+                "title": "도구",
+                "children": [
+                  { "title": "오렌지우드스틱" },
+                  { "title": "파일링" },
+                  { "title": "큐티클정리도구" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "페디큐어",
+            "children": [
+              {
+                "title": "시술과정",
+                "children": [
+                  { "title": "순서" }
+                ]
+              },
+              {
+                "title": "발톱모양",
+                "children": [
+                  { "title": "스퀘어형" }
+                ]
+              },
+              {
+                "title": "도구",
+                "children": [
+                  { "title": "콘커터" },
+                  { "title": "토우세퍼레이터" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "네일폴리시",
+            "children": [
+              {
+                "title": "종류",
+                "children": [
+                  { "title": "에나멜" },
+                  { "title": "베이스코트" },
+                  { "title": "탑코트" },
+                  { "title": "표백제" }
+                ]
+              },
+              {
+                "title": "컬러링",
+                "children": [
+                  { "title": "프렌치" },
+                  { "title": "프리월" },
+                  { "title": "슬림라인" },
+                  { "title": "그라데이션" }
+                ]
+              },
+              {
+                "title": "도포",
+                "children": [
+                  { "title": "유분제거" },
+                  { "title": "얇게바르기" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "인조네일",
+            "children": [
+              {
+                "title": "젤네일",
+                "children": [
+                  { "title": "특성" },
+                  { "title": "램프" },
+                  { "title": "경화" },
+                  { "title": "리프팅" },
+                  { "title": "히팅현상" }
+                ]
+              },
+              {
+                "title": "아크릴릭네일",
+                "children": [
+                  { "title": "재료" },
+                  { "title": "스캅춰" },
+                  { "title": "핀칭" },
+                  { "title": "네일폼" },
+                  { "title": "제거" }
+                ]
+              },
+              {
+                "title": "네일팁",
+                "children": [
+                  { "title": "재질" },
+                  { "title": "접착" },
+                  { "title": "선택" },
+                  { "title": "오버레이" }
+                ]
+              }
+            ]
+          },
+          {
+            "title": "고객관리",
+            "children": [
+              {
+                "title": "응대",
+                "children": [
+                  { "title": "미용인의자세" },
+                  { "title": "작업시응대" },
+                  { "title": "불만족대처" }
+                ]
+              },
+              {
+                "title": "위생안전",
+                "children": [
+                  { "title": "화학물질보호" },
+                  { "title": "감염예방" }
+                ]
+              },
+              {
+                "title": "정보관리",
+                "children": [
+                  { "title": "고객카드" }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
+]

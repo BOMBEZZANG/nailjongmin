@@ -1,0 +1,5329 @@
+[
+    {
+        "rowid": 273,
+        "term": "1회용 면도날 사용 규정",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_273.mp3",
+        "definition": "위생 관리를 위해 1회용 면도날은 손님 1인에 한하여 사용해야 하는 규정입니다."
+    },
+    {
+        "rowid": 444,
+        "term": "AHA (알파-하이드록시산)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_444.mp3",
+        "definition": "각질 제거 기능을 가지며, 글리콜산은 사탕수수에서 추출되어 침투력이 좋은 종류입니다."
+    },
+    {
+        "rowid": 27,
+        "term": "BCG",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_27.mp3",
+        "definition": "결핵예방접종으로 사용되는 백신입니다."
+    },
+    {
+        "rowid": 114,
+        "term": "B림프구",
+        "category": "피부학",
+        "filename": "dictionary_audio_114.mp3",
+        "definition": "면역글로불린이라고 불리는 항체를 생성합니다."
+    },
+    {
+        "rowid": 417,
+        "term": "B림프구",
+        "category": "화장품학",
+        "filename": "dictionary_audio_417.mp3",
+        "definition": "면역글로불린이라고 불리는 항체를 생성하는 세포입니다."
+    },
+    {
+        "rowid": 64,
+        "term": "B형 간염 예방접종",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_64.mp3",
+        "definition": "출생 후 아기에게 가장 먼저 실시하게 되는 예방접종입니다."
+    },
+    {
+        "rowid": 468,
+        "term": "DHA (디하이드록시아세톤)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_468.mp3",
+        "definition": "기능성 화장품 원료로 언급되지만, 자외선 차단 기능과는 관련이 없는 것으로 제시됩니다."
+    },
+    {
+        "rowid": 448,
+        "term": "SPF (자외선 차단 지수)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_448.mp3",
+        "definition": "UV-B 방어 효과를 나타내는 지수로, 자외선 차단제를 바른 피부와 바르지 않은 피부에서 최소 홍반이 발생하는 데 필요한 자외선 양의 비율을 의미합니다."
+    },
+    {
+        "rowid": 364,
+        "term": "UV 젤",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_364.mp3",
+        "definition": "자외선 램프 기기에 조사해야만 경화되는 네일 재료입니다. 투명도와 광택이 뛰어나며, 아크릴릭에 비해 강한 냄새가 적고 광택이 오래 지속됩니다. 네일 리무버로 제거되지 않습니다."
+    },
+    {
+        "rowid": 549,
+        "term": "UV 젤",
+        "category": "화장품학",
+        "filename": "dictionary_audio_549.mp3",
+        "definition": "아크릴릭에 비해 강한 냄새가 없고 광택이 오래 지속됩니다. 하드 젤과 소프트 젤로 구분되며, 특수한 빛(자외선)에 노출시켜 경화됩니다."
+    },
+    {
+        "rowid": 609,
+        "term": "UV 젤 리프팅 (UV Gel Lifting)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_609.mp3",
+        "definition": "네일의 유수분기를 제거하지 않거나, 젤을 프리 에지까지 시술하지 않거나, 큐어링 시간을 잘 지키지 않을 때 발생할 수 있는 현상입니다."
+    },
+    {
+        "rowid": 366,
+        "term": "UV 젤 리프팅 원인",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_366.mp3",
+        "definition": "네일의 유·수분기를 제거하지 않거나, 젤을 프리엣지까지 시술하지 않거나, 큐어링 시간을 잘 지키지 않았을 경우 UV 젤 리프팅이 발생할 수 있습니다."
+    },
+    {
+        "rowid": 759,
+        "term": "UV 젤 스컬프쳐 보수 (UV Gel Sculpture Repair)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_759.mp3",
+        "definition": "UV젤과 자연네일의 경계 부분을 파일링하며, 파일링 시 너무 부드럽지 않은 파일을 사용하고, 거친 네일 표면 위에 UV젤 탑코트를 바릅니다. 투웨이 젤을 이용하여 두께를 만드는 것은 적절하지 않습니다."
+    },
+    {
+        "rowid": 453,
+        "term": "UV-B (자외선)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_453.mp3",
+        "definition": "일광화상의 주된 원인이 되는 자외선으로, 290~320nm 범위의 파장을 가집니다."
+    },
+    {
+        "rowid": 174,
+        "term": "UV-C",
+        "category": "피부학",
+        "filename": "dictionary_audio_174.mp3",
+        "definition": "태양광선 중 파장이 가장 짧습니다."
+    },
+    {
+        "rowid": 703,
+        "term": "UV-젤 네일 (UV-Gel Nail)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_703.mp3",
+        "definition": "끈끈한 점성을 가지고 있으며, 파우더와 믹스되었을 때 단단해지지는 않지만 투명도와 광택이 뛰어나며, 네일 리무버로 제거되지 않습니다."
+    },
+    {
+        "rowid": 669,
+        "term": "UV젤 (UV Gel)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_669.mp3",
+        "definition": "**자외선 램프 기기에 조사해야만 경화되는 네일 재료입니다.**"
+    },
+    {
+        "rowid": 651,
+        "term": "UV젤 네일 시술 (UV Gel Nail Application)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_651.mp3",
+        "definition": "네일의 유수분기를 제거하고, 젤을 프리 에지까지 시술하며, 큐어링 시간을 잘 지켜야 리프팅을 방지할 수 있습니다."
+    },
+    {
+        "rowid": 627,
+        "term": "UV젤 특징 (UV Gel characteristics)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_627.mp3",
+        "definition": "**아크릴릭에 비해 강한 냄새가 없고, 일반 네일 폴리시에 비해 광택이 오래 지속되며, 올리고머 형태의 분자구조를 가지고 있습니다.** 젤 농도에 따라 묽기가 다르며, 특수한 빛(자외선)에 노출시켜 경화시킵니다."
+    },
+    {
+        "rowid": 84,
+        "term": "가위 소독 후 처리",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_84.mp3",
+        "definition": "소독 후 수분을 잘 닦아내고, 수분 제거 후 엷게 기름칠을 하며, 자외선 소독기에 넣어 보관하는 것이 좋습니다. 소독 후 탄산나트륨을 발라두는 것은 적합하지 않습니다."
+    },
+    {
+        "rowid": 87,
+        "term": "간헐멸균법",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_87.mp3",
+        "definition": "100℃에서 30분간 가열하는 처리를 24시간마다 3회 반복하는 멸균법입니다."
+    },
+    {
+        "rowid": 303,
+        "term": "간헐멸균법",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_303.mp3",
+        "definition": "100℃에서 30분간 가열하는 처리를 24시간마다 3회 반복하여 미생물과 아포를 단계적으로 사멸시키는 멸균법입니다."
+    },
+    {
+        "rowid": 101,
+        "term": "감염병",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_101.mp3",
+        "definition": "폴리오, 풍진, 성병 등이 감염병에 속합니다. 당뇨병은 감염병이 아닙니다."
+    },
+    {
+        "rowid": 283,
+        "term": "감염병 관리",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_283.mp3",
+        "definition": "감염병의 발생을 예방하고 확산을 방지하기 위한 모든 활동을 말하며, 건강보균자를 가장 중요하게 취급해야 할 대상자로 봅니다."
+    },
+    {
+        "rowid": 17,
+        "term": "감염병 유행의 3대 요소",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_17.mp3",
+        "definition": "병원체, 숙주, 환경입니다."
+    },
+    {
+        "rowid": 288,
+        "term": "감염병 유행의 3대 요소",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_288.mp3",
+        "definition": "감염병 유행에 필수적인 세 가지 요소는 병원체, 숙주, 그리고 환경입니다."
+    },
+    {
+        "rowid": 15,
+        "term": "개달전염",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_15.mp3",
+        "definition": "매개체를 통해 간접적으로 전파되는 감염병으로 의복, 책상, 장난감 등이 매개체가 될 수 있습니다. 식품은 개달전염과 무관합니다."
+    },
+    {
+        "rowid": 266,
+        "term": "개선명령",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_266.mp3",
+        "definition": "시설 및 설비 기준 위반 또는 위생관리 의무 위반 등 법규 위반사항이 있을 때, 해당 영업자에게 문제점을 개선하도록 지시하는 행정처분입니다."
+    },
+    {
+        "rowid": 93,
+        "term": "개선명령 (공중위생관리법)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_93.mp3",
+        "definition": "공중위생영업의 종류별 시설 및 설비기준을 위반한 공중위생영업자, 위생관리의무 등을 위반한 공중위생영업자, 위생관리의무를 위반한 공중위생시설의 소유자 등에게 내릴 수 있습니다. 공중위생영업자의 지위를 승계한 자로서 이에 관한 신고를 하지 아니한 자는 개선명령 대상이 아닙니다."
+    },
+    {
+        "rowid": 1,
+        "term": "건강보균자",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_1.mp3",
+        "definition": "감염병 관리상 가장 중요하게 취급해야 할 대상자입니다. 증상은 없지만 감염원을 보유하고 전파할 수 있는 사람입니다."
+    },
+    {
+        "rowid": 621,
+        "term": "건강한 네일 (Healthy Nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_621.mp3",
+        "definition": "**매끄럽고 광택이 나며 반투명한 핑크빛을 띠고, 모양이 고르고 표면이 균일하며, 탄력이 있고 단단합니다.** 약 12~18%의 수분을 함유하고 네일 베드에 단단히 부착되어 있어야 합니다."
+    },
+    {
+        "rowid": 126,
+        "term": "건강한 손톱의 특성",
+        "category": "피부학",
+        "filename": "dictionary_audio_126.mp3",
+        "definition": "매끄럽고 광택이 나며 반투명한 핑크빛을 띠고, 모양이 고르며 표면이 균일하고, 탄력이 있고 단단합니다. 약 12~18%의 수분을 함유하며, 네일 베드에 단단히 부착되어 있고, 유연성과 강도가 있어야 합니다."
+    },
+    {
+        "rowid": 385,
+        "term": "건강한 손톱의 특성",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_385.mp3",
+        "definition": "매끄럽고 광택이 나며 반투명한 핑크빛을 띠고, 약 12~18%의 수분을 함유하고 있습니다. 모양이 고르고 표면이 균일하며 탄력이 있고 단단해야 합니다."
+    },
+    {
+        "rowid": 493,
+        "term": "건강한 피부 유지",
+        "category": "화장품학",
+        "filename": "dictionary_audio_493.mp3",
+        "definition": "적당한 수분 유지, 두꺼운 각질층 제거, 충분한 수면과 영양 공급을 통해 이루어집니다."
+    },
+    {
+        "rowid": 149,
+        "term": "건강한 피부 유지 방법",
+        "category": "피부학",
+        "filename": "dictionary_audio_149.mp3",
+        "definition": "적당한 수분 유지, 두꺼운 각질층 제거, 충분한 수면과 영양 공급이 필요합니다."
+    },
+    {
+        "rowid": 45,
+        "term": "검역",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_45.mp3",
+        "definition": "감염병의 전파를 막기 위한 조치입니다."
+    },
+    {
+        "rowid": 284,
+        "term": "검역",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_284.mp3",
+        "definition": "감염병의 국내 유입이나 국외 확산을 막기 위해 사람, 물건, 운송수단 등을 조사하고 통제하는 공중보건 조치입니다."
+    },
+    {
+        "rowid": 574,
+        "term": "경단백질",
+        "category": "화장품학",
+        "filename": "dictionary_audio_574.mp3",
+        "definition": "손톱을 구성하는 주된 단백질인 케라틴을 포함하는 단백질 종류입니다."
+    },
+    {
+        "rowid": 180,
+        "term": "계란껍질 네일 (Onychomalacia)",
+        "category": "피부학",
+        "filename": "dictionary_audio_180.mp3",
+        "definition": "부드럽고 가늘고 하얗게 되어 네일 끝이 굴곡진 상태의 증상으로, 질병, 다이어트, 신경성 등에서 기인될 수 있는 네일 병변입니다."
+    },
+    {
+        "rowid": 629,
+        "term": "계란껍질 네일 (Onychomalacia)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_629.mp3",
+        "definition": "손톱이 부드럽고 가늘며 하얗게 되어 네일 끝이 굴곡진 상태의 증상으로 질병, 다이어트, 신경성 등에서 기인합니다."
+    },
+    {
+        "rowid": 476,
+        "term": "계면활성제",
+        "category": "화장품학",
+        "filename": "dictionary_audio_476.mp3",
+        "definition": "비이온성 계면활성제는 피부에 대한 안전성이 높고 유화력이 우수하여 에멀전의 유화제로 사용됩니다."
+    },
+    {
+        "rowid": 687,
+        "term": "고객 관리 카드 (Customer management card)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_687.mp3",
+        "definition": "손발의 질병 및 이상증상, 시술시 주의사항, 고객이 원하는 서비스의 종류 및 시술내용 등을 기록해야 합니다. 고객의 학력여부 및 가족사항, 은행 계좌정보와 월수입 등은 기재하지 않아도 됩니다."
+    },
+    {
+        "rowid": 672,
+        "term": "고객의 네일상태 파악 (Assessing customer's nail condition)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_672.mp3",
+        "definition": "네일 미용인이 고객을 응대할 때 중요한 자세 중 하나입니다."
+    },
+    {
+        "rowid": 185,
+        "term": "고랑 파진 네일",
+        "category": "피부학",
+        "filename": "dictionary_audio_185.mp3",
+        "definition": "아연 결핍, 과도한 푸셔링, 순환계 이상 등으로 인해 나타나는 손톱 병변입니다."
+    },
+    {
+        "rowid": 47,
+        "term": "고압증기멸균법",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_47.mp3",
+        "definition": "완전 멸균을 위한 가장 빠르고 효과적인 방법이며, 아포(포자)까지도 사멸시킬 수 있습니다."
+    },
+    {
+        "rowid": 302,
+        "term": "고압증기멸균법",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_302.mp3",
+        "definition": "아포(포자)까지도 사멸시킬 수 있는 가장 빠르고 효과적인 완전 멸균 방법으로, 높은 압력과 증기를 이용합니다."
+    },
+    {
+        "rowid": 526,
+        "term": "고압증기멸균법",
+        "category": "화장품학",
+        "filename": "dictionary_audio_526.mp3",
+        "definition": "아포(포자)까지 사멸시킬 수 있는 가장 빠르고 효과적인 완전 멸균 방법입니다."
+    },
+    {
+        "rowid": 144,
+        "term": "골격근",
+        "category": "피부학",
+        "filename": "dictionary_audio_144.mp3",
+        "definition": "횡문근, 수의근이라고도 하며, 대부분이 골격에 부착되어 있습니다."
+    },
+    {
+        "rowid": 517,
+        "term": "골격근",
+        "category": "화장품학",
+        "filename": "dictionary_audio_517.mp3",
+        "definition": "인체의 약 60%를 차지하며, 횡문근 또는 수의근이라고도 불리고 대부분 골격에 부착되어 있습니다."
+    },
+    {
+        "rowid": 292,
+        "term": "공기 중 비말전염",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_292.mp3",
+        "definition": "감염된 사람이 기침, 재채기 등을 할 때 발생하는 작은 침방울(비말)이 공기 중에 떠다니다가 다른 사람에게 감염을 일으키는 방식입니다. 인플루엔자가 대표적인 예시입니다."
+    },
+    {
+        "rowid": 7,
+        "term": "공기의 자정작용",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_7.mp3",
+        "definition": "공기 자체의 희석작용, 산소·오존·과산화수소 등에 의한 산화작용, 태양광선 중 자외선에 의한 살균작용 등이 포함됩니다."
+    },
+    {
+        "rowid": 322,
+        "term": "공적부조",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_322.mp3",
+        "definition": "사회보장 제도의 일환으로, 생활이 어려운 사람들에게 최저 생활을 보장하기 위해 국가나 지방자치단체가 제공하는 지원을 의미합니다."
+    },
+    {
+        "rowid": 13,
+        "term": "공중보건학 (보건 관리)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_13.mp3",
+        "definition": "공중보건학의 보건 관리 분야에는 보건 통계, 사회 보장 제도, 보건 행정이 속하며, 산업 보건은 속하지 않습니다."
+    },
+    {
+        "rowid": 262,
+        "term": "공중위생감시원",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_262.mp3",
+        "definition": "공중위생영업소의 위생 관리 및 법규 준수 여부를 확인하고 지도하는 업무를 수행하는 공무원입니다."
+    },
+    {
+        "rowid": 263,
+        "term": "공중위생감시원 업무",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_263.mp3",
+        "definition": "영업 신고 시 시설 및 설비 확인, 영업자 준수사항 이행 여부 확인, 위생 지도 및 개선 명령 이행 여부 확인 등의 업무를 포함합니다. 세금 납부 관련 업무는 해당하지 않습니다."
+    },
+    {
+        "rowid": 215,
+        "term": "공중위생관리법",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_215.mp3",
+        "definition": "공중위생영업의 위생 관리 및 공중의 위생에 영향을 미치는 사항을 규율하여 위생 수준을 향상시키고 국민의 건강 증진에 이바지함을 목적으로 하는 법률입니다."
+    },
+    {
+        "rowid": 55,
+        "term": "공중위생업자 위생교육 시간",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_55.mp3",
+        "definition": "공중위생업자가 매년 받아야 하는 위생교육 시간은 3시간입니다."
+    },
+    {
+        "rowid": 340,
+        "term": "공중위생업자 처벌 권한",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_340.mp3",
+        "definition": "풍속 관련 법령 등 다른 법령에 의하여 관계 행정기관의 장의 요청이 있을 때 공중위생영업자를 처벌할 수 있는 자는 시장·군수·구청장입니다."
+    },
+    {
+        "rowid": 89,
+        "term": "공중위생영업",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_89.mp3",
+        "definition": "다수인을 대상으로 위생관리서비스를 제공하는 영업으로서 숙박업, 목욕장업, 이용업, 미용업, 세탁업, 위생관리용역업을 말합니다."
+    },
+    {
+        "rowid": 216,
+        "term": "공중위생영업",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_216.mp3",
+        "definition": "다수인을 대상으로 위생관리 서비스를 제공하는 영업을 의미하며, 숙박업, 목욕장업, 이용업, 미용업, 세탁업, 위생관리용역업 등이 이에 속합니다."
+    },
+    {
+        "rowid": 73,
+        "term": "공중위생영업 승계",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_73.mp3",
+        "definition": "공중위생영업자가 양도하거나 사망한 때, 법인의 합병이 있는 때에는 양수인·상속인 또는 합병 후 법인이 영업자의 지위를 승계합니다. 이용업 또는 미용업의 경우 면허를 소지한 자에 한하여 승계할 수 있습니다. 경매 등 특정 절차를 통해 시설 및 설비 전부를 인수한 자도 지위를 승계합니다."
+    },
+    {
+        "rowid": 241,
+        "term": "공중위생영업 승계 신고",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_241.mp3",
+        "definition": "공중위생영업자의 지위를 승계한 자는 관련 법령에 따라 신고해야 하며, 보건복지부장관에게 신고하는 것이 아닙니다."
+    },
+    {
+        "rowid": 240,
+        "term": "공중위생영업 승계 조건",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_240.mp3",
+        "definition": "이용업 또는 미용업의 경우 면허를 소지한 자에 한하여 공중위생영업자의 지위를 승계할 수 있습니다."
+    },
+    {
+        "rowid": 239,
+        "term": "공중위생영업의 승계",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_239.mp3",
+        "definition": "영업의 양도, 영업자의 사망, 법인의 합병 등으로 인해 공중위생영업자의 지위가 다른 사람에게 넘어가는 것을 의미합니다."
+    },
+    {
+        "rowid": 217,
+        "term": "공중위생영업자",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_217.mp3",
+        "definition": "공중위생영업을 운영하는 사람으로, 공중위생관리법에 따른 다양한 의무와 규제를 준수해야 합니다 [다수 출처]."
+    },
+    {
+        "rowid": 70,
+        "term": "공중위생영업자 처벌 권한",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_70.mp3",
+        "definition": "풍속 관련 법령 등 다른 법령에 의하여 관계 행정기관의 장의 요청이 있을 때 공중위생영업자를 처벌할 수 있는 자는 시장·군수·구청장입니다."
+    },
+    {
+        "rowid": 332,
+        "term": "과산화수소 (H2O2) 수용액",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_332.mp3",
+        "definition": "피부 상처 소독에 사용되는 소독제로, 적정 농도는 2.5 ~ 3.5%입니다."
+    },
+    {
+        "rowid": 534,
+        "term": "과산화수소 (H2O2) 수용액",
+        "category": "화장품학",
+        "filename": "dictionary_audio_534.mp3",
+        "definition": "소독용으로 2.5~3.5% 농도가 적당합니다."
+    },
+    {
+        "rowid": 108,
+        "term": "과산화수소 (소독용 농도)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_108.mp3",
+        "definition": "소독용 과산화수소(H2O2) 수용액의 적당한 농도는 2.5 ~ 3.5%입니다."
+    },
+    {
+        "rowid": 184,
+        "term": "과잉성장으로 두꺼운 네일",
+        "category": "피부학",
+        "filename": "dictionary_audio_184.mp3",
+        "definition": "유전, 질병, 감염 등이 원인이 되어 나타나는 손톱 병변입니다."
+    },
+    {
+        "rowid": 261,
+        "term": "과징금",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_261.mp3",
+        "definition": "행정청이 법규 위반으로 인해 부과하는 금전적 제재로, 기한 내에 납부하지 않으면 지방세외 수입금의 징수 등에 관한 법률에 따라 징수됩니다."
+    },
+    {
+        "rowid": 260,
+        "term": "과태료 대상 금액 (200만원 초과 가능 사례)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_260.mp3",
+        "definition": "관계 공무원의 출입·검사·기타 조치를 거부·방해 또는 기피한 자는 처분기준이 200만 원 이하의 과태료 대상이 아닙니다."
+    },
+    {
+        "rowid": 258,
+        "term": "과태료 미납 시 징수 방법",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_258.mp3",
+        "definition": "기한 내에 과태료를 납부하지 않을 경우, 지방세 체납 처분의 예에 따라 징수됩니다."
+    },
+    {
+        "rowid": 255,
+        "term": "과태료 부과",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_255.mp3",
+        "definition": "법규 위반 시 부과되는 행정상 제재금으로, 시장·군수·구청장이 부과·징수합니다."
+    },
+    {
+        "rowid": 74,
+        "term": "과태료 부과 (기준)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_74.mp3",
+        "definition": "미신고 영업, 위생교육 미수료, 위생관리 의무 위반 등은 2백만 원 이하의 과태료 부과 대상입니다. 관계 공무원의 출입·검사·기타 조치를 거부·방해 또는 기피한 자는 2백만 원 이하의 과태료 부과 대상이 아닙니다."
+    },
+    {
+        "rowid": 259,
+        "term": "과태료 부과 대상 (예외)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_259.mp3",
+        "definition": "무신고 영업자와 보건복지부령이 정하는 중요사항을 변경하고도 변경 신고를 하지 아니한 자는 과태료 부과 대상이 아닙니다."
+    },
+    {
+        "rowid": 57,
+        "term": "과태료 부과·징수 절차",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_57.mp3",
+        "definition": "시장·군수·구청장이 부과·징수하며, 과태료 처분의 고지를 받은 날부터 30일 이내에 이의를 제기할 수 있습니다. 기간 내 이의가 없이 과태료를 납부하지 아니한 때에는 지방세 체납 처분의 예에 따릅니다."
+    },
+    {
+        "rowid": 256,
+        "term": "과태료 징수",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_256.mp3",
+        "definition": "부과된 과태료를 납부받는 절차를 말하며, 기한 내 미납 시 지방세외 수입금 징수 법률에 따라 징수될 수 있습니다."
+    },
+    {
+        "rowid": 257,
+        "term": "과태료 처분 이의 제기",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_257.mp3",
+        "definition": "과태료 처분에 불복하는 경우, 처분 고지일로부터 30일 이내에 처분권자에게 이의를 제기할 수 있는 권리입니다."
+    },
+    {
+        "rowid": 38,
+        "term": "과태료 처분 이의 제기 기간",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_38.mp3",
+        "definition": "과태료 처분에 불복이 있는 자는 그 처분의 고지를 받은 날부터 30일 이내에 처분권자에게 이의를 제기할 수 있습니다."
+    },
+    {
+        "rowid": 279,
+        "term": "관계 공무원 출입⋅검사 거부 금지",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_279.mp3",
+        "definition": "공중위생영업자는 위생 관련 관계 공무원의 정당한 출입·검사 및 기타 조치를 거부·방해 또는 기피해서는 안 됩니다."
+    },
+    {
+        "rowid": 504,
+        "term": "광노화 (Photoaging)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_504.mp3",
+        "definition": "자외선에 장기간 노출되어 발생하는 피부의 조기 노화 현상입니다."
+    },
+    {
+        "rowid": 381,
+        "term": "교조증 (Onychophagy)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_381.mp3",
+        "definition": "손톱을 심하게 물어뜯는 습관으로 인해 손톱이 자라지 못하는 증상으로, 인조 손톱 관리나 매니큐어를 통해 습관을 교정할 수 있습니다."
+    },
+    {
+        "rowid": 172,
+        "term": "교조증 (오니코파지)",
+        "category": "피부학",
+        "filename": "dictionary_audio_172.mp3",
+        "definition": "손톱을 심하게 물어뜯을 경우 발생하는 질환으로, 인조 손톱을 붙여서 교정할 수 있습니다."
+    },
+    {
+        "rowid": 542,
+        "term": "교조증 (오니코파지)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_542.mp3",
+        "definition": "손톱을 심하게 물어뜯어 손톱이 자라지 못하는 증상으로, 인조손톱 부착 등으로 교정할 수 있습니다."
+    },
+    {
+        "rowid": 585,
+        "term": "교조증 (오니코파지, Onychophagy)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_585.mp3",
+        "definition": "손톱을 심하게 물어뜯을 경우 발생하는 증상으로, 인조손톱을 붙여서 교정할 수 있습니다."
+    },
+    {
+        "rowid": 145,
+        "term": "구루병",
+        "category": "피부학",
+        "filename": "dictionary_audio_145.mp3",
+        "definition": "성장기 어린이의 대사성 질환으로, 비타민 D 결핍 시 뼈 발육에 변형을 일으키는 질환입니다."
+    },
+    {
+        "rowid": 135,
+        "term": "구진",
+        "category": "피부학",
+        "filename": "dictionary_audio_135.mp3",
+        "definition": "원발진에 해당하는 피부 변화의 한 종류입니다."
+    },
+    {
+        "rowid": 28,
+        "term": "국가 건강수준 지표 (WHO)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_28.mp3",
+        "definition": "세계보건기구에서 제시한 한 나라의 건강수준을 다른 국가들과 비교할 수 있는 지표는 비례사망지수, 조사망율, 평균수명입니다."
+    },
+    {
+        "rowid": 211,
+        "term": "굴근 (Flexor muscle)",
+        "category": "피부학",
+        "filename": "dictionary_audio_211.mp3",
+        "definition": "손목을 굽히고 손가락을 구부리는데 작용하는 근육입니다."
+    },
+    {
+        "rowid": 560,
+        "term": "그라데이션 기법",
+        "category": "화장품학",
+        "filename": "dictionary_audio_560.mp3",
+        "definition": "색상 사용의 제한 없이 스폰지 등을 사용하여 자연스럽게 색상을 연결하는 컬러링 기법으로 UV 젤에도 활용 가능합니다."
+    },
+    {
+        "rowid": 590,
+        "term": "그라데이션 기법 (Gradation technique)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_590.mp3",
+        "definition": "스폰지를 사용하여 시술할 수 있으며, UV 젤 적용 시에도 활용 가능합니다."
+    },
+    {
+        "rowid": 659,
+        "term": "그릿 숫자 (Grit number)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_659.mp3",
+        "definition": "**파일의 거칠기 정도를 구분하는 기준입니다.**"
+    },
+    {
+        "rowid": 19,
+        "term": "금속제품 기구 소독",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_19.mp3",
+        "definition": "알코올, 역성비누, 크레졸수가 적합하며, 승홍수는 금속제품 기구 소독에 가장 적합하지 않습니다."
+    },
+    {
+        "rowid": 335,
+        "term": "금속제품 기구 소독 부적합",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_335.mp3",
+        "definition": "승홍수는 금속제품의 기구 소독에 가장 적합하지 않은 소독제입니다."
+    },
+    {
+        "rowid": 153,
+        "term": "기계적 손상에 의한 피부 질환",
+        "category": "피부학",
+        "filename": "dictionary_audio_153.mp3",
+        "definition": "굳은살, 티눈, 욕창 등이 기계적 손상에 의해 발생하는 피부 질환입니다."
+    },
+    {
+        "rowid": 496,
+        "term": "기계적 손상에 의한 피부질환",
+        "category": "화장품학",
+        "filename": "dictionary_audio_496.mp3",
+        "definition": "굳은살, 티눈, 욕창 등이 기계적인 압력이나 마찰에 의해 발생하는 피부 질환입니다."
+    },
+    {
+        "rowid": 436,
+        "term": "기능성 화장품",
+        "category": "화장품학",
+        "filename": "dictionary_audio_436.mp3",
+        "definition": "미백, 주름 개선, 자외선으로부터 피부 보호 등 특정 기능에 도움을 주는 화장품입니다."
+    },
+    {
+        "rowid": 433,
+        "term": "기미",
+        "category": "화장품학",
+        "filename": "dictionary_audio_433.mp3",
+        "definition": "유전적 요인, 임신, 갱년기 장애 등에 의해 발생할 수 있는 피부의 색소 침착 현상입니다."
+    },
+    {
+        "rowid": 137,
+        "term": "기미의 생성 유발 요인",
+        "category": "피부학",
+        "filename": "dictionary_audio_137.mp3",
+        "definition": "유전적 요인, 임신, 갱년기 장애 등이 기미를 유발할 수 있습니다."
+    },
+    {
+        "rowid": 196,
+        "term": "기미의 유형",
+        "category": "피부학",
+        "filename": "dictionary_audio_196.mp3",
+        "definition": "표피형 기미, 진피형 기미, 혼합형 기미 등이 있습니다."
+    },
+    {
+        "rowid": 511,
+        "term": "기미의 유형",
+        "category": "화장품학",
+        "filename": "dictionary_audio_511.mp3",
+        "definition": "표피형, 진피형, 혼합형으로 분류되는 기미의 종류입니다."
+    },
+    {
+        "rowid": 473,
+        "term": "기초화장품",
+        "category": "화장품학",
+        "filename": "dictionary_audio_473.mp3",
+        "definition": "피부 세정, 피부 정돈, 피부 보호 등의 기능을 하는 화장품입니다."
+    },
+    {
+        "rowid": 198,
+        "term": "기초화장품 기능",
+        "category": "피부학",
+        "filename": "dictionary_audio_198.mp3",
+        "definition": "피부 세정, 피부 정돈, 피부 보호 등이 기초화장품의 기능입니다."
+    },
+    {
+        "rowid": 665,
+        "term": "남성 매니큐어 손톱 모양 (Male manicure nail shape)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_665.mp3",
+        "definition": "**둥근형이 가장 적합합니다.**"
+    },
+    {
+        "rowid": 593,
+        "term": "내로우 팁 (Narrow tip)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_593.mp3",
+        "definition": "넓적한 손톱에 적용하여 손톱을 좁아 보이게 하는 네일 팁입니다."
+    },
+    {
+        "rowid": 760,
+        "term": "내추럴 프렌치 스컬프처 (Natural French Sculpture)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_760.mp3",
+        "definition": "자연스러운 스마일라인을 형성하며, 네일 프리에지가 내추럴 파우더로 조형됩니다. 네일 바디 전체가 내추럴 파우더로 오버레이 되는 것은 적절하지 않습니다. 네일 베드는 핑크 파우더 또는 클리어 파우더로 작업합니다."
+    },
+    {
+        "rowid": 378,
+        "term": "넓적한 손톱의 네일 팁 적용",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_378.mp3",
+        "definition": "넓적한 손톱에는 끝이 좁아지는 내로우 팁을 적용하는 것이 적합합니다."
+    },
+    {
+        "rowid": 182,
+        "term": "네일 관리 역사",
+        "category": "피부학",
+        "filename": "dictionary_audio_182.mp3",
+        "definition": "최초의 네일 관리는 기원전 3,000년경 이집트와 중국 상류층에서 시작되었으며, 고대 이집트에서는 헤나를 사용하여 빨간색과 오렌지색을 추출했고, 네일 관리는 지금까지 5,000년에 걸쳐 변화되어 왔습니다. 1930년대 인조 네일 개발, 1950년대 패디큐어 등장, 1990년대 네일 시장 급성장 등이 있습니다."
+    },
+    {
+        "rowid": 756,
+        "term": "네일 기기 위생 관리 (Nail equipment hygiene management)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_756.mp3",
+        "definition": "타월은 1회 사용 후 세탁·소독하며, 소독 및 세제용 화학제품은 서늘한 곳에 밀폐 보관합니다. 큐티클 니퍼 및 네일 푸셔는 자외선 소독기에 소독할 수 있습니다. 모든 도구는 70% 알코올을 이용하여 20분 동안 담근 후 건조시켜 사용합니다."
+    },
+    {
+        "rowid": 158,
+        "term": "네일 루트 (조근)",
+        "category": "피부학",
+        "filename": "dictionary_audio_158.mp3",
+        "definition": "손톱이 자라나기 시작하는 곳입니다."
+    },
+    {
+        "rowid": 752,
+        "term": "네일 매트릭스 가로 길이 (Nail matrix horizontal length)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_752.mp3",
+        "definition": "네일 베드의 길이를 결정한다는 설명은 사실과 다릅니다."
+    },
+    {
+        "rowid": 751,
+        "term": "네일 매트릭스 세로 길이 (Nail matrix vertical length)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_751.mp3",
+        "definition": "네일 플레이트의 두께를 결정합니다."
+    },
+    {
+        "rowid": 141,
+        "term": "네일 몰드",
+        "category": "피부학",
+        "filename": "dictionary_audio_141.mp3",
+        "definition": "습기, 열, 공기에 의해 균이 번식되어 발생하며, 이때 몰드가 발생한 수분 함유율은 23%~25%입니다."
+    },
+    {
+        "rowid": 489,
+        "term": "네일 몰드",
+        "category": "화장품학",
+        "filename": "dictionary_audio_489.mp3",
+        "definition": "습기, 열, 공기에 의해 균이 번식되어 발생하는 표피성 진균증의 일종으로, 발생 시 수분 함유율이 23~25%입니다."
+    },
+    {
+        "rowid": 598,
+        "term": "네일 몰드 (Nail mold)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_598.mp3",
+        "definition": "습기, 열, 공기에 의해 균이 번식되어 발생하며, 이때 몰드가 발생한 수분 함유율은 **23%~25%**입니다."
+    },
+    {
+        "rowid": 698,
+        "term": "네일 미용 역사 (Nail Beauty History)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_698.mp3",
+        "definition": "최초의 미용네일은 기원전 3,000년경에 이집트와 중국의 상류층에서 시작되었습니다. 고대 이집트에서는 헤나라는 관목에서 빨간색과 오렌지색을 추출하였고, 남자들도 네일관리를 했습니다. 네일관리는 지금까지 5,000년에 걸쳐 변화되어 왔습니다."
+    },
+    {
+        "rowid": 479,
+        "term": "네일 바디 (조체)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_479.mp3",
+        "definition": "지각 신경이 집중되어 있는 반투명의 각질판으로, 산소를 직접 필요로 하지 않고 네일 베드로부터 산소를 공급받습니다."
+    },
+    {
+        "rowid": 676,
+        "term": "네일 바디 (조체, Nail Body)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_676.mp3",
+        "definition": "손톱의 측면으로 손톱과 피부를 밀착시키는 부분입니다."
+    },
+    {
+        "rowid": 749,
+        "term": "네일 바디 산소 필요 (Nail body oxygen requirement)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_749.mp3",
+        "definition": "네일 바디와 네일 루트가 산소를 필요로 한다는 설명은 사실과 다릅니다."
+    },
+    {
+        "rowid": 709,
+        "term": "네일 베드 (Nail Bed)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_709.mp3",
+        "definition": "손톱 아래에 위치한 부분으로 손톱의 신진대사를 돕는 조직입니다."
+    },
+    {
+        "rowid": 128,
+        "term": "네일 베드 (조상)",
+        "category": "피부학",
+        "filename": "dictionary_audio_128.mp3",
+        "definition": "손톱에 산소를 공급받는 곳으로, 혈관으로부터 산소를 공급받습니다."
+    },
+    {
+        "rowid": 539,
+        "term": "네일 베드 (조상)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_539.mp3",
+        "definition": "네일 플레이트 아래에 위치하며 손톱의 신진대사를 돕고 모세혈관으로부터 산소를 공급받습니다."
+    },
+    {
+        "rowid": 750,
+        "term": "네일 베드 산소 공급 (Nail bed oxygen supply)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_750.mp3",
+        "definition": "네일 베드의 모세혈관으로부터 산소를 공급받습니다."
+    },
+    {
+        "rowid": 644,
+        "term": "네일 보강제 (Nail strengthener)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_644.mp3",
+        "definition": "자연 네일이 **약한 고객에게 사용하면 효과적입니다.**"
+    },
+    {
+        "rowid": 603,
+        "term": "네일 블리치 (Nail bleach)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_603.mp3",
+        "definition": "20볼륨 과산화수소를 함유하고 있습니다."
+    },
+    {
+        "rowid": 699,
+        "term": "네일 샵 안전 관리 (Nail Salon Safety Management)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_699.mp3",
+        "definition": "화학물질을 사용할 때에는 반드시 뚜껑이 있는 용기를 이용하며, 작업 시 마스크를 착용하여 가루 흡입을 막고, 작업 공간에서는 음식물이나 음료, 흡연을 금해야 합니다. 스프레이 형태의 화학물질 사용은 자제해야 합니다."
+    },
+    {
+        "rowid": 362,
+        "term": "네일 에나멜 (Nail enamel)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_362.mp3",
+        "definition": "손톱에 광택을 부여하고 아름답게 할 목적으로 사용하는 화장품으로, 니트로셀룰로오즈를 주성분으로 하며 안료가 배합되어 아름다운 색채를 부여합니다."
+    },
+    {
+        "rowid": 728,
+        "term": "네일 에나멜 (Nail enamel)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_728.mp3",
+        "definition": "손톱에 광택을 부여하고 아름답게 할 목적으로 사용하는 화장품입니다. 대부분 니트로셀룰로오즈를 주성분으로 하며, 안료가 배합되어 손톱에 아름다운 색채를 부여하기 때문에 네일 컬러라고도 불립니다. 피막 형성제로 톨루엔이 함유되어 있다는 설명은 틀린 설명입니다."
+    },
+    {
+        "rowid": 601,
+        "term": "네일 에나멜 시너 (Nail enamel thinner)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_601.mp3",
+        "definition": "에나멜을 묽게 해주기 위해 사용합니다."
+    },
+    {
+        "rowid": 693,
+        "term": "네일 종이 폼 (Nail paper form)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_693.mp3",
+        "definition": "다양한 스컬프쳐 네일 시술 시 사용하며, 자연스러운 네일의 연장을 만들 수 있도록 돕는 일회용 받침대입니다. 프렌치 스컬프처에도 적용됩니다."
+    },
+    {
+        "rowid": 160,
+        "term": "네일 큐티클",
+        "category": "피부학",
+        "filename": "dictionary_audio_160.mp3",
+        "definition": "매니큐어 시술 시 미관상 제거 대상이 되는 손톱을 덮고 있는 각질세포이며, 손톱 주위를 덮고 있습니다."
+    },
+    {
+        "rowid": 394,
+        "term": "네일 큐티클",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_394.mp3",
+        "definition": "손톱 주위를 덮고 있는 각질세포로, 매니큐어 시술 시 미관상 지저분한 부분만을 정리하는 대상이 됩니다."
+    },
+    {
+        "rowid": 521,
+        "term": "네일 큐티클",
+        "category": "화장품학",
+        "filename": "dictionary_audio_521.mp3",
+        "definition": "손톱 주위를 덮고 있는 각질 세포로, 미관상 제거 대상이 되는 부분입니다."
+    },
+    {
+        "rowid": 604,
+        "term": "네일 큐티클 (Nail Cuticle)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_604.mp3",
+        "definition": "손톱주위를 덮고 있는 각질세포로, 매니큐어 시술 시 미관상 제거의 대상이 되며, 외관상 지저분한 부분만 정리하는 것이 적절합니다."
+    },
+    {
+        "rowid": 350,
+        "term": "네일 클리퍼",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_350.mp3",
+        "definition": "손톱이나 발톱의 길이를 자르는 도구로, 인조팁을 잘라 길이를 조절할 때 사용되기도 합니다."
+    },
+    {
+        "rowid": 649,
+        "term": "네일 팁 (Nail Tip)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_649.mp3",
+        "definition": "인조 네일의 일종으로, 손톱의 크기에 가장 잘 맞는 사이즈를 사용해야 하며, 자연 네일의 1/2 이상 덮지 않아야 합니다. 웰 부분의 형태에 따라 풀 웰과 하프 웰이 있습니다. 넓적한 손톱에는 끝이 좁아지는 내로우 팁을 적용하며, 자연 네일에 팁을 붙일 때 45° 각도로 접착합니다."
+    },
+    {
+        "rowid": 377,
+        "term": "네일 팁 선택",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_377.mp3",
+        "definition": "네일 팁은 손톱의 크기에 너무 크거나 작지 않은 가장 잘 맞는 사이즈를 사용해야 하며, 자연 손톱과 동일하거나 한 사이즈 작은 팁을 선택하는 것이 적합합니다."
+    },
+    {
+        "rowid": 707,
+        "term": "네일 팁 선택 (Nail Tip Selection)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_707.mp3",
+        "definition": "손톱의 크기에 너무 크거나 작지 않은 가장 잘 맞는 사이즈의 팁을 사용해야 합니다."
+    },
+    {
+        "rowid": 743,
+        "term": "네일 팁 오버레이 (Nail Tip Overlay)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_743.mp3",
+        "definition": "네일 팁 접착 시 자연손톱 길이의 1/2 이상 덮지 않으며, 자연 손톱이 넓은 경우 좁게 보이게 하기 위하여 작은 사이즈의 네일 팁을 붙이는 것은 적절하지 않습니다. 네일 팁의 접착력을 높여주기 위해 자연손톱의 에칭작업을 하고, 프리프라이머를 자연손톱에만 도포합니다."
+    },
+    {
+        "rowid": 375,
+        "term": "네일 팁 재질",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_375.mp3",
+        "definition": "네일 팁의 재질로는 아세테이트, 플라스틱, 나일론 등이 사용됩니다. 아크릴은 네일 팁의 재질이 아닙니다."
+    },
+    {
+        "rowid": 691,
+        "term": "네일 팁 재질 (Nail tip material)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_691.mp3",
+        "definition": "아세테이트, 플라스틱, 나일론 등이 있습니다."
+    },
+    {
+        "rowid": 571,
+        "term": "네일 팁 적용 방법",
+        "category": "화장품학",
+        "filename": "dictionary_audio_571.mp3",
+        "definition": "자연 손톱의 사이즈와 동일하거나 한 사이즈 큰 팁을 선택하고, 45° 각도로 접착합니다. 넓적한 손톱에는 끝이 좁아지는 내로우 팁을 적용하는 것이 적합합니다."
+    },
+    {
+        "rowid": 708,
+        "term": "네일 팁 접착 (Nail Tip Adhesion)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_708.mp3",
+        "definition": "자연 네일의 1/2 이상 덮지 않아야 하며, 올바른 각도의 팁 접착으로 공기가 들어가지 않도록 유의해야 합니다. 5-10초 동안 누르면서 기다린 후 팁의 양쪽 꼬리부분을 살짝 눌러줍니다."
+    },
+    {
+        "rowid": 636,
+        "term": "네일 팁 접착 각도 (Nail tip adhesion angle)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_636.mp3",
+        "definition": "**자연손톱에 인조 팁을 붙일 때 45° 각도를 유지하는 것이 가장 적합합니다.**"
+    },
+    {
+        "rowid": 376,
+        "term": "네일 팁 접착 방법",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_376.mp3",
+        "definition": "자연 네일의 1/2 이상 덮지 않도록 접착하며, 올바른 각도(45도)로 공기가 들어가지 않도록 유의합니다. 손톱과 네일 팁 전체에 프라이머를 도포한 후 접착하는 것은 옳지 않습니다."
+    },
+    {
+        "rowid": 745,
+        "term": "네일 팁 풀 웰 (Nail Tip Full Well)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_745.mp3",
+        "definition": "네일 팁의 웰 부분 형태 중 하나입니다."
+    },
+    {
+        "rowid": 746,
+        "term": "네일 팁 하프 웰 (Nail Tip Half Well)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_746.mp3",
+        "definition": "네일 팁의 웰 부분 형태 중 하나입니다."
+    },
+    {
+        "rowid": 555,
+        "term": "네일 파일",
+        "category": "화장품학",
+        "filename": "dictionary_audio_555.mp3",
+        "definition": "손톱의 길이와 모양을 다듬는 데 사용되는 도구로, 거칠기 정도는 그릿 숫자로 구분합니다. 자연 손톱 파일링 시 한 방향으로 시술해야 손상을 줄일 수 있습니다."
+    },
+    {
+        "rowid": 348,
+        "term": "네일 파일 거칠기 기준",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_348.mp3",
+        "definition": "파일의 거칠기 정도를 구분하는 기준은 그릿 숫자입니다. 숫자가 낮을수록 파일의 입자가 거칠고, 숫자가 높을수록 곱습니다."
+    },
+    {
+        "rowid": 761,
+        "term": "네일 폴리시 작업 방법 (Nail Polish Application Method)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_761.mp3",
+        "definition": "네일 폴리시는 1회 도포가 이상적이지 않으며, 섞을 때는 위, 아래로 흔들기보다는 굴려줍니다. 굳었을 때는 네일 리무버가 아닌 시너를 혼합합니다. 손톱 가장자리 피부에 최대한 가깝게 도포하는 것은 권장되지 않습니다."
+    },
+    {
+        "rowid": 524,
+        "term": "네일 폼",
+        "category": "화장품학",
+        "filename": "dictionary_audio_524.mp3",
+        "definition": "아크릴릭 스캅춰 시술 시 손톱에 부착해 길이를 연장하는 받침대 역할을 하는 재료입니다."
+    },
+    {
+        "rowid": 607,
+        "term": "네일 폼 (Nail Form)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_607.mp3",
+        "definition": "**아크릴릭 스캅춰 시술 시 손톱에 부착해 길이를 연장하는데 받침대 역할을 하는 재료입니다.** 다양한 형태의 조형이 가능하며, 일회용으로 프렌치 스컬프처에 적용됩니다."
+    },
+    {
+        "rowid": 372,
+        "term": "네일 폼 (종이 폼)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_372.mp3",
+        "definition": "아크릴릭 스캅춰 시술 시 손톱에 부착해 길이를 연장하는 데 받침대 역할을 하는 재료로, 다양한 스컬프쳐 네일 시술에 사용됩니다. 일회용이며 프렌치 스컬프처에 적용됩니다."
+    },
+    {
+        "rowid": 697,
+        "term": "네일 폼 장착 (Nail form application)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_697.mp3",
+        "definition": "자연 네일과 네일 폼 사이가 멀어지지 않도록 장착하며, 하이포니키움이 손상되지 않도록 주의하고, 네일 폼이 틀어지지 않도록 균형을 잘 조절하여 장착해야 합니다. 측면에서 볼 때 네일 폼은 항상 20° 하향하도록 장착하는 것은 잘못된 방법입니다."
+    },
+    {
+        "rowid": 373,
+        "term": "네일 폼 적용 방향",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_373.mp3",
+        "definition": "측면에서 볼 때 네일 폼은 항상 수평으로 장착해야 하며, 20° 하향하도록 장착하는 것은 옳지 않습니다."
+    },
+    {
+        "rowid": 573,
+        "term": "네일 표백제",
+        "category": "화장품학",
+        "filename": "dictionary_audio_573.mp3",
+        "definition": "손톱에 네일 폴리시가 착색되었을 때 착색을 제거하는 제품입니다."
+    },
+    {
+        "rowid": 668,
+        "term": "네일 표백제 (Nail Bleach)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_668.mp3",
+        "definition": "**손톱에 네일 폴리시가 착색 되었을 때 착색을 제거하는 제품입니다.**"
+    },
+    {
+        "rowid": 157,
+        "term": "네일 플레이트 (조판)",
+        "category": "피부학",
+        "filename": "dictionary_audio_157.mp3",
+        "definition": "단단한 각질 구조물로, 신경과 혈관이 없습니다."
+    },
+    {
+        "rowid": 736,
+        "term": "네일미용 고객 응대 (Nail service customer response)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_736.mp3",
+        "definition": "시술의 우선 순위에 대한 논쟁을 막기 위해 예약 고객을 우선으로 하며, 고객이 도착하기 전 필요한 물건과 도구를 준비해야 합니다. 관리 중에도 고객과 대화를 나누는 것이 중요하며, 고객에게 소지품과 옷 보관함을 제공하고 바뀌는 일이 없도록 해야 합니다."
+    },
+    {
+        "rowid": 718,
+        "term": "네일미용인의 자세 (Nail technician's attitude)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_718.mp3",
+        "definition": "고객의 네일 상태를 파악하고, 선택 가능한 시술 및 관리 방법을 설명해야 합니다. 고객의 경제상태를 파악하는 것은 적절하지 않습니다."
+    },
+    {
+        "rowid": 757,
+        "term": "네일서비스 고객관리카드 (Nail service customer management card)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_757.mp3",
+        "definition": "예약 가능한 날짜와 시간, 손톱의 상태와 선호하는 색상, 고객의 기본 인적 사항은 기재하지만, 은행 계좌정보와 고객의 월수입은 기재하지 않아도 됩니다."
+    },
+    {
+        "rowid": 755,
+        "term": "네일숍 감염 예방 (Nail salon infection prevention)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_755.mp3",
+        "definition": "네일 서비스를 할 때는 상처를 내지 않도록 항상 조심해야 하며, 감기 등 감염 가능성이 있거나 감염된 상태에서는 시술하지 않습니다. 작업 전후에는 70% 알코올이나 소독용액으로 작업자와 고객의 손을 닦아야 합니다. 작업 장소에서 음식을 먹는 것은 피해야 합니다."
+    },
+    {
+        "rowid": 169,
+        "term": "노화 피부 증세",
+        "category": "피부학",
+        "filename": "dictionary_audio_169.mp3",
+        "definition": "유분과 수분이 부족한 것이 전형적인 증세입니다."
+    },
+    {
+        "rowid": 600,
+        "term": "니퍼 (Nipper)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_600.mp3",
+        "definition": "큐티클을 정리하고 제거할 때, 또는 손톱 위에 거스러미가 생긴 살을 제거할 때 사용하는 도구입니다."
+    },
+    {
+        "rowid": 208,
+        "term": "다한증",
+        "category": "피부학",
+        "filename": "dictionary_audio_208.mp3",
+        "definition": "땀이 지나치게 많이 분비되는 증상으로, 스트레스가 악화 요인이 될 수 있으며 손바닥 다한증은 일상생활에 불편함을 초래하기도 합니다."
+    },
+    {
+        "rowid": 150,
+        "term": "단백질",
+        "category": "피부학",
+        "filename": "dictionary_audio_150.mp3",
+        "definition": "최종 분해 산물은 아미노산입니다."
+    },
+    {
+        "rowid": 494,
+        "term": "단백질 분해",
+        "category": "화장품학",
+        "filename": "dictionary_audio_494.mp3",
+        "definition": "단백질이 신체 내에서 최종적으로 아미노산으로 분해되는 과정입니다."
+    },
+    {
+        "rowid": 123,
+        "term": "단순포진",
+        "category": "피부학",
+        "filename": "dictionary_audio_123.mp3",
+        "definition": "바이러스성 피부질환의 한 종류로, 홍반이 나타나고 곧이어 수포가 생기며, 상체에 나타나는 경우 얼굴과 손가락에 잘 나타납니다."
+    },
+    {
+        "rowid": 513,
+        "term": "단순포진",
+        "category": "화장품학",
+        "filename": "dictionary_audio_513.mp3",
+        "definition": "홍반과 수포가 나타나는 바이러스성 피부 질환으로, 상체나 얼굴, 손가락에 잘 발생합니다."
+    },
+    {
+        "rowid": 82,
+        "term": "대장균 사멸",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_82.mp3",
+        "definition": "고압증기멸균, 방사선멸균, 건열멸균 등으로 사멸될 수 있으나, 저온소독으로는 사멸되지 않습니다."
+    },
+    {
+        "rowid": 338,
+        "term": "대장균 사멸 조건",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_338.mp3",
+        "definition": "대장균은 고압증기멸균, 방사선 멸균, 건열 멸균 등 고온이나 강력한 소독 환경에서 사멸되지만, 저온 소독으로는 사멸되지 않습니다."
+    },
+    {
+        "rowid": 235,
+        "term": "대표자 성명 변경 신고 (법인)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_235.mp3",
+        "definition": "법인 형태의 영업소인 경우 대표자의 성명 변경 시 신고해야 하는 사항입니다."
+    },
+    {
+        "rowid": 167,
+        "term": "대한선",
+        "category": "피부학",
+        "filename": "dictionary_audio_167.mp3",
+        "definition": "사춘기 이후 성호르몬의 영향을 받아 분비되기 시작하는 땀샘으로, 체취선이라고도 합니다."
+    },
+    {
+        "rowid": 452,
+        "term": "대한선 (아포크린 땀샘)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_452.mp3",
+        "definition": "사춘기 이후 성호르몬의 영향을 받아 분비되기 시작하는 땀샘으로, 체취선이라고도 불립니다."
+    },
+    {
+        "rowid": 467,
+        "term": "데오도란트",
+        "category": "화장품학",
+        "filename": "dictionary_audio_467.mp3",
+        "definition": "피부 상재균의 증식을 억제하는 항균 기능과 체취를 억제하는 기능을 가진 화장품입니다."
+    },
+    {
+        "rowid": 278,
+        "term": "도박 등 사행행위 알선 금지",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_278.mp3",
+        "definition": "손님에게 도박 또는 그 밖의 사행행위를 알선하는 것이 금지되며, 1차 위반 시 영업정지 1월의 행정처분을 받습니다."
+    },
+    {
+        "rowid": 96,
+        "term": "도박/사행행위 알선 (1차 위반) 행정처분",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_96.mp3",
+        "definition": "손님에게 도박 그 밖에 사행행위를 하게 한 때에 대한 1차 위반 시 행정처분 기준은 영업정지 1월입니다."
+    },
+    {
+        "rowid": 645,
+        "term": "디스펜서 (Dispenser)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_645.mp3",
+        "definition": "액체 제품을 담아 사용하는 용기입니다."
+    },
+    {
+        "rowid": 685,
+        "term": "디스펜서 (Dispenser)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_685.mp3",
+        "definition": "액체를 담아 사용하는 용기입니다."
+    },
+    {
+        "rowid": 646,
+        "term": "디펜디쉬 (Dappen Dish)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_646.mp3",
+        "definition": "리퀴드나 파우더 등을 소량씩 덜어 사용하는 작은 용기입니다."
+    },
+    {
+        "rowid": 686,
+        "term": "디펜디쉬 (Dappen dish)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_686.mp3",
+        "definition": "소량의 액체나 파우더를 덜어 사용하는 작은 용기입니다."
+    },
+    {
+        "rowid": 463,
+        "term": "라놀린",
+        "category": "화장품학",
+        "filename": "dictionary_audio_463.mp3",
+        "definition": "양모에서 추출한 동물성 왁스입니다."
+    },
+    {
+        "rowid": 447,
+        "term": "라벤더 에센셜 오일",
+        "category": "화장품학",
+        "filename": "dictionary_audio_447.mp3",
+        "definition": "피부 재생, 화상 치유, 이완 작용 등의 효능이 있는 에센셜 오일입니다."
+    },
+    {
+        "rowid": 712,
+        "term": "라이트 큐어드 젤 (Light Cured Gel)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_712.mp3",
+        "definition": "특수한 빛에 노출시켜 젤을 응고시키는 방법으로 경화되는 젤입니다."
+    },
+    {
+        "rowid": 679,
+        "term": "레귤러 매니큐어 (Regular manicure)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_679.mp3",
+        "definition": "매니큐어의 한 종류입니다."
+    },
+    {
+        "rowid": 426,
+        "term": "레몬 에센셜 오일",
+        "category": "화장품학",
+        "filename": "dictionary_audio_426.mp3",
+        "definition": "햇빛 노출 시 색소침착의 우려가 있어 사용 시 유의해야 하는 에센셜 오일입니다."
+    },
+    {
+        "rowid": 131,
+        "term": "레티노이드",
+        "category": "피부학",
+        "filename": "dictionary_audio_131.mp3",
+        "definition": "비타민 A를 통칭하는 용어입니다."
+    },
+    {
+        "rowid": 469,
+        "term": "레티노이드/레티놀",
+        "category": "화장품학",
+        "filename": "dictionary_audio_469.mp3",
+        "definition": "비타민 A를 통칭하는 용어이며, 콜라겐과 엘라스틴의 회복을 촉진하는 기능성 화장품 원료입니다. 특히 레티놀은 주름 개선과 노화 방지에 도움을 줍니다."
+    },
+    {
+        "rowid": 540,
+        "term": "루눌라 (반월)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_540.mp3",
+        "definition": "매트릭스와 네일 베드가 만나는 부분으로, 손톱 뿌리 부분에 흰 반달 모양으로 보입니다."
+    },
+    {
+        "rowid": 499,
+        "term": "리보플라빈 (비타민 B2)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_499.mp3",
+        "definition": "녹색 채소, 밀의 배아, 효모, 계란, 우유 등에 함유되어 있으며 결핍 시 피부염을 일으킬 수 있는 비타민입니다."
+    },
+    {
+        "rowid": 461,
+        "term": "린스",
+        "category": "화장품학",
+        "filename": "dictionary_audio_461.mp3",
+        "definition": "모발의 정전기를 방지하고 표면을 보호하며 자연스러운 광택을 부여하는 헤어 제품입니다."
+    },
+    {
+        "rowid": 474,
+        "term": "립스틱",
+        "category": "화장품학",
+        "filename": "dictionary_audio_474.mp3",
+        "definition": "색소, 라놀린, 알란토인 등을 주요 성분으로 포함하는 화장품입니다."
+    },
+    {
+        "rowid": 582,
+        "term": "마누스 (Manus)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_582.mp3",
+        "definition": "매니큐어의 어원으로 '손'을 지칭하는 라틴어입니다."
+    },
+    {
+        "rowid": 133,
+        "term": "말초신경",
+        "category": "피부학",
+        "filename": "dictionary_audio_133.mp3",
+        "definition": "외부나 체내에 가해진 자극에 의해 감각기에 발생한 신경 흥분을 중추신경에 전달합니다."
+    },
+    {
+        "rowid": 484,
+        "term": "말초신경",
+        "category": "화장품학",
+        "filename": "dictionary_audio_484.mp3",
+        "definition": "외부나 체내 자극에 의해 발생한 신경 흥분을 중추신경에 전달하는 역할을 합니다."
+    },
+    {
+        "rowid": 606,
+        "term": "매니큐어 (Manicure)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_606.mp3",
+        "definition": "**손톱 모양을 다듬고 큐티클 정리, 컬러링 등을 포함한 손톱 관리이며, '손'(Manus)과 '관리'(Cura)를 의미하는 라틴어에서 유래되었습니다.**"
+    },
+    {
+        "rowid": 670,
+        "term": "매니큐어 과정 (Manicure Process)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_670.mp3",
+        "definition": "**손 소독 → 네일 폴리시 제거 → 프리에지 모양 만들기 → 큐티클 정리하기 → 컬러 도포하기 → 마무리하기 순으로 진행됩니다.**"
+    },
+    {
+        "rowid": 563,
+        "term": "매니큐어 시술 순서",
+        "category": "화장품학",
+        "filename": "dictionary_audio_563.mp3",
+        "definition": "일반적으로 손 소독 → 네일 폴리시 제거 → 프리에지 모양 만들기 → 큐티클 정리하기 → 컬러 도포하기 → 마무리하기 순으로 진행됩니다."
+    },
+    {
+        "rowid": 351,
+        "term": "매니큐어의 어원",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_351.mp3",
+        "definition": "매니큐어는 라틴어 '마누스(Manus)'와 '큐라(Cura)'의 합성어에서 유래했습니다. 마누스는 '손'을, 큐라는 '관리'를 의미합니다."
+    },
+    {
+        "rowid": 519,
+        "term": "매니큐어의 어원",
+        "category": "화장품학",
+        "filename": "dictionary_audio_519.mp3",
+        "definition": "손을 뜻하는 라틴어 '마누스(Manus)'에서 유래되었습니다."
+    },
+    {
+        "rowid": 352,
+        "term": "매니큐어의 정의",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_352.mp3",
+        "definition": "손톱 모양을 다듬고 큐티클 정리, 컬러링 등을 포함한 손과 손톱 관리 전반을 의미합니다."
+    },
+    {
+        "rowid": 579,
+        "term": "매트릭스 (Matrix)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_579.mp3",
+        "definition": "손톱의 성장이 진행되는 곳으로, 이상이 생기면 손톱의 변형을 가져올 수 있으며, 모세혈관, 림프, 신경조직이 있습니다."
+    },
+    {
+        "rowid": 122,
+        "term": "매트릭스 (조모)",
+        "category": "피부학",
+        "filename": "dictionary_audio_122.mp3",
+        "definition": "손톱의 성장이 진행되는 곳으로, 이상이 생기면 손톱의 변형을 가져올 수 있으며, 모세혈관, 림프 및 신경 조직이 있습니다."
+    },
+    {
+        "rowid": 538,
+        "term": "매트릭스 (조모)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_538.mp3",
+        "definition": "손톱의 성장이 진행되는 곳으로, 이상이 생기면 손톱의 변형을 가져올 수 있습니다. 모세혈관, 림프, 신경조직이 있습니다."
+    },
+    {
+        "rowid": 418,
+        "term": "멜라노사이트",
+        "category": "화장품학",
+        "filename": "dictionary_audio_418.mp3",
+        "definition": "피부의 기저층에 주로 분포하며 멜라닌 색소를 생성하는 세포입니다."
+    },
+    {
+        "rowid": 115,
+        "term": "멜라노사이트 (Melanocyte)",
+        "category": "피부학",
+        "filename": "dictionary_audio_115.mp3",
+        "definition": "주로 기저층에 분포되어 있습니다."
+    },
+    {
+        "rowid": 406,
+        "term": "멜라노사이트 (Melanocyte)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_406.mp3",
+        "definition": "피부의 색소를 생성하는 세포로, 주로 기저층에 분포되어 있습니다."
+    },
+    {
+        "rowid": 535,
+        "term": "멜라닌 색소",
+        "category": "화장품학",
+        "filename": "dictionary_audio_535.mp3",
+        "definition": "체모의 색상을 좌우하는 주된 색소로, 모피질에 가장 많이 함유되어 있습니다."
+    },
+    {
+        "rowid": 166,
+        "term": "멜라닌 세포",
+        "category": "피부학",
+        "filename": "dictionary_audio_166.mp3",
+        "definition": "주로 기저층에 위치합니다."
+    },
+    {
+        "rowid": 450,
+        "term": "멜라닌 세포 (위치)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_450.mp3",
+        "definition": "주로 피부의 기저층에 위치하는 멜라닌 색소 생성 세포입니다."
+    },
+    {
+        "rowid": 294,
+        "term": "면역",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_294.mp3",
+        "definition": "특정 감염병에 대한 저항력을 의미하며, 감염 후 얻어지는 면역은 자연 능동면역에 해당합니다."
+    },
+    {
+        "rowid": 121,
+        "term": "면포",
+        "category": "피부학",
+        "filename": "dictionary_audio_121.mp3",
+        "definition": "피지, 각질세포, 박테리아가 서로 엉겨서 모공이 막힌 상태를 말하며, 원발진에 해당합니다."
+    },
+    {
+        "rowid": 451,
+        "term": "면포",
+        "category": "화장품학",
+        "filename": "dictionary_audio_451.mp3",
+        "definition": "피지, 각질 세포, 박테리아가 엉겨 모공이 막힌 상태를 의미합니다. 여드름의 원발진 중 하나입니다."
+    },
+    {
+        "rowid": 229,
+        "term": "면허정지 기간 중 영업 행위",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_229.mp3",
+        "definition": "면허정지처분을 받고도 그 정지 기간 중에 업무를 계속하는 행위로, 1차 위반 시 영업장 폐쇄 명령을 받게 되는 중대한 위반입니다."
+    },
+    {
+        "rowid": 226,
+        "term": "면허정지명령",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_226.mp3",
+        "definition": "이·미용사 또는 공중위생영업자가 법규를 위반했을 때, 일정 기간 동안 업무 수행이나 영업을 정지하도록 하는 행정처분입니다."
+    },
+    {
+        "rowid": 228,
+        "term": "면허증 반납",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_228.mp3",
+        "definition": "면허가 취소되거나 면허정지 명령을 받은 경우, 관할 시장·군수·구청장에게 면허증을 반납해야 하는 의무입니다."
+    },
+    {
+        "rowid": 56,
+        "term": "면허증 보관 (면허정지 시)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_56.mp3",
+        "definition": "면허의 정지명령을 받은 자가 반납한 면허증은 정지기간 동안 관할 시장·군수·구청장이 보관합니다."
+    },
+    {
+        "rowid": 227,
+        "term": "면허취소",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_227.mp3",
+        "definition": "이·미용사 자격이 국가기술자격법에 따라 취소되거나 이중으로 면허를 취득한 경우, 또는 면허정지 기간 중 업무를 수행한 경우 등에 해당하는 가장 강력한 행정처분입니다."
+    },
+    {
+        "rowid": 71,
+        "term": "면허취소 (1차 위반)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_71.mp3",
+        "definition": "국가기술자격법에 따라 이/미용사 자격이 취소된 때, 이중으로 면허를 취득한 때, 면허정지처분을 받고 그 정지 기간 중 업무를 행한 때는 면허취소 대상이 될 수 있습니다. 국가기술자격법에 의하여 이/미용사 자격정지 처분을 받을 때는 1차 위반 시 면허취소는 아닙니다."
+    },
+    {
+        "rowid": 65,
+        "term": "멸균",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_65.mp3",
+        "definition": "병원성·비병원성 미생물 및 포자를 가진 미생물 모두를 사멸 또는 제거하는 것입니다."
+    },
+    {
+        "rowid": 298,
+        "term": "멸균",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_298.mp3",
+        "definition": "병원성·비병원성 미생물 및 포자를 포함한 모든 미생물을 사멸 또는 제거하는 가장 강력한 소독 방법입니다."
+    },
+    {
+        "rowid": 536,
+        "term": "모낭염",
+        "category": "화장품학",
+        "filename": "dictionary_audio_536.mp3",
+        "definition": "피지선에 염증이 생기는 질환의 한 형태입니다."
+    },
+    {
+        "rowid": 183,
+        "term": "모반점 (니버스)",
+        "category": "피부학",
+        "filename": "dictionary_audio_183.mp3",
+        "definition": "네일의 멜라닌 색소 작용으로 나타나는 병변입니다."
+    },
+    {
+        "rowid": 442,
+        "term": "모발용 화장품",
+        "category": "화장품학",
+        "filename": "dictionary_audio_442.mp3",
+        "definition": "샴푸, 헤어린스 등이 이에 속하는 화장품 분류입니다."
+    },
+    {
+        "rowid": 576,
+        "term": "모세혈관 (피부)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_576.mp3",
+        "definition": "네일 베드에 존재하며 손톱에 산소를 공급하는 역할을 합니다."
+    },
+    {
+        "rowid": 319,
+        "term": "모자보건",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_319.mp3",
+        "definition": "세계보건기구가 규정한 보건행정의 범위에 속하는 분야로, 모성(어머니)과 아동의 건강을 관리하는 것을 의미합니다."
+    },
+    {
+        "rowid": 206,
+        "term": "모피질",
+        "category": "피부학",
+        "filename": "dictionary_audio_206.mp3",
+        "definition": "체모의 색상을 좌우하는 멜라닌이 가장 많이 함유되어 있는 곳입니다."
+    },
+    {
+        "rowid": 516,
+        "term": "모피질 (Hair Cortex)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_516.mp3",
+        "definition": "체모의 색상을 좌우하는 멜라닌이 가장 많이 함유되어 있는 체모의 부분입니다."
+    },
+    {
+        "rowid": 398,
+        "term": "몸쪽 손목뼈 (근위 수근골)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_398.mp3",
+        "definition": "손배뼈(주상골), 세모뼈(삼각골), 콩알뼈(두상골)가 이에 해당하며, 알머리뼈(유두골)는 몸쪽 손목뼈가 아닙니다."
+    },
+    {
+        "rowid": 727,
+        "term": "몸쪽 손목뼈 (근위 수근골, Proximal carpal bones)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_727.mp3",
+        "definition": "손배뼈(주상골), 세모뼈(삼각골), 콩알뼈(두상골) 등이 있으며, 알머리뼈(유두골)는 이에 속하지 않습니다."
+    },
+    {
+        "rowid": 232,
+        "term": "무신고 영업",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_232.mp3",
+        "definition": "이·미용업 영업신고를 하지 않고 영업을 하는 불법 행위로, 1년 이하의 징역 또는 1천만원 이하의 벌금에 해당하는 벌칙이 부과됩니다. 이는 과태료 부과 대상이 아닙니다."
+    },
+    {
+        "rowid": 36,
+        "term": "무신고 영업 벌칙",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_36.mp3",
+        "definition": "이/미용업 영업신고를 하지 않고 영업을 한 자에 해당하는 벌칙은 1년 이하의 징역 또는 1천만원 이하의 벌금입니다."
+    },
+    {
+        "rowid": 740,
+        "term": "문제성 피부 고객 (Clients with problematic skin)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_740.mp3",
+        "definition": "주어진 업무수행을 자유롭게 하는 것만으로는 충분한 고객 관리가 되지 않습니다."
+    },
+    {
+        "rowid": 305,
+        "term": "물 살균 방법 (오존)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_305.mp3",
+        "definition": "물의 살균에 많이 이용되며 강력한 산화력을 가진 물질은 오존(O3)입니다."
+    },
+    {
+        "rowid": 32,
+        "term": "물리적 소독법",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_32.mp3",
+        "definition": "건열 멸균법, 고압증기 멸균법, 자비 소독법 등이 포함됩니다. 크레졸 소독법은 물리적 소독법이 아닙니다."
+    },
+    {
+        "rowid": 732,
+        "term": "물어뜯는 손톱 (Bitten nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_732.mp3",
+        "definition": "팁 적용이 불가능하다는 설명은 사실과 다릅니다."
+    },
+    {
+        "rowid": 21,
+        "term": "물의 경도 (소독제 희석)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_21.mp3",
+        "definition": "소독제를 수돗물로 희석하여 사용할 경우 가장 주의해야 할 점은 물의 경도입니다."
+    },
+    {
+        "rowid": 446,
+        "term": "미백 기능 성분",
+        "category": "화장품학",
+        "filename": "dictionary_audio_446.mp3",
+        "definition": "플라센타, 비타민C, 레몬추출물, 감초추출물, 코직산, 구연산 등이 피부 미백을 돕는 화장품 성분입니다."
+    },
+    {
+        "rowid": 34,
+        "term": "미생물",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_34.mp3",
+        "definition": "효모, 곰팡이, 세균 등이 포함됩니다. 벼룩은 미생물이 아닙니다."
+    },
+    {
+        "rowid": 85,
+        "term": "미생물 (종류)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_85.mp3",
+        "definition": "진균, 바이러스, 박테리아 등이 미생물의 종류에 해당합니다. 편모는 미생물의 종류가 아닙니다."
+    },
+    {
+        "rowid": 343,
+        "term": "미생물학의 대상",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_343.mp3",
+        "definition": "미생물학의 대상에는 세균, 바이러스, 원충 등이 포함됩니다. 원시동물은 일반적으로 미생물학의 직접적인 대상에 속하지 않습니다."
+    },
+    {
+        "rowid": 220,
+        "term": "미용업",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_220.mp3",
+        "definition": "공중위생관리법상 이용업과 구분되며, 고객의 얼굴, 머리, 피부 등을 아름답게 가꾸는 다양한 서비스를 제공하는 영업을 지칭합니다."
+    },
+    {
+        "rowid": 113,
+        "term": "미용업 (정의)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_113.mp3",
+        "definition": "손님의 머리카락 또는 수염을 깎거나 다듬는 등의 방법으로 손님의 용모를 단정하게 하는 영업은 이용업(바버샵)의 정의입니다."
+    },
+    {
+        "rowid": 465,
+        "term": "바디샴푸",
+        "category": "화장품학",
+        "filename": "dictionary_audio_465.mp3",
+        "definition": "적절한 세정력, 풍부하고 지속적인 거품, 피부에 대한 높은 안정성을 갖추어야 하는 세정제입니다."
+    },
+    {
+        "rowid": 48,
+        "term": "바이러스",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_48.mp3",
+        "definition": "인체에 질병을 일으키는 병원체 중 대체로 살아있는 세포에서만 증식하고 크기가 가장 작아 전자현미경으로만 관찰할 수 있습니다."
+    },
+    {
+        "rowid": 327,
+        "term": "바이러스 특성",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_327.mp3",
+        "definition": "일반적으로 병원체 중에서 가장 작고, 생체 내에서만 증식이 가능하며, 항생제에 감수성이 없습니다."
+    },
+    {
+        "rowid": 156,
+        "term": "반월 (루눌라)",
+        "category": "피부학",
+        "filename": "dictionary_audio_156.mp3",
+        "definition": "손톱 밑의 구조 중 하나입니다."
+    },
+    {
+        "rowid": 617,
+        "term": "반월 (루눌라, Lunula)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_617.mp3",
+        "definition": "매트릭스와 네일 베드가 만나는 부분으로, 건강한 손톱의 조건에서 루눌라가 선명하고 커야 한다는 설명은 사실과 다릅니다."
+    },
+    {
+        "rowid": 214,
+        "term": "반힘줄근 (Semimembranosus muscle)",
+        "category": "피부학",
+        "filename": "dictionary_audio_214.mp3",
+        "definition": "손의 근육에 속하지 않는 근육입니다."
+    },
+    {
+        "rowid": 403,
+        "term": "발의 근육 (벌레근/충양근)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_403.mp3",
+        "definition": "발허리뼈 관절을 굴곡시키고, 외측 4개 발가락의 지골간관절을 신전시키는 발의 근육입니다."
+    },
+    {
+        "rowid": 162,
+        "term": "발의 뼈 구조",
+        "category": "피부학",
+        "filename": "dictionary_audio_162.mp3",
+        "definition": "발목뼈 7개, 발바닥뼈 5개, 발가락뼈 14개로 총 26개의 뼈로 구성되어 있습니다."
+    },
+    {
+        "rowid": 689,
+        "term": "발의 뼈 구조 (Bone structure of feet)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_689.mp3",
+        "definition": "한 발은 발목뼈 7개, 발바닥뼈 5개, 발가락뼈 14개로 총 26개의 뼈로 구성되어 있습니다."
+    },
+    {
+        "rowid": 710,
+        "term": "발톱 모양 (Toenail Shape)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_710.mp3",
+        "definition": "파고드는 발톱을 예방하기 위해 스퀘어형(일자형)이 적합합니다."
+    },
+    {
+        "rowid": 754,
+        "term": "발톱 성장 속도 (Toenail growth rate)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_754.mp3",
+        "definition": "손톱의 성장 속도보다 약 1/2 정도 느립니다."
+    },
+    {
+        "rowid": 518,
+        "term": "발톱 쉐입 (모양)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_518.mp3",
+        "definition": "파고드는 발톱을 예방하기 위해 가장 적합한 발톱 모양은 스퀘어형입니다."
+    },
+    {
+        "rowid": 719,
+        "term": "발톱의 생리적 특성 (Physiological characteristics of toenails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_719.mp3",
+        "definition": "일반적으로 하루 평균 0.1~0.15mm 정도 자라며, 경단백질인 케라틴과 이를 조성하는 아미노산 등으로 구성되어 있습니다."
+    },
+    {
+        "rowid": 22,
+        "term": "방부",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_22.mp3",
+        "definition": "미생물의 발육과 그 작용을 제거하거나 정지시켜 음식물의 부패나 발효를 방지하는 것입니다."
+    },
+    {
+        "rowid": 299,
+        "term": "방부",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_299.mp3",
+        "definition": "미생물의 발육과 그 작용을 제거하거나 정지시켜 음식물의 부패나 발효를 방지하는 것을 말합니다."
+    },
+    {
+        "rowid": 470,
+        "term": "방부제 (화장품)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_470.mp3",
+        "definition": "화장품 내 미생물 증식을 억제하며, 피부 자극이 없고, 효과가 상실되거나 변하지 않으며 일정 기간 효과가 지속되어야 하는 원료입니다."
+    },
+    {
+        "rowid": 443,
+        "term": "방향 화장품",
+        "category": "화장품학",
+        "filename": "dictionary_audio_443.mp3",
+        "definition": "퍼퓸(perfume), 오데코롱(eau de Cologne) 등이 이에 속하는 화장품 분류입니다."
+    },
+    {
+        "rowid": 152,
+        "term": "백반증",
+        "category": "피부학",
+        "filename": "dictionary_audio_152.mp3",
+        "definition": "멜라닌 세포의 과다 증식이 아닌 탈색소 질환으로, 피부에 원형, 타원형 또는 부정형의 흰색 반점이 나타나는 후천적 질환입니다."
+    },
+    {
+        "rowid": 495,
+        "term": "백반증",
+        "category": "화장품학",
+        "filename": "dictionary_audio_495.mp3",
+        "definition": "멜라닌 세포의 기능 이상으로 인해 피부에 흰색 반점이 나타나는 후천적 탈색소 질환입니다."
+    },
+    {
+        "rowid": 175,
+        "term": "백색증",
+        "category": "피부학",
+        "filename": "dictionary_audio_175.mp3",
+        "definition": "멜라닌 색소 결핍의 선천적 질환으로, 쉽게 일광 화상을 입을 수 있는 피부 병변입니다."
+    },
+    {
+        "rowid": 501,
+        "term": "백색증",
+        "category": "화장품학",
+        "filename": "dictionary_audio_501.mp3",
+        "definition": "멜라닌 색소 결핍의 선천적 질환으로, 해당 부위의 피부는 쉽게 일광화상을 입습니다."
+    },
+    {
+        "rowid": 186,
+        "term": "벌레근 (충양근)",
+        "category": "피부학",
+        "filename": "dictionary_audio_186.mp3",
+        "definition": "손의 중간근(중수근)에 속하는 근육이며, 발허리뼈(중족골) 관절을 굴곡시키고 외측 4개 발가락의 지골간관절을 신전시키는 발의 근육이기도 합니다."
+    },
+    {
+        "rowid": 638,
+        "term": "벌레근 (충양근, Lumbrical muscle)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_638.mp3",
+        "definition": "손목을 굽히고 손가락을 구부리는 데 작용하는 근육이며, 발에서는 발허리뼈 관절을 굴곡시키고 외측 4개 발가락의 지골간관절을 신전시킵니다."
+    },
+    {
+        "rowid": 282,
+        "term": "법정 감염병",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_282.mp3",
+        "definition": "법률로 지정하여 관리하는 감염병으로, 콜레라, 디프테리아, 황열, 말라리아 등이 이에 해당합니다."
+    },
+    {
+        "rowid": 360,
+        "term": "베이스 코트",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_360.mp3",
+        "definition": "손톱에 색소가 침착되거나 변색되는 것을 방지하고 네일 표면을 고르게 하여 폴리시의 밀착성을 높이는 데 사용되는 네일 미용 화장품입니다."
+    },
+    {
+        "rowid": 440,
+        "term": "베이스 코트",
+        "category": "화장품학",
+        "filename": "dictionary_audio_440.mp3",
+        "definition": "손톱에 색소 침착이나 변색을 방지하고, 네일 표면을 고르게 하여 폴리시의 밀착성을 높이는 데 사용되는 네일 미용 화장품입니다."
+    },
+    {
+        "rowid": 605,
+        "term": "베이스 코트 (Base Coat)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_605.mp3",
+        "definition": "**손톱에 색소가 침착되거나 변색되는 것을 방지하고, 네일 표면을 고르게 하여 폴리시의 밀착성을 높이는 데 사용되는 네일 미용 화장품입니다.** 폴리시가 곱게 발리는 것을 돕습니다."
+    },
+    {
+        "rowid": 713,
+        "term": "베이스코트 기능 (Base Coat Function)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_713.mp3",
+        "definition": "손톱에 색소가 착색되는 것을 방지하고 폴리시가 곱게 발리는 것을 돕습니다."
+    },
+    {
+        "rowid": 485,
+        "term": "변색된 손톱",
+        "category": "화장품학",
+        "filename": "dictionary_audio_485.mp3",
+        "definition": "혈액순환이나 심장 상태가 좋지 못할 때, 또는 베이스코트 없이 유색 네일 폴리시를 바를 때 발생하며 청색, 황색, 검푸른색 등으로 나타날 수 있습니다."
+    },
+    {
+        "rowid": 134,
+        "term": "변색된 손톱 (Discolored nails)",
+        "category": "피부학",
+        "filename": "dictionary_audio_134.mp3",
+        "definition": "혈액순환이나 심장이 좋지 못할 때, 또는 베이스코트 없이 유색 네일 폴리시를 바를 경우 나타날 수 있으며, 손톱 색상이 청색, 황색, 검푸른색, 자색 등으로 변하는 특징을 가집니다."
+    },
+    {
+        "rowid": 379,
+        "term": "변색된 손톱 (Discolored nails)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_379.mp3",
+        "definition": "손톱의 색상이 청색, 황색, 검푸른색, 자색 등으로 나타나는 현상으로, 혈액순환이나 심장이 좋지 못한 상태에서 나타날 수 있습니다. 베이스코트를 바르지 않고 유색 네일 폴리시를 바를 경우에도 나타날 수 있습니다."
+    },
+    {
+        "rowid": 589,
+        "term": "변색된 손톱 (Discolored nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_589.mp3",
+        "definition": "혈액순환이나 심장이 좋지 못한 상태에서 나타날 수 있으며, 베이스코트를 바르지 않고 유색 네일 폴리시를 바를 경우 나타날 수 있고, 손톱의 색상이 청색, 황색, 검푸른색, 자색 등으로 나타납니다."
+    },
+    {
+        "rowid": 60,
+        "term": "병원소",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_60.mp3",
+        "definition": "병원체가 자연 상태에서 생존, 증식하며 다른 숙주에게 전파될 수 있는 장소를 말하며, 흙, 가축, 보균자 등이 해당합니다. 물은 병원소에 해당하지 않습니다."
+    },
+    {
+        "rowid": 287,
+        "term": "병원소",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_287.mp3",
+        "definition": "감염병의 병원체가 생존, 증식하여 외부로 배출되는 장소나 생명체를 의미하며, 흙, 가축, 보균자 등이 이에 해당합니다. 물은 병원소에 해당하지 않습니다."
+    },
+    {
+        "rowid": 324,
+        "term": "병원체",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_324.mp3",
+        "definition": "질병을 일으키는 원인이 되는 미생물이나 물질을 통칭하며, 감염병 유행의 3대 요소 중 하나입니다."
+    },
+    {
+        "rowid": 320,
+        "term": "보건간호",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_320.mp3",
+        "definition": "세계보건기구가 규정한 보건행정의 범위에 속하며, 지역사회 단위에서 건강 증진과 질병 예방을 목적으로 하는 간호 활동을 포함합니다."
+    },
+    {
+        "rowid": 321,
+        "term": "보건관례기록의 보존",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_321.mp3",
+        "definition": "세계보건기구가 규정한 보건행정의 범위에 속하는 사항으로, 건강 및 보건 관련 기록물을 체계적으로 보관하고 관리하는 것을 의미합니다."
+    },
+    {
+        "rowid": 2,
+        "term": "보건행정",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_2.mp3",
+        "definition": "세계보건기구에서 규정한 범위에는 보건관례기록 보존, 환경위생과 감염병 관리, 모자보건과 보건간호가 속하며, 보건통계와 만성병 관리는 속하지 않습니다."
+    },
+    {
+        "rowid": 280,
+        "term": "보건행정",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_280.mp3",
+        "definition": "공중의 건강을 유지하고 증진시키기 위한 정부나 공공기관의 조직적이고 체계적인 활동을 의미합니다."
+    },
+    {
+        "rowid": 103,
+        "term": "보건행정 (특성)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_103.mp3",
+        "definition": "공공성과 사회성, 과학성과 기술성, 조장성과 교육 등이 특성입니다. 독립성과 독창성은 보건행정의 특성과 거리가 니다."
+    },
+    {
+        "rowid": 293,
+        "term": "보균자",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_293.mp3",
+        "definition": "감염병 병원체를 보유하고 있지만 임상 증상이 없거나 경미하여 다른 사람에게 감염을 전파할 수 있는 사람을 의미하며, 건강보균자는 감염병 관리상 특히 중요하게 취급됩니다."
+    },
+    {
+        "rowid": 437,
+        "term": "보습제",
+        "category": "화장품학",
+        "filename": "dictionary_audio_437.mp3",
+        "definition": "다른 성분과 혼용성이 좋고, 적절한 보습 능력이 있으며, 응고점이 낮은 것이 이상적인 화장품입니다."
+    },
+    {
+        "rowid": 143,
+        "term": "보습제 조건",
+        "category": "피부학",
+        "filename": "dictionary_audio_143.mp3",
+        "definition": "다른 성분과 혼용성이 좋고, 적절한 보습능력이 있으며, 응고점이 낮아야 합니다."
+    },
+    {
+        "rowid": 195,
+        "term": "복합성 피부",
+        "category": "피부학",
+        "filename": "dictionary_audio_195.mp3",
+        "definition": "T존 부위는 번들거리고 볼 부위는 당기는 특징을 가진 피부 유형입니다."
+    },
+    {
+        "rowid": 510,
+        "term": "복합성 피부",
+        "category": "화장품학",
+        "filename": "dictionary_audio_510.mp3",
+        "definition": "얼굴의 T존 부위는 번들거리고 볼 부위는 건조하거나 당기는 특성을 보이는 피부 유형입니다."
+    },
+    {
+        "rowid": 652,
+        "term": "봉선화 물들이기 (Henna staining)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_652.mp3",
+        "definition": "**한국 네일 장식의 시작으로, 고려시대에 염지갑화라는 풍습으로 부녀자와 처녀들 사이에서 이루어졌습니다.**"
+    },
+    {
+        "rowid": 439,
+        "term": "분산 (화장품 제조)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_439.mp3",
+        "definition": "메이크업 화장품 제조에 주로 사용되는 기술 방법입니다."
+    },
+    {
+        "rowid": 207,
+        "term": "비립종",
+        "category": "피부학",
+        "filename": "dictionary_audio_207.mp3",
+        "definition": "주로 이마, 눈꺼풀, 뺨에 나타나는 작고 황백색의 단단한 구진으로, 여드름으로 오인되기도 하는 피부 병변입니다."
+    },
+    {
+        "rowid": 50,
+        "term": "비말전염",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_50.mp3",
+        "definition": "공기 중 비말을 통해 전염되는 방식으로, 인플루엔자가 대표적입니다."
+    },
+    {
+        "rowid": 481,
+        "term": "비타민 A",
+        "category": "화장품학",
+        "filename": "dictionary_audio_481.mp3",
+        "definition": "결핍 시 피부가 건조해지고 거칠어지며, 피부 상피세포 조직의 성장과 유지 및 점막 손상 방지에 필수적인 비타민입니다."
+    },
+    {
+        "rowid": 129,
+        "term": "비타민 A 결핍",
+        "category": "피부학",
+        "filename": "dictionary_audio_129.mp3",
+        "definition": "비타민 A가 부족하면 피부가 건조해지고 거칠어질 수 있으며, 피부 상피세포 조직의 성장과 유지 및 점막 손상 방지에 필수적인 비타민입니다."
+    },
+    {
+        "rowid": 173,
+        "term": "비타민 B2 (리보플라빈)",
+        "category": "피부학",
+        "filename": "dictionary_audio_173.mp3",
+        "definition": "리보플라빈이라고도 불리며, 녹색 채소류, 밀의 배아, 효모, 계란, 우유 등에 함유되어 있고 결핍 시 피부염을 일으킬 수 있습니다."
+    },
+    {
+        "rowid": 130,
+        "term": "비타민 C",
+        "category": "피부학",
+        "filename": "dictionary_audio_130.mp3",
+        "definition": "교원질(콜라겐) 형성에 중요한 역할을 하며, 야채를 고온에서 요리할 때 가장 파괴되기 쉬운 비타민입니다."
+    },
+    {
+        "rowid": 482,
+        "term": "비타민 C",
+        "category": "화장품학",
+        "filename": "dictionary_audio_482.mp3",
+        "definition": "교원질 형성에 중요한 역할을 하며, 고온에서 요리할 때 가장 파괴되기 쉬운 비타민입니다."
+    },
+    {
+        "rowid": 490,
+        "term": "비타민 D 결핍",
+        "category": "화장품학",
+        "filename": "dictionary_audio_490.mp3",
+        "definition": "성장기 어린이의 대사성 질환으로, 뼈 발육에 변형을 일으키는 구루병의 원인이 될 수 있습니다."
+    },
+    {
+        "rowid": 35,
+        "term": "빗/브러시 소독방법",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_35.mp3",
+        "definition": "재질에 관계없이 세제를 풀어 세척한 후 자외선 소독기에 넣는 것이 가장 적합합니다."
+    },
+    {
+        "rowid": 187,
+        "term": "뼈의 구조",
+        "category": "피부학",
+        "filename": "dictionary_audio_187.mp3",
+        "definition": "골막, 골수, 골조직 등이 포함됩니다."
+    },
+    {
+        "rowid": 488,
+        "term": "뼈의 기능",
+        "category": "화장품학",
+        "filename": "dictionary_audio_488.mp3",
+        "definition": "인체를 지탱하고, 지렛대 역할을 하며, 보호 작용과 무기질 저장 기능을 가집니다."
+    },
+    {
+        "rowid": 44,
+        "term": "사회보장 (사회보험)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_44.mp3",
+        "definition": "사회보험의 종류에 속하며, 소득보장 및 의료보장을 포함합니다."
+    },
+    {
+        "rowid": 285,
+        "term": "사회보장제도",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_285.mp3",
+        "definition": "국민의 소득과 의료를 보장하는 사회보험을 포함하는 제도로, 공중 보건학의 범위 중 보건 관리 분야에 속합니다."
+    },
+    {
+        "rowid": 323,
+        "term": "사회보험",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_323.mp3",
+        "definition": "국민의 질병, 실업, 노령 등으로 인한 사회적 위험을 보험 방식으로 대처하는 제도로, 소득 보장과 의료 보장을 포함합니다."
+    },
+    {
+        "rowid": 300,
+        "term": "살균",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_300.mp3",
+        "definition": "화학적 또는 물리적 수단을 사용하여 미생물을 죽이는 행위를 의미합니다."
+    },
+    {
+        "rowid": 111,
+        "term": "살균작용 기전 (산화 외)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_111.mp3",
+        "definition": "오존, 과망간산칼륨, 과산화수소는 산화에 의해 살균 작용을 합니다. 알코올은 산화에 의하지 않는 소독제입니다."
+    },
+    {
+        "rowid": 337,
+        "term": "살균작용 기전 (산화)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_337.mp3",
+        "definition": "산화에 의해 살균 작용을 하는 소독제에는 오존, 과망간산칼륨, 과산화수소 등이 있습니다. 알코올은 산화에 의한 작용이 아닙니다."
+    },
+    {
+        "rowid": 26,
+        "term": "상수 대장균 검출",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_26.mp3",
+        "definition": "상수(上水)에서 대장균 검출의 주된 의의는 오염의 지표가 된다는 것입니다."
+    },
+    {
+        "rowid": 445,
+        "term": "새니타이저",
+        "category": "화장품학",
+        "filename": "dictionary_audio_445.mp3",
+        "definition": "알코올을 주성분으로 하여 청결 및 소독을 주된 목적으로 하는 손 관리 제품입니다."
+    },
+    {
+        "rowid": 349,
+        "term": "샌딩 파일",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_349.mp3",
+        "definition": "자연네일이 매끄럽게 되도록 손톱 표면의 거칠음과 기복을 제거하는 데 사용하는 도구입니다."
+    },
+    {
+        "rowid": 661,
+        "term": "샌딩 파일 (Sanding File)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_661.mp3",
+        "definition": "**자연네일이 매끄럽게 되도록 손톱 표면의 거칠음과 기복을 제거하는 데 사용하는 도구입니다.**"
+    },
+    {
+        "rowid": 20,
+        "term": "생석회",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_20.mp3",
+        "definition": "하수도 주위에 흔히 사용되는 소독제입니다."
+    },
+    {
+        "rowid": 532,
+        "term": "생석회",
+        "category": "화장품학",
+        "filename": "dictionary_audio_532.mp3",
+        "definition": "하수도 주위에 흔히 사용되는 소독제이며, 이·미용업소의 쓰레기통, 하수구 소독에도 효과적입니다."
+    },
+    {
+        "rowid": 3,
+        "term": "석탄산 소독",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_3.mp3",
+        "definition": "단백질 응고작용이 있으며, 저온에서는 살균 효과가 떨어집니다. 금속기구 소독에 부적합하며, 포자 및 바이러스에는 효과적이지 않습니다."
+    },
+    {
+        "rowid": 307,
+        "term": "석탄산 소독",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_307.mp3",
+        "definition": "단백질 응고 작용이 있으나, 저온에서는 살균 효과가 떨어지고 금속 기구 소독에는 부적합합니다. 또한 포자 및 바이러스에는 효과적이지 않습니다."
+    },
+    {
+        "rowid": 527,
+        "term": "석탄산 소독",
+        "category": "화장품학",
+        "filename": "dictionary_audio_527.mp3",
+        "definition": "단백질 응고 작용이 있으며, 저온에서 살균 효과가 떨어지고 금속 기구 소독에 부적합합니다. 포자 및 바이러스에는 효과적이지 않습니다."
+    },
+    {
+        "rowid": 51,
+        "term": "석탄산계수",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_51.mp3",
+        "definition": "소독약의 살균력 지표로 가장 많이 이용되는 물질은 석탄산입니다."
+    },
+    {
+        "rowid": 54,
+        "term": "석탄산수소독 (이/미용기구)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_54.mp3",
+        "definition": "석탄산 3%, 물 97%의 수용액에 10분 이상 담가두는 소독 방법입니다."
+    },
+    {
+        "rowid": 674,
+        "term": "선택 가능한 관리방법 설명 (Explaining available care methods)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_674.mp3",
+        "definition": "네일 미용인이 고객에게 제공해야 하는 중요한 정보 중 하나입니다."
+    },
+    {
+        "rowid": 673,
+        "term": "선택 가능한 시술방법 설명 (Explaining available treatment methods)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_673.mp3",
+        "definition": "네일 미용인이 고객에게 제공해야 하는 중요한 정보 중 하나입니다."
+    },
+    {
+        "rowid": 281,
+        "term": "세계보건기구 (WHO) 보건행정 범위",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_281.mp3",
+        "definition": "세계보건기구에서 규정한 보건행정의 범위에는 보건관례기록 보존, 환경위생 및 감염병 관리, 모자보건 및 보건간호 등이 포함됩니다. 산업행정, 보건통계 및 만성병 관리는 포함되지 않습니다."
+    },
+    {
+        "rowid": 109,
+        "term": "세균 살균 (단백질 변성)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_109.mp3",
+        "definition": "세균의 단백질 변성과 응고작용에 의한 기전을 이용하여 살균하고자 할 때 주로 이용하는 방법은 가열입니다."
+    },
+    {
+        "rowid": 5,
+        "term": "세균 증식 최적 수소이온 농도",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_5.mp3",
+        "definition": "세균 증식에 가장 적합한 최적 수소이온 농도는 pH 6.0~8.0입니다."
+    },
+    {
+        "rowid": 313,
+        "term": "세균 증식 최적 수소이온 농도",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_313.mp3",
+        "definition": "대부분의 세균이 가장 잘 증식할 수 있는 최적의 수소이온 농도(pH) 범위는 pH 6.0~8.0입니다."
+    },
+    {
+        "rowid": 464,
+        "term": "세정제",
+        "category": "화장품학",
+        "filename": "dictionary_audio_464.mp3",
+        "definition": "피부의 생리적 균형에 영향을 덜 미치도록 개발되며, 대부분의 비누는 알칼리성 성질을 가집니다."
+    },
+    {
+        "rowid": 88,
+        "term": "소독",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_88.mp3",
+        "definition": "여러 가지 물리화학적 방법으로 병원성 미생물을 가능한 한 제거하여 사람에게 감염의 위험이 없도록 하는 것입니다."
+    },
+    {
+        "rowid": 297,
+        "term": "소독",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_297.mp3",
+        "definition": "여러 가지 물리적, 화학적 방법을 사용하여 병원성 미생물을 가능한 한 제거함으로써 사람에게 감염의 위험이 없도록 하는 과정입니다."
+    },
+    {
+        "rowid": 243,
+        "term": "소독기",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_243.mp3",
+        "definition": "이·미용 기구의 위생을 위해 사용되는 장비로, 공중위생관리법상 이·미용업소의 필수 시설 중 하나입니다."
+    },
+    {
+        "rowid": 336,
+        "term": "소독약의 살균력 지표",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_336.mp3",
+        "definition": "소독약의 살균력을 측정하는 데 가장 많이 이용되는 지표는 석탄산입니다."
+    },
+    {
+        "rowid": 33,
+        "term": "소독제 구비조건",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_33.mp3",
+        "definition": "높은 살균력을 가질 것, 인체에 해가 없을 것, 저렴하고 구입과 사용이 간편할 것이 요구됩니다. 용해성이 높아야 하고, 냄새가 강하지 않아야 합니다."
+    },
+    {
+        "rowid": 342,
+        "term": "소독제 구비조건",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_342.mp3",
+        "definition": "소독제는 높은 살균력을 가져야 하며, 인체에 해가 없고 저렴하며 구입과 사용이 간편해야 합니다. 용해성이 높아야 좋은 조건입니다."
+    },
+    {
+        "rowid": 68,
+        "term": "소독제 보관",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_68.mp3",
+        "definition": "일반적으로 소독제는 밀폐시켜 일광이 직사되지 않는 곳에 보존해야 하며, 염소제는 일광과 열에 의해 분해되지 않도록 냉암소에 보존하는 것이 좋습니다. 부식과 상관이 없으므로 보관 장소의 제한이 없다는 것은 틀린 설명입니다."
+    },
+    {
+        "rowid": 249,
+        "term": "소독제 사용 및 보존 주의사항",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_249.mp3",
+        "definition": "소독제는 일반적으로 밀폐시켜 일광이 직사되지 않는 곳에 보존해야 하며, 부식성이 강한 경우 보관 장소에 제한이 있습니다."
+    },
+    {
+        "rowid": 18,
+        "term": "소독제 사용 주의사항",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_18.mp3",
+        "definition": "소독제 취급 방법, 농도 표시, 소독제 병의 세균 오염에 주의해야 합니다."
+    },
+    {
+        "rowid": 308,
+        "term": "소독제 희석 농도 (승홍수)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_308.mp3",
+        "definition": "소독용 승홍수의 적정 희석 농도는 0.1~0.5%입니다."
+    },
+    {
+        "rowid": 309,
+        "term": "소독제 희석 시 주의사항",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_309.mp3",
+        "definition": "소독제를 수돗물로 희석하여 사용할 경우, 물의 경도(물속 미네랄 함량)가 소독 효과에 영향을 미칠 수 있으므로 가장 주의해야 합니다."
+    },
+    {
+        "rowid": 753,
+        "term": "소지 손톱 성장 (Pinky nail growth)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_753.mp3",
+        "definition": "가장 빠르게 자란다는 설명은 사실과 다릅니다."
+    },
+    {
+        "rowid": 365,
+        "term": "소프트 젤 (Soft gel)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_365.mp3",
+        "definition": "UV 젤의 한 종류로, 아세톤에 녹지 않습니다."
+    },
+    {
+        "rowid": 594,
+        "term": "소프트 젤 (Soft gel)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_594.mp3",
+        "definition": "젤 네일의 한 종류로 **아세톤에 녹습니다.**"
+    },
+    {
+        "rowid": 202,
+        "term": "손 근육",
+        "category": "피부학",
+        "filename": "dictionary_audio_202.mp3",
+        "definition": "바깥쪽뼈사이근(장측골간근), 등쪽뼈사이근(배측골간근), 새끼맞섬근(소지대립근) 등이 있습니다."
+    },
+    {
+        "rowid": 334,
+        "term": "손 소독 방법 (시술자)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_334.mp3",
+        "definition": "이·미용 작업 시 시술자는 흐르는 물에 비누로 깨끗이 씻고, 시술 전 70% 농도의 알코올을 적신 솜으로 소독해야 합니다. 락스액에 담그는 것은 적합하지 않습니다."
+    },
+    {
+        "rowid": 188,
+        "term": "손·발톱 성장 특성",
+        "category": "피부학",
+        "filename": "dictionary_audio_188.mp3",
+        "definition": "남성이 여성보다, 여름철에 더 빨리 자라며, 발톱의 성장 속도는 손톱의 1/2 정도입니다. 연령이 젊을수록 손톱이 더 빨리 자랍니다."
+    },
+    {
+        "rowid": 205,
+        "term": "손가락 뼈의 기능",
+        "category": "피부학",
+        "filename": "dictionary_audio_205.mp3",
+        "definition": "지지 기능, 보호 작용, 운동 기능이 있습니다."
+    },
+    {
+        "rowid": 170,
+        "term": "손가락뼈 (수지골)",
+        "category": "피부학",
+        "filename": "dictionary_audio_170.mp3",
+        "definition": "손가락 마디에 있는 뼈로, 기절골, 말절골, 중절골 등으로 구성되며, 총 14개입니다."
+    },
+    {
+        "rowid": 399,
+        "term": "손가락뼈 (수지골)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_399.mp3",
+        "definition": "손가락 마디에 있는 뼈로서 총 14개로 구성되어 있습니다. 기절골, 중절골, 말절골 등으로 나뉩니다."
+    },
+    {
+        "rowid": 663,
+        "term": "손가락뼈 (수지골, Phalanges)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_663.mp3",
+        "definition": "**손가락 마디에 있는 뼈로서 총 14개로 구성되어 있습니다.**"
+    },
+    {
+        "rowid": 688,
+        "term": "손가락의 뼈 구조 (Bone structure of fingers)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_688.mp3",
+        "definition": "한 손은 손목뼈 8개, 손바닥뼈 5개, 손가락뼈 14개로 총 27개의 뼈로 구성되어 있습니다."
+    },
+    {
+        "rowid": 396,
+        "term": "손과 발의 뼈 구조",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_396.mp3",
+        "definition": "한 손은 손목뼈 8개, 손바닥뼈 5개, 손가락뼈 14개로 총 27개의 뼈로 구성되며, 한 발은 발목뼈 7개, 발바닥뼈 5개, 발가락뼈 14개로 총 26개의 뼈로 구성됩니다."
+    },
+    {
+        "rowid": 163,
+        "term": "손목뼈",
+        "category": "피부학",
+        "filename": "dictionary_audio_163.mp3",
+        "definition": "손목을 구성하는 뼈로, 8개의 작고 다른 뼈들이 두 줄로 손목에 위치하고 있습니다."
+    },
+    {
+        "rowid": 397,
+        "term": "손목뼈 (수근골)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_397.mp3",
+        "definition": "손목을 구성하는 뼈로, 8개의 작고 다른 뼈들이 두 줄로 손목에 위치하고 있습니다."
+    },
+    {
+        "rowid": 690,
+        "term": "손목뼈 (수근골, Carpal bones)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_690.mp3",
+        "definition": "손목을 구성하는 뼈로 8개의 작고 다른 뼈들이 두 줄로 손목에 위치하고 있습니다."
+    },
+    {
+        "rowid": 401,
+        "term": "손의 근육 (굴근)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_401.mp3",
+        "definition": "손목을 굽히고 손가락을 구부리는 데 작용하는 근육을 통칭하는 용어입니다."
+    },
+    {
+        "rowid": 400,
+        "term": "손의 근육 (벌레근/충양근)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_400.mp3",
+        "definition": "손의 중간근(중수근)에 속하며, 손목을 굽히고 손가락을 구부리는 데 작용하는 근육입니다."
+    },
+    {
+        "rowid": 402,
+        "term": "손의 근육 (외전근)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_402.mp3",
+        "definition": "손가락과 손가락 사이가 붙지 않고 벌어지게 하는 외향에 작용하는 손등의 근육입니다."
+    },
+    {
+        "rowid": 161,
+        "term": "손의 뼈 구조",
+        "category": "피부학",
+        "filename": "dictionary_audio_161.mp3",
+        "definition": "손목뼈 8개, 손바닥뼈 5개, 손가락뼈 14개로 총 27개의 뼈로 구성되어 있습니다."
+    },
+    {
+        "rowid": 684,
+        "term": "손톱 강화제 사용 빈도수 (Frequency of nail strengthener use)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_684.mp3",
+        "definition": "손톱이 나빠지는 후천적 요인 중 하나로 잘못 알려진 개념입니다."
+    },
+    {
+        "rowid": 387,
+        "term": "손톱 성장",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_387.mp3",
+        "definition": "손톱은 매트릭스(조모)에서 성장이 진행되며, 임신 기간이나 여름철에 더 빨리 자랍니다. 소지 손톱이 가장 느리게 자라고, 중지 손톱이 가장 빠릅니다. 발톱의 성장 속도는 손톱의 성장 속도보다 약 1/2 정도 느립니다."
+    },
+    {
+        "rowid": 711,
+        "term": "손톱 유분기 제거 (Nail oil removal)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_711.mp3",
+        "definition": "네일 폴리시를 바르기 전에 유분기를 깨끗하게 제거해야 합니다."
+    },
+    {
+        "rowid": 724,
+        "term": "손톱 저장 기능 (Nail storage function)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_724.mp3",
+        "definition": "진피조직이 신체 중 가장 큰 저장기관으로 각종 영양분과 수분을 보유하고 있다는 설명은 손톱의 저장 기능과 관련하여 틀린 설명입니다."
+    },
+    {
+        "rowid": 648,
+        "term": "손톱 파일링 (Nail Filing)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_648.mp3",
+        "definition": "손톱 모양을 만들 때 **한 방향으로 시술해야 자연 네일의 손상을 줄일 수 있습니다.**"
+    },
+    {
+        "rowid": 748,
+        "term": "손톱의 경도 (Nail hardness)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_748.mp3",
+        "definition": "손톱의 경도는 함유된 수분의 함량이나 각질의 조성에 따라 다릅니다."
+    },
+    {
+        "rowid": 199,
+        "term": "손톱의 구성 성분",
+        "category": "피부학",
+        "filename": "dictionary_audio_199.mp3",
+        "definition": "아미노산과 시스테인, 그리고 단백질인 케라틴이 많이 함유되어 있으며, 죽은 세포로 구성되어 있습니다."
+    },
+    {
+        "rowid": 389,
+        "term": "손톱의 구조 (네일 베드/조상)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_389.mp3",
+        "definition": "손톱의 본체가 놓여 있는 부위로, 네일 베드의 모세혈관으로부터 산소를 공급받습니다."
+    },
+    {
+        "rowid": 390,
+        "term": "손톱의 구조 (루눌라/반월)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_390.mp3",
+        "definition": "매트릭스와 네일 베드가 만나는 부분으로, 건강한 손톱에서 선명하고 커야 한다는 주장은 옳지 않습니다."
+    },
+    {
+        "rowid": 388,
+        "term": "손톱의 구조 (매트릭스/조모)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_388.mp3",
+        "definition": "손톱의 성장이 진행되는 곳으로, 이상이 생기면 손톱의 변형을 가져옵니다. 모세혈관, 림프, 신경 조직이 있습니다."
+    },
+    {
+        "rowid": 391,
+        "term": "손톱의 구조 (프리에지/자유연)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_391.mp3",
+        "definition": "손톱의 끝부분으로 네일 베드와 분리되어 있으며, 네일의 길이와 모양을 자유롭게 조절할 수 있는 부분입니다."
+    },
+    {
+        "rowid": 392,
+        "term": "손톱의 구조 (하이포니키움/하조피)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_392.mp3",
+        "definition": "손톱 아래 살과 연결된 끝부분으로, 박테리아의 침입을 막아주는 기능을 합니다."
+    },
+    {
+        "rowid": 147,
+        "term": "손톱의 기능",
+        "category": "피부학",
+        "filename": "dictionary_audio_147.mp3",
+        "definition": "물건을 잡거나 성상을 구별하고, 작은 물건을 들어 올리며, 방어 및 공격 기능이 있습니다. 또한 손끝과 발끝을 외부 자극으로부터 보호하며, 미적·장식적 기능도 수행합니다."
+    },
+    {
+        "rowid": 641,
+        "term": "손톱의 기능 (Functions of nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_641.mp3",
+        "definition": "**손끝과 발끝을 외부 자극으로부터 보호하고, 물건을 잡거나 성상을 구별하는 기능, 작은 물건을 들어 올리는 기능, 방어와 공격의 미적·장식적 기능이 있습니다.**"
+    },
+    {
+        "rowid": 675,
+        "term": "손톱의 본체 (Nail body)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_675.mp3",
+        "definition": "각질층이 변형된 것으로 얇은 층이 겹으로 이루어져 단단한 층을 이루고 있습니다."
+    },
+    {
+        "rowid": 386,
+        "term": "손톱의 생리적 특성",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_386.mp3",
+        "definition": "일반적으로 하루 평균 0.1~0.15mm 정도 자라며, 경단백질인 케라틴과 이를 조성하는 아미노산 등으로 구성됩니다. 손톱의 본체는 각질층이 변형된 것입니다."
+    },
+    {
+        "rowid": 611,
+        "term": "손톱의 성장 (Nail growth)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_611.mp3",
+        "definition": "겨울보다 여름이 잘 자라며, 손톱 손상으로 조갑이 탈락되고 회복되는 데 6개월 정도 걸릴 수 있습니다."
+    },
+    {
+        "rowid": 733,
+        "term": "손톱의 수분 함유량 (Nail moisture content)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_733.mp3",
+        "definition": "건강한 손톱은 약 12~18%의 수분을 함유해야 합니다."
+    },
+    {
+        "rowid": 395,
+        "term": "손톱의 역할 및 기능",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_395.mp3",
+        "definition": "물건을 잡거나 긁을 때, 작은 물건을 들어 올릴 때, 방어와 공격의 기능, 손끝과 발끝을 외부 자극으로부터 보호하는 기능 등이 있습니다. 몸을 지탱해주는 기능이나 노폐물 분비 기능은 없습니다."
+    },
+    {
+        "rowid": 520,
+        "term": "손톱의 역할 및 기능",
+        "category": "화장품학",
+        "filename": "dictionary_audio_520.mp3",
+        "definition": "물건을 잡거나 성상을 구별하고, 작은 물건을 들어 올리며, 방어와 공격의 기능을 합니다. 몸을 지탱해주는 기능은 아닙니다."
+    },
+    {
+        "rowid": 200,
+        "term": "손톱의 일반적 특성",
+        "category": "피부학",
+        "filename": "dictionary_audio_200.mp3",
+        "definition": "피부의 부속물로, 신경, 혈관, 털이 없으며 반투명의 각질판입니다."
+    },
+    {
+        "rowid": 127,
+        "term": "손톱의 지각 신경",
+        "category": "피부학",
+        "filename": "dictionary_audio_127.mp3",
+        "definition": "지각 신경이 집중되어 있는 반투명의 각질판입니다."
+    },
+    {
+        "rowid": 454,
+        "term": "수렴화장수",
+        "category": "화장품학",
+        "filename": "dictionary_audio_454.mp3",
+        "definition": "아스트린젠트라고도 불리며, 지성 및 복합성 피부에 효과적으로 사용되는 화장수입니다."
+    },
+    {
+        "rowid": 11,
+        "term": "수인성 감염병",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_11.mp3",
+        "definition": "세균성 이질 등이 속하는 감염병으로, 물을 통해 전파됩니다."
+    },
+    {
+        "rowid": 289,
+        "term": "수인성 감염병",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_289.mp3",
+        "definition": "오염된 물을 매개로 전파되는 감염병을 의미하며, 세균성 이질이 대표적인 예시입니다."
+    },
+    {
+        "rowid": 90,
+        "term": "숙박업",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_90.mp3",
+        "definition": "손님이 잠을 자고 머물 수 있도록 시설 및 설비 등의 서비스를 제공하는 영업을 말합니다."
+    },
+    {
+        "rowid": 218,
+        "term": "숙박업",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_218.mp3",
+        "definition": "손님이 잠을 자고 머물 수 있도록 시설 및 설비 등의 서비스를 제공하는 영업을 말합니다."
+    },
+    {
+        "rowid": 325,
+        "term": "숙주",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_325.mp3",
+        "definition": "병원체가 침입하여 증식하거나 기생하는 유기체를 의미하며, 감염병 유행의 3대 요소 중 하나입니다."
+    },
+    {
+        "rowid": 705,
+        "term": "스마일 라인 (Smile Line)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_705.mp3",
+        "definition": "손톱의 상태에 따라 라인의 깊이를 조절할 수 있고 깨끗하고 선명한 라인을 만들어야 하며, 좌우 대칭의 밸런스가 중요합니다. 빠른 시간에 시술해서 얼룩지지 않도록 해야 합니다."
+    },
+    {
+        "rowid": 570,
+        "term": "스마일 라인 (네일)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_570.mp3",
+        "definition": "프렌치 스컬프처나 컬러링 시 형성되는 라인으로, 깨끗하고 선명하며 좌우 대칭을 이루어야 합니다."
+    },
+    {
+        "rowid": 588,
+        "term": "스퀘어형 (Square shape)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_588.mp3",
+        "definition": "파고드는 발톱을 예방하기 위한 발톱 모양으로 적합하며, 다른 쉐입보다 강한 느낌을 주고 대회용으로 많이 사용됩니다."
+    },
+    {
+        "rowid": 657,
+        "term": "슬림 라인 (Slim Line)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_657.mp3",
+        "definition": "**폴리시를 바르는 방법 중 손톱이 길고 가늘게 보이도록 하기 위해 양쪽 사이드 부위를 남겨두는 컬러링 방법입니다.**"
+    },
+    {
+        "rowid": 561,
+        "term": "슬림 라인 (컬러링)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_561.mp3",
+        "definition": "손톱이 길고 가늘게 보이도록 하기 위해 손톱 양쪽 사이드 부위를 남겨두는 컬러링 방법입니다."
+    },
+    {
+        "rowid": 359,
+        "term": "슬림 라인 컬러링",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_359.mp3",
+        "definition": "폴리시를 바르는 방법 중 손톱이 길고 가늘게 보이도록 하기 위해 양쪽 사이드 부위를 남겨두는 컬러링 방법입니다."
+    },
+    {
+        "rowid": 634,
+        "term": "습식 매니큐어 (Wet manicure)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_634.mp3",
+        "definition": "**가장 기본적인 네일 관리법으로 손톱 모양 만들기, 큐티클 정리, 마사지, 컬러링 등을 포함합니다.**"
+    },
+    {
+        "rowid": 650,
+        "term": "습식 매니큐어 시술 (Wet Manicure Procedure)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_650.mp3",
+        "definition": "베이스코트를 가능한 얇게 1회 전체에 바르고, 벗겨짐을 방지하기 위해 도포한 폴리시를 완전히 커버하여 탑 코트를 바르며, 프리엣지 부분까지 깔끔하게 바릅니다."
+    },
+    {
+        "rowid": 715,
+        "term": "습식 매니큐어 첫 절차 (First step in Wet Manicure)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_715.mp3",
+        "definition": "손 소독하기입니다."
+    },
+    {
+        "rowid": 353,
+        "term": "습식매니큐어",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_353.mp3",
+        "definition": "손톱모양 만들기, 큐티클 정리, 마사지, 컬러링 등을 포함하는 가장 기본적인 네일 관리법입니다. 시술 전 손 소독이 가장 먼저 이루어집니다."
+    },
+    {
+        "rowid": 558,
+        "term": "습식매니큐어",
+        "category": "화장품학",
+        "filename": "dictionary_audio_558.mp3",
+        "definition": "손톱 모양 만들기, 큐티클 정리, 마사지, 컬러링 등을 포함하는 가장 기본적인 네일 관리법입니다."
+    },
+    {
+        "rowid": 528,
+        "term": "승홍수",
+        "category": "화장품학",
+        "filename": "dictionary_audio_528.mp3",
+        "definition": "금속 제품의 기구 소독에 적합하지 않으며, 소독용 희석 농도는 0.1~0.5%가 적합합니다."
+    },
+    {
+        "rowid": 4,
+        "term": "승홍수 희석 농도",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_4.mp3",
+        "definition": "소독용 승홍수의 적합한 희석 농도는 0.1~0.5%입니다."
+    },
+    {
+        "rowid": 107,
+        "term": "시술자 손 소독 방법",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_107.mp3",
+        "definition": "흐르는 물에 비누로 깨끗이 씻고, 시술 전 70% 농도의 알코올을 적신 솜으로 깨끗이 씻으며, 세척액을 넣은 미온수와 솔을 이용하여 깨끗하게 닦는 것이 포함됩니다. 락스액에 충분히 담갔다가 깨끗이 헹구는 것은 적합하지 않습니다."
+    },
+    {
+        "rowid": 100,
+        "term": "신체 생리기능 조절 영양소",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_100.mp3",
+        "definition": "5대 영양소 중 신체의 생리기능 조절에 주로 작용하는 것은 비타민과 무기질입니다."
+    },
+    {
+        "rowid": 339,
+        "term": "실내 공기 관리 (환기)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_339.mp3",
+        "definition": "네일미용 작업 시 실내 공기 환기는 자연환기와 신선한 공기 유입을 고려하여 창문을 설치하고, 공기보다 무거운 성분이 있으므로 환기구를 아래쪽에도 설치해야 합니다."
+    },
+    {
+        "rowid": 316,
+        "term": "실내 공기 오염 지표",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_316.mp3",
+        "definition": "실내 공기 오염 정도를 판단하는 데 널리 사용되는 지표 물질은 이산화탄소(CO2)입니다."
+    },
+    {
+        "rowid": 315,
+        "term": "실내 쾌적 습도",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_315.mp3",
+        "definition": "이·미용업소와 같은 실내 공간에서 사람이 쾌적함을 느끼는 습도 범위는 일반적으로 40~70%입니다."
+    },
+    {
+        "rowid": 102,
+        "term": "실내공기 오염 지표",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_102.mp3",
+        "definition": "실내공기 오염의 지표로 널리 사용되는 것은 이산화탄소(CO2)입니다."
+    },
+    {
+        "rowid": 49,
+        "term": "쓰레기통/하수구 소독",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_49.mp3",
+        "definition": "이/미용업소 쓰레기통, 하수구 소독에 생석회, 석회유가 효과적입니다."
+    },
+    {
+        "rowid": 731,
+        "term": "아래로 향한 손톱 (Claw nail)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_731.mp3",
+        "definition": "특정 형태의 네일 팁 적용 방법을 필요로 하는 손톱입니다."
+    },
+    {
+        "rowid": 575,
+        "term": "아미노산",
+        "category": "화장품학",
+        "filename": "dictionary_audio_575.mp3",
+        "definition": "단백질을 조성하는 기본 단위로, 손톱의 구성 성분이기도 합니다."
+    },
+    {
+        "rowid": 640,
+        "term": "아미노산 (Amino acid)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_640.mp3",
+        "definition": "손톱의 주요 구성 요소 중 하나입니다."
+    },
+    {
+        "rowid": 456,
+        "term": "아줄렌",
+        "category": "화장품학",
+        "filename": "dictionary_audio_456.mp3",
+        "definition": "카모마일에서 얻어지는 성분입니다."
+    },
+    {
+        "rowid": 716,
+        "term": "아크릴 프렌치 스컬프처 (Acrylic French Sculpture)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_716.mp3",
+        "definition": "선명하고 균일하며 좌우 대칭의 스마일 라인을 형성하는 것이 중요합니다."
+    },
+    {
+        "rowid": 368,
+        "term": "아크릴릭 네일",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_368.mp3",
+        "definition": "네일 폼을 사용하여 다양한 형태로 조형이 가능한 인조 네일입니다. 물어뜯는 손톱을 교정하는 데 사용할 수 있습니다."
+    },
+    {
+        "rowid": 550,
+        "term": "아크릴릭 네일",
+        "category": "화장품학",
+        "filename": "dictionary_audio_550.mp3",
+        "definition": "네일 폼을 사용하여 다양한 형태로 조형이 가능하며, 공기 방울이 생기는 것은 촉촉하게 젖은 브러시 사용으로 나타나지 않습니다."
+    },
+    {
+        "rowid": 683,
+        "term": "아크릴릭 네일 (Acrylic Nail)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_683.mp3",
+        "definition": "네일 폼을 사용하여 다양한 형태로 조형이 가능하며, 투톤 스캅춰인 프렌치 스캅춰에 적용할 수 있습니다. 물어뜯는 손톱에도 사용될 수 있습니다."
+    },
+    {
+        "rowid": 591,
+        "term": "아크릴릭 네일 공기방울 (Air bubbles in acrylic nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_591.mp3",
+        "definition": "인조 네일에서 공기방울이 생길 수 있으며, 이는 시술 과정에서 발생할 수 있는 현상입니다."
+    },
+    {
+        "rowid": 592,
+        "term": "아크릴릭 네일 변색 (Discoloration of acrylic nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_592.mp3",
+        "definition": "인조 네일이 노랗게 변색되는 것은 제품과 시술 과정에서 발생하며, 보수가 필요합니다."
+    },
+    {
+        "rowid": 371,
+        "term": "아크릴릭 네일 보수",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_371.mp3",
+        "definition": "심하게 들뜬 부분은 파일과 니퍼를 사용하여 잘라내고 경계가 없도록 파일링 한 후, 새로 자라난 손톱 부분에 프라이머를 바르고 아크릴 화장물을 올려 자연스럽게 연결해 주어야 합니다."
+    },
+    {
+        "rowid": 623,
+        "term": "아크릴릭 네일 제거 (Acrylic nail removal)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_623.mp3",
+        "definition": "솜에 아세톤을 적셔 호일로 감싸 30분 정도 불린 후 오렌지 우드스틱으로 밀어서 떼어내는 방법으로 제거합니다."
+    },
+    {
+        "rowid": 370,
+        "term": "아크릴릭 네일 제거 방법",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_370.mp3",
+        "definition": "솜에 아세톤을 적셔 호일로 감싸 30분 정도 불린 후 오렌지 우드스틱으로 밀어서 떼어내는 것이 가장 적합합니다. 파일링만으로 제거하는 것은 원칙이 아닙니다."
+    },
+    {
+        "rowid": 369,
+        "term": "아크릴릭 네일 프라이머",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_369.mp3",
+        "definition": "손톱 표면의 유·수분을 제거하고 건조시켜 아크릴의 접착력을 강하게 해주는 재료입니다. 인조 네일 전체에 사용하며 피부에 닿으면 화상을 입힐 수 있습니다."
+    },
+    {
+        "rowid": 610,
+        "term": "아크릴릭 보수 (Acrylic repair)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_610.mp3",
+        "definition": "**심하게 들뜬 부분을 파일과 니퍼로 잘라내고 경계가 없도록 파일링하며, 새로 자라난 손톱 부분에 에칭을 주고 프라이머를 바른 후 아크릴 화장물을 올려 보수합니다.**"
+    },
+    {
+        "rowid": 744,
+        "term": "아크릴릭 보수 과정 (Acrylic repair process)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_744.mp3",
+        "definition": "들뜬 부분의 경계를 파일링하며, 아크릴릭 표면이 단단하게 굳은 후에 파일링합니다. 새로 자라난 자연 손톱 부분에 프라이머를 바르며, 들뜬 부분에 오일 도포 후 큐티클을 정리하는 것은 적절하지 않습니다."
+    },
+    {
+        "rowid": 655,
+        "term": "아크릴릭 브러시 (Acrylic Brush)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_655.mp3",
+        "definition": "아크릴릭 파우더로 볼을 만들어 인조 손톱을 만들 때 사용합니다."
+    },
+    {
+        "rowid": 567,
+        "term": "아크릴릭 스캅춰",
+        "category": "화장품학",
+        "filename": "dictionary_audio_567.mp3",
+        "definition": "네일 폼을 사용하여 다양한 형태로 조형이 가능한 인조 네일 시술입니다."
+    },
+    {
+        "rowid": 643,
+        "term": "아크릴릭 스캅춰 (Acrylic Sculpture)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_643.mp3",
+        "definition": "**네일 폼을 사용하여 다양한 형태로 조형이 가능하며, 투톤 스캅춰인 프렌치 스캅춰에도 적용할 수 있습니다.**"
+    },
+    {
+        "rowid": 374,
+        "term": "아크릴릭 스캅춰 핀칭 (Pinching)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_374.mp3",
+        "definition": "아크릴릭 시술 시 C커브 형성에 도움을 주기 위해 손톱을 꼬집듯이 잡아주는 기술입니다."
+    },
+    {
+        "rowid": 656,
+        "term": "아크릴릭 폼지 (Acrylic Form)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_656.mp3",
+        "definition": "팁 없이 아크릴릭 파우더만을 가지고 네일을 연장할 때 사용하는 일종의 받침대 역할을 합니다."
+    },
+    {
+        "rowid": 742,
+        "term": "아크릴릭 프라이머 충분한 양 도포 (Applying sufficient primer)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_742.mp3",
+        "definition": "충분한 양으로 여러 번 도포해야 한다는 설명은 사실과 다릅니다."
+    },
+    {
+        "rowid": 31,
+        "term": "아포 (세균)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_31.mp3",
+        "definition": "미생물의 증식을 억제하는 영양 고갈과 건조 등 불리한 환경 속에서 생존하기 위하여 세균이 생성하는 것입니다."
+    },
+    {
+        "rowid": 301,
+        "term": "아포 (포자)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_301.mp3",
+        "definition": "미생물이 영양 고갈, 건조 등 불리한 환경 속에서 생존하기 위해 형성하는 저항성 강한 형태로, 일반적인 소독 방법으로는 사멸시키기 어렵습니다."
+    },
+    {
+        "rowid": 530,
+        "term": "아포 (포자)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_530.mp3",
+        "definition": "미생물의 증식을 억제하는 불리한 환경(영양 고갈, 건조 등) 속에서 생존하기 위해 세균이 생성하는 것입니다."
+    },
+    {
+        "rowid": 449,
+        "term": "안드로겐",
+        "category": "화장품학",
+        "filename": "dictionary_audio_449.mp3",
+        "definition": "피지 분비를 촉진하여 여드름을 유발할 수 있는 호르몬입니다."
+    },
+    {
+        "rowid": 165,
+        "term": "안드로겐 (Androgen)",
+        "category": "피부학",
+        "filename": "dictionary_audio_165.mp3",
+        "definition": "여드름을 유발하는 호르몬입니다."
+    },
+    {
+        "rowid": 739,
+        "term": "알레르기 반응 (Allergic reaction)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_739.mp3",
+        "definition": "네일제품으로 인한 알레르기 반응이 생길 수 있으므로 원인이 되는 제품의 사용을 멈추도록 해야 합니다."
+    },
+    {
+        "rowid": 431,
+        "term": "알코올 (화장품 원료)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_431.mp3",
+        "definition": "화장품 원료로 사용되며, 다른 물질을 용해하고 소독 작용이 있어 화장수나 양모제 등에 사용됩니다. 피부에 자극을 줄 수도 있습니다."
+    },
+    {
+        "rowid": 310,
+        "term": "알코올 소독",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_310.mp3",
+        "definition": "70~80% 농도의 알코올은 이·미용실 기구(가위, 레이저) 소독에 적합하며, 손 소독에도 사용됩니다. 30% 용액은 소독력이 매우 낮아 부적절합니다."
+    },
+    {
+        "rowid": 533,
+        "term": "알코올 소독",
+        "category": "화장품학",
+        "filename": "dictionary_audio_533.mp3",
+        "definition": "일반적으로 70~80% 농도의 알코올이 효과적인 소독제로 사용됩니다."
+    },
+    {
+        "rowid": 726,
+        "term": "알코올 작용 (Alcohol action)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_726.mp3",
+        "definition": "다른 물질과 혼합하여 그것을 녹이는 성질이 있으며, 소독작용이 있어 화장수, 양모제 등에 사용됩니다. 흡수작용이 강하여 건조 목적으로 사용한다는 설명은 틀린 설명입니다. 피부에 자극을 줄 수도 있습니다."
+    },
+    {
+        "rowid": 67,
+        "term": "액체염소",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_67.mp3",
+        "definition": "음용수 소독에 사용되는 소독제입니다."
+    },
+    {
+        "rowid": 694,
+        "term": "액티베이터 (Activator)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_694.mp3",
+        "definition": "젤 네일 또는 랩 시스템에서 경화를 촉진하는 데 사용되는 재료입니다."
+    },
+    {
+        "rowid": 30,
+        "term": "양이온성 계면활성제",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_30.mp3",
+        "definition": "계면활성제 중 가장 살균력이 강합니다."
+    },
+    {
+        "rowid": 46,
+        "term": "양충병 (쯔쯔가무시)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_46.mp3",
+        "definition": "진드기에 의해 매개될 수 있는 감염병입니다."
+    },
+    {
+        "rowid": 734,
+        "term": "엄지 손톱 성장 (Thumb nail growth)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_734.mp3",
+        "definition": "손톱의 성장 속도 중 가장 느립니다."
+    },
+    {
+        "rowid": 547,
+        "term": "에그쉘 네일 (조갑연화증)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_547.mp3",
+        "definition": "부드럽고 가늘며 하얗게 되어 네일 끝이 굴곡진 상태의 증상으로, 질병, 다이어트, 신경성 등에서 기인될 수 있습니다."
+    },
+    {
+        "rowid": 466,
+        "term": "에멀전",
+        "category": "화장품학",
+        "filename": "dictionary_audio_466.mp3",
+        "definition": "두 가지 또는 그 이상의 액상 물질이 균일하게 혼합되어 있는 형태의 화장품입니다."
+    },
+    {
+        "rowid": 425,
+        "term": "에센셜 오일",
+        "category": "화장품학",
+        "filename": "dictionary_audio_425.mp3",
+        "definition": "식물의 꽃, 잎, 줄기, 뿌리, 씨, 과피, 수지 등에서 방향성이 높은 물질을 추출한 휘발성 오일입니다."
+    },
+    {
+        "rowid": 472,
+        "term": "에센셜 오일 보관 방법",
+        "category": "화장품학",
+        "filename": "dictionary_audio_472.mp3",
+        "definition": "뚜껑을 닫아 직사광선을 피하고 통풍이 잘되는 곳에 보관해야 하며, 투명하거나 공기가 통하는 용기에 보관해서는 안 됩니다."
+    },
+    {
+        "rowid": 179,
+        "term": "에크린 땀샘 (소한선)",
+        "category": "피부학",
+        "filename": "dictionary_audio_179.mp3",
+        "definition": "주로 발바닥과 손바닥에 가장 많이 분포되어 있습니다."
+    },
+    {
+        "rowid": 506,
+        "term": "에크린 땀샘 (소한선)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_506.mp3",
+        "definition": "주로 체온 조절을 담당하며, 발바닥에 가장 많이 분포되어 있는 땀샘입니다."
+    },
+    {
+        "rowid": 331,
+        "term": "에탄올 (Ethanol)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_331.mp3",
+        "definition": "알코올의 일종으로 소독제로 사용되며, 70~80% 농도가 효과적입니다."
+    },
+    {
+        "rowid": 154,
+        "term": "에포니키움",
+        "category": "피부학",
+        "filename": "dictionary_audio_154.mp3",
+        "definition": "네일 매트릭스를 보호하며, 아래편은 끈적한 형질로 되어 있고, 부상 시 영구적인 손상을 초래할 수 있습니다."
+    },
+    {
+        "rowid": 612,
+        "term": "에포니키움 (Eponychium)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_612.mp3",
+        "definition": "네일 매트릭스를 보호하며, 부상은 영구적인 손상을 초래할 수 있습니다."
+    },
+    {
+        "rowid": 393,
+        "term": "에포니키움 (조상피)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_393.mp3",
+        "definition": "네일 매트릭스를 병원균으로부터 보호하며, 에포니키움 위에는 큐티클이 존재하지 않습니다."
+    },
+    {
+        "rowid": 139,
+        "term": "엘라스틴",
+        "category": "피부학",
+        "filename": "dictionary_audio_139.mp3",
+        "definition": "동물성 단백질의 일종으로, 피부 탄력 유지에 매우 중요한 역할을 하며 피부 파열을 방지하는 스프링 역할을 합니다."
+    },
+    {
+        "rowid": 414,
+        "term": "엘라스틴",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_414.mp3",
+        "definition": "피부의 탄력 유지에 매우 중요한 역할을 하며 피부의 파열을 방지하는 스프링 역할을 하는 동물성 단백질입니다."
+    },
+    {
+        "rowid": 434,
+        "term": "엘라스틴",
+        "category": "화장품학",
+        "filename": "dictionary_audio_434.mp3",
+        "definition": "동물성 단백질로, 피부의 탄력 유지에 중요하며 피부 파열을 방지하는 스프링 역할을 합니다."
+    },
+    {
+        "rowid": 142,
+        "term": "여드름 피부 화장품 성분",
+        "category": "피부학",
+        "filename": "dictionary_audio_142.mp3",
+        "definition": "캄퍼, 로즈마리 추출물, 하마멜리스 등이 여드름 피부에 적합한 화장품 성분입니다."
+    },
+    {
+        "rowid": 311,
+        "term": "역성비누",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_311.mp3",
+        "definition": "금속제품의 기구 소독에 사용되는 소독제 중 하나로, 계면활성제 중 살균력이 가장 강한 양이온성 계면활성제에 해당합니다."
+    },
+    {
+        "rowid": 529,
+        "term": "역성비누",
+        "category": "화장품학",
+        "filename": "dictionary_audio_529.mp3",
+        "definition": "계면활성제 중 살균력이 가장 강한 양이온성 계면활성제입니다."
+    },
+    {
+        "rowid": 76,
+        "term": "역학",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_76.mp3",
+        "definition": "인간 집단을 대상으로 질병 발생과 그 원인을 탐구하는 학문입니다."
+    },
+    {
+        "rowid": 53,
+        "term": "열탕소독 (이/미용기구)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_53.mp3",
+        "definition": "섭씨 100℃ 이상의 물속에 10분 이상 끓여주는 방법입니다."
+    },
+    {
+        "rowid": 333,
+        "term": "열탕소독 후 처리",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_333.mp3",
+        "definition": "기구를 끓이거나 증기소독한 후에는 수분을 잘 닦아내고 엷게 기름칠을 한 후 자외선 소독기에 넣어 보관해야 합니다. 탄산나트륨을 바르는 것은 적합하지 않습니다."
+    },
+    {
+        "rowid": 8,
+        "term": "영아사망률",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_8.mp3",
+        "definition": "영아사망률을 계산하는 공식이 있습니다."
+    },
+    {
+        "rowid": 234,
+        "term": "영업소 명칭 또는 상호 변경 신고",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_234.mp3",
+        "definition": "영업소의 이름이나 상호가 변경되었을 때 신고해야 하는 사항입니다."
+    },
+    {
+        "rowid": 59,
+        "term": "영업소 소재지 변경 (미신고) 행정처분",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_59.mp3",
+        "definition": "신고를 하지 아니하고 영업소의 소재지를 변경한 때의 1차 위반 시 행정처분 기준은 영업정지 1월입니다."
+    },
+    {
+        "rowid": 233,
+        "term": "영업소 소재지 변경 신고",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_233.mp3",
+        "definition": "이·미용업소의 주소지 변경 시 관할 행정기관에 신고해야 하는 의무이며, 1차 위반 시 영업정지 1월의 행정처분을 받습니다."
+    },
+    {
+        "rowid": 271,
+        "term": "영업소 외 업무 허용 경우",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_271.mp3",
+        "definition": "질병 등으로 영업소 이용이 곤란한 자에 대한 서비스, 혼례, 졸업식 등 의식에 참여하는 자에 대한 서비스는 영업소 외에서 이용 또는 미용업무를 할 수 있는 예외적인 경우입니다."
+    },
+    {
+        "rowid": 72,
+        "term": "영업소 외 이/미용업무",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_72.mp3",
+        "definition": "의료기관에서 환자나 환자의 보호자를 대상으로 하거나, 사회복지시설에서 입소자를 대상으로 하는 경우 영업소 외에서 이용 또는 미용업무를 할 수 있습니다."
+    },
+    {
+        "rowid": 237,
+        "term": "영업소 폐쇄명령",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_237.mp3",
+        "definition": "공중위생영업자가 법규를 위반하여 영업을 계속하기 어렵다고 판단될 때 내려지는 행정기관의 명령입니다."
+    },
+    {
+        "rowid": 238,
+        "term": "영업소 폐쇄명령 불이행 시 조치",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_238.mp3",
+        "definition": "영업소 폐쇄명령을 받고도 영업을 계속할 경우, 해당 영업소가 위법한 영업소임을 알리는 게시물 등을 부착하는 조치가 취해집니다."
+    },
+    {
+        "rowid": 40,
+        "term": "영업소 폐쇄명령 후 영업 시 조치",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_40.mp3",
+        "definition": "공중위생영업자가 영업소 폐쇄명령을 받고도 계속하여 영업을 하는 때에는 해당 영업소가 위법한 영업소임을 알리는 게시물 등을 부착할 수 있습니다."
+    },
+    {
+        "rowid": 231,
+        "term": "영업신고 구비서류",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_231.mp3",
+        "definition": "이·미용업 영업신고 시 제출해야 하는 서류 중 하나로 면허증 원본이 포함됩니다. 이·미용사 자격증은 첨부 서류가 아닙니다."
+    },
+    {
+        "rowid": 236,
+        "term": "영업장 면적 변경 신고 기준",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_236.mp3",
+        "definition": "신고한 영업장 면적의 3분의 1 이상이 증감했을 때 변경신고를 해야 합니다. 4분의 1 이하의 변경은 변경 신고 사항에 해당하지 않습니다."
+    },
+    {
+        "rowid": 39,
+        "term": "영업장 면적 변경신고",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_39.mp3",
+        "definition": "이/미용업자는 신고한 영업장 면적을 3분의 1 이상 증감하였을 때 변경신고를 하여야 합니다."
+    },
+    {
+        "rowid": 267,
+        "term": "영업정지",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_267.mp3",
+        "definition": "법규 위반 시 일정 기간 동안 영업을 중단하도록 하는 행정처분으로, 위반 내용에 따라 정지 기간이 달라집니다."
+    },
+    {
+        "rowid": 98,
+        "term": "영업정지 기간 중 영업 (행정처분)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_98.mp3",
+        "definition": "영업정지처분을 받고 그 영업정지 기간 중 영업을 한 때, 1차 위반 시 행정처분 기준은 영업장 폐쇄명령입니다."
+    },
+    {
+        "rowid": 201,
+        "term": "오니코크립토시스",
+        "category": "피부학",
+        "filename": "dictionary_audio_201.mp3",
+        "definition": "손톱과 발톱을 너무 짧게 자를 경우 발생할 수 있는 증상입니다."
+    },
+    {
+        "rowid": 662,
+        "term": "오니코크립토시스 (Onychocryptosis)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_662.mp3",
+        "definition": "**손톱과 발톱을 너무 짧게 자를 경우 발생할 수 있는 파고드는 발톱 증상입니다.**"
+    },
+    {
+        "rowid": 720,
+        "term": "오니코파지 (Onychophagy)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_720.mp3",
+        "definition": "손톱을 물어뜯는 습관에 의해 발생하는 질환입니다."
+    },
+    {
+        "rowid": 721,
+        "term": "오니콕시스 (Onychauxis)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_721.mp3",
+        "definition": "손톱이 비정상적으로 두꺼워지는 질환입니다."
+    },
+    {
+        "rowid": 189,
+        "term": "오니키아 (조갑염)",
+        "category": "피부학",
+        "filename": "dictionary_audio_189.mp3",
+        "definition": "네일 도구를 제대로 위생 처리하지 않고 사용했을 때 생기는 질병으로, 시술할 수 없는 손톱 병변입니다."
+    },
+    {
+        "rowid": 631,
+        "term": "오니키아 (조갑염, Onychia)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_631.mp3",
+        "definition": "네일 도구를 제대로 위생 처리하지 않고 사용했을 때 생기는 질병으로, **네일 샵에서 시술할 수 없는 손톱 병변입니다.**"
+    },
+    {
+        "rowid": 460,
+        "term": "오데 코롱",
+        "category": "화장품학",
+        "filename": "dictionary_audio_460.mp3",
+        "definition": "가장 부향률이 낮은 향수 종류 중 하나입니다."
+    },
+    {
+        "rowid": 459,
+        "term": "오데 토일렛",
+        "category": "화장품학",
+        "filename": "dictionary_audio_459.mp3",
+        "definition": "오데 퍼퓸 다음으로 부향률이 높은 향수 종류입니다."
+    },
+    {
+        "rowid": 458,
+        "term": "오데 퍼퓸",
+        "category": "화장품학",
+        "filename": "dictionary_audio_458.mp3",
+        "definition": "퍼퓸 다음으로 부향률이 높은 향수 종류입니다."
+    },
+    {
+        "rowid": 552,
+        "term": "오렌지 우드스틱",
+        "category": "화장품학",
+        "filename": "dictionary_audio_552.mp3",
+        "definition": "큐티클을 밀어 올리거나 폴리시의 여분을 닦아내고 네일 주위의 이물질을 제거할 때 사용되는 도구입니다."
+    },
+    {
+        "rowid": 642,
+        "term": "오렌지 우드스틱 (Orange wood stick)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_642.mp3",
+        "definition": "큐티클을 밀어 올릴 때, 폴리시의 여분을 닦아낼 때, 네일 주위의 이물질을 제거할 때 사용합니다."
+    },
+    {
+        "rowid": 344,
+        "term": "오렌지 우드스틱 사용 용도",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_344.mp3",
+        "definition": "큐티클을 밀어 올릴 때, 폴리시의 여분을 닦아낼 때, 네일 주위의 이물질을 제거할 때 사용됩니다. 네일 주위의 굳은살 정리에는 적합하지 않습니다."
+    },
+    {
+        "rowid": 572,
+        "term": "오버레이 (네일)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_572.mp3",
+        "definition": "실크, 아크릴, 젤 등을 사용하여 자연 네일을 보강하는 시술입니다."
+    },
+    {
+        "rowid": 531,
+        "term": "오존 (O3)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_531.mp3",
+        "definition": "물의 살균에 많이 이용되며 산화력이 강한 살균제입니다."
+    },
+    {
+        "rowid": 16,
+        "term": "오존(O3)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_16.mp3",
+        "definition": "물의 살균에 많이 이용되며 산화력이 강한 물질입니다."
+    },
+    {
+        "rowid": 462,
+        "term": "왁스 (화장품 원료)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_462.mp3",
+        "definition": "고형의 유성 성분으로, 고급 지방산과 고급 알코올이 결합된 에스테르이며 화장품의 굳기를 증가시키는 데 사용됩니다."
+    },
+    {
+        "rowid": 140,
+        "term": "외인성 피부 질환 원인",
+        "category": "피부학",
+        "filename": "dictionary_audio_140.mp3",
+        "definition": "자외선, 산화, 피부 건조 등이 외인성 피부 질환의 원인이 될 수 있습니다."
+    },
+    {
+        "rowid": 435,
+        "term": "외인성 피부질환",
+        "category": "화장품학",
+        "filename": "dictionary_audio_435.mp3",
+        "definition": "자외선, 산화, 피부 건조 등 외부 환경 요인에 의해 발생하는 피부 질환입니다."
+    },
+    {
+        "rowid": 212,
+        "term": "외전근 (Abductor muscle)",
+        "category": "피부학",
+        "filename": "dictionary_audio_212.mp3",
+        "definition": "손가락과 손가락 사이가 붙지 않고 벌어지게 하는 외향에 작용하는 손등의 근육입니다."
+    },
+    {
+        "rowid": 274,
+        "term": "요금표 외 요금 수수 금지",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_274.mp3",
+        "definition": "고객에게 제시된 요금표 외의 요금을 받는 것이 금지되는 위생관리 기준입니다."
+    },
+    {
+        "rowid": 120,
+        "term": "원발진 (Primary lesions)",
+        "category": "피부학",
+        "filename": "dictionary_audio_120.mp3",
+        "definition": "피부에 처음 발생하는 병변으로, 면포나 구진 등이 이에 해당합니다."
+    },
+    {
+        "rowid": 412,
+        "term": "원발진 (Primary lesions)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_412.mp3",
+        "definition": "피부 질환의 초기 단계에 나타나는 피부 변화로, 면포와 구진이 이에 해당합니다."
+    },
+    {
+        "rowid": 486,
+        "term": "원발진 (피부)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_486.mp3",
+        "definition": "피부 질환의 초기 변화로, 구진이나 면포 등이 이에 해당합니다."
+    },
+    {
+        "rowid": 695,
+        "term": "원톤 스컬프처 (One-tone Sculpture)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_695.mp3",
+        "definition": "인조네일 시술 기법 중 하나로, 옆선이 네일의 사이드 월 부분과 자연스럽게 연결되어야 하며, 컨벡스와 컨케이브의 균형이 균일해야 합니다. 하이포인트의 위치가 스트레스 포인트 부근에 위치해야 합니다."
+    },
+    {
+        "rowid": 706,
+        "term": "원톤 스컬프처 완성 (One-tone Sculpture Completion)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_706.mp3",
+        "definition": "인조네일의 옆선이 네일의 사이드 월 부분과 자연스럽게 연결되어야 하며, 컨벡스와 컨케이브의 균형이 균일해야 합니다. 하이포인트의 위치는 스트레스 포인트 부근에 위치해야 합니다."
+    },
+    {
+        "rowid": 635,
+        "term": "원톤 스컬프처 제거 (One-tone sculpture removal)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_635.mp3",
+        "definition": "니퍼로 뜯는 행위는 자연손톱에 손상을 주므로 피하며, 표면에 에칭을 주어 아크릴 제거가 수월하도록 **100% 아세톤을 사용하여 아크릴을 녹여 제거합니다.**"
+    },
+    {
+        "rowid": 250,
+        "term": "위생관리 의무",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_250.mp3",
+        "definition": "공중위생영업자가 위생적인 환경을 유지하고 고객의 건강을 보호하기 위해 법적으로 준수해야 하는 의무입니다."
+    },
+    {
+        "rowid": 91,
+        "term": "위생관리용역업",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_91.mp3",
+        "definition": "공중이 이용하는 건축물, 시설물 등의 청결유지와 실내공기정화를 위한 청소 등을 대행하는 영업을 말합니다."
+    },
+    {
+        "rowid": 221,
+        "term": "위생관리용역업",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_221.mp3",
+        "definition": "공중이 이용하는 건축물, 시설물 등의 청결 유지와 실내 공기 정화를 위한 청소 등을 대행하는 영업을 의미합니다."
+    },
+    {
+        "rowid": 251,
+        "term": "위생교육",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_251.mp3",
+        "definition": "공중위생영업자가 매년 의무적으로 받아야 하는 교육으로, 위생 관련 법규 및 지침에 대한 내용을 학습합니다."
+    },
+    {
+        "rowid": 37,
+        "term": "위생교육 (공중위생관리법)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_37.mp3",
+        "definition": "공중위생영업의 신고를 하고자 하는 자는 원칙적으로 미리 위생교육을 받아야 하며, 공중위생영업자는 매년 위생교육을 받아야 합니다. 영업에 직접 종사하지 않거나 2개 이상의 장소에서 영업하는 자는 책임자를 지정하여 위생교육을 받게 해야 합니다."
+    },
+    {
+        "rowid": 252,
+        "term": "위생교육 대상자",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_252.mp3",
+        "definition": "이·미용업 영업자가 위생교육의 주된 대상자이며, 영업에 직접 종사하지 않거나 2개 이상 영업하는 경우 책임자를 지정하여 교육을 받게 할 수 있습니다."
+    },
+    {
+        "rowid": 92,
+        "term": "위생교육 미수료 과태료",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_92.mp3",
+        "definition": "공중위생관리법상의 규정에 위반하여 위생교육을 받지 아니한 때 부과되는 과태료의 기준은 200만 원 이하입니다."
+    },
+    {
+        "rowid": 254,
+        "term": "위생교육 미이수 시 과태료",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_254.mp3",
+        "definition": "공중위생관리법상의 규정에 위반하여 위생교육을 받지 아니한 자에게는 200만 원 이하의 과태료가 부과됩니다."
+    },
+    {
+        "rowid": 253,
+        "term": "위생교육 시간",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_253.mp3",
+        "definition": "공중위생업자가 매년 받아야 하는 위생교육 시간은 3시간입니다."
+    },
+    {
+        "rowid": 276,
+        "term": "위생서비스 우수 영업소 포상",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_276.mp3",
+        "definition": "위생서비스 평가 결과 위생 수준이 우수하다고 인정된 영업소에 대해 시·도지사, 시장·군수, 구청장이 포상을 실시할 수 있습니다. 보건소장은 포상 권한이 없습니다."
+    },
+    {
+        "rowid": 275,
+        "term": "위생서비스 평가",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_275.mp3",
+        "definition": "공중위생영업소의 위생 수준을 평가하는 제도로, 시장·군수·구청장 등이 평가 계획을 수립합니다."
+    },
+    {
+        "rowid": 95,
+        "term": "위생서비스 평가 포상 실시",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_95.mp3",
+        "definition": "위생서비스 평가 결과 위생서비스 수준이 우수하다고 인정되는 영업소에 대하여 구청장, 시·도지사, 군수가 포상을 실시할 수 있습니다. 보건소장은 포상 실시 권한이 없습니다."
+    },
+    {
+        "rowid": 455,
+        "term": "유연화장수",
+        "category": "화장품학",
+        "filename": "dictionary_audio_455.mp3",
+        "definition": "건성 또는 노화 피부에 효과적으로 사용되는 화장수입니다."
+    },
+    {
+        "rowid": 427,
+        "term": "유화 (화장품 제조)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_427.mp3",
+        "definition": "다량의 유성 성분을 물에 일정 기간 동안 안정한 상태로 균일하게 혼합시키는 화장품 제조 기술입니다."
+    },
+    {
+        "rowid": 306,
+        "term": "음용수 소독",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_306.mp3",
+        "definition": "마시는 물의 안전을 위해 미생물을 제거하는 과정으로, 액체 염소가 주요 소독제로 사용됩니다."
+    },
+    {
+        "rowid": 23,
+        "term": "의료보호",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_23.mp3",
+        "definition": "자력으로 의료문제를 해결할 수 없는 생활무능력자 및 저소득층을 대상으로 공적으로 의료를 보장하는 제도입니다."
+    },
+    {
+        "rowid": 286,
+        "term": "의료보호",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_286.mp3",
+        "definition": "자력으로 의료문제를 해결할 수 없는 생활무능력자 및 저소득층을 대상으로 공적으로 의료비를 지원하여 보장하는 제도입니다."
+    },
+    {
+        "rowid": 272,
+        "term": "의료행위 금지",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_272.mp3",
+        "definition": "이·미용업소에서 의료기기 사용이나 의약품을 이용한 눈썹 손질 및 제모 등 의료행위가 금지됩니다."
+    },
+    {
+        "rowid": 110,
+        "term": "이/미용 기구 소독제 (가위, 레이저)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_110.mp3",
+        "definition": "이/미용실의 기구(가위, 레이저) 소독으로 가장 적합한 소독제는 70~80%의 알코올입니다."
+    },
+    {
+        "rowid": 41,
+        "term": "이/미용사 면허 발급 가능자",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_41.mp3",
+        "definition": "시장·군수·구청장, 시·도지사, 보건복지부장관이 이/미용사 면허를 발급할 수 있습니다."
+    },
+    {
+        "rowid": 97,
+        "term": "이/미용사 면허 취득 불가",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_97.mp3",
+        "definition": "교육부장관이 인정하는 고등기술학교에서 6개월 과정의 이용 또는 미용에 관한 소정의 과정을 이수한 자는 이/미용사 면허를 받을 수 없습니다."
+    },
+    {
+        "rowid": 25,
+        "term": "이/미용업 영업신고 (필수 서류)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_25.mp3",
+        "definition": "영업시설 및 설비개요서, 교육필증, 면허증이 필요하며, 이/미용사 자격증은 첨부하여야 하는 서류에 해당하지 않습니다."
+    },
+    {
+        "rowid": 69,
+        "term": "이/미용업소 시설/설비 기준",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_69.mp3",
+        "definition": "소독기, 자외선 살균기 등의 소독장비를 갖추어야 합니다. 영업소 안에 별실이나 유사 시설을 설치할 수 없으며, 커튼 등으로 외부에서 내부를 확인할 수 없도록 구획할 수 없습니다. 탈의실, 욕실, 욕조, 샤워기를 설치해야 하는 것은 아닙니다."
+    },
+    {
+        "rowid": 14,
+        "term": "이/미용업소 실내 쾌적 습도",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_14.mp3",
+        "definition": "일반적으로 이/미용업소의 실내 쾌적 습도 범위는 40~70%입니다."
+    },
+    {
+        "rowid": 24,
+        "term": "이/미용업소 조명도 기준",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_24.mp3",
+        "definition": "이/미용업 영업장 안의 조명도 기준은 75룩스 이상입니다."
+    },
+    {
+        "rowid": 94,
+        "term": "이/미용업자 위생관리 기준",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_94.mp3",
+        "definition": "요금표 외의 요금을 받지 않을 것, 의료행위를 하지 않을 것, 의료용구를 사용하지 않을 것, 1회용 면도날은 손님 1인에 한하여 사용할 것이 포함됩니다."
+    },
+    {
+        "rowid": 341,
+        "term": "이·미용업 위생관리 기준",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_341.mp3",
+        "definition": "이·미용업자는 요금표 외의 요금을 받지 않고, 의료 행위를 하지 않으며, 의료용구를 사용하지 않고, 1회용 면도날은 손님 1인에 한하여 사용해야 합니다."
+    },
+    {
+        "rowid": 245,
+        "term": "이⋅미용 기구 소독기준 (건열멸균)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_245.mp3",
+        "definition": "건조한 열을 이용한 멸균법으로, 공중위생관리법상 섭씨 100℃ 이상의 건조한 열에 10분 이상 쐬어주는 것은 올바른 기준이 아닙니다."
+    },
+    {
+        "rowid": 248,
+        "term": "이⋅미용 기구 소독기준 (석탄산수소독)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_248.mp3",
+        "definition": "석탄산수(석탄산 3%, 물 97%의 수용액)에 10분 이상 기구를 담가 소독하는 방법으로, 공중위생관리법상 이·미용 기구 소독 기준에 해당합니다."
+    },
+    {
+        "rowid": 247,
+        "term": "이⋅미용 기구 소독기준 (열탕소독)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_247.mp3",
+        "definition": "섭씨 100℃ 이상의 물속에 10분 이상 기구를 끓여 소독하는 방법으로, 공중위생관리법상 이·미용 기구 소독 기준에 해당합니다."
+    },
+    {
+        "rowid": 246,
+        "term": "이⋅미용 기구 소독기준 (증기소독)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_246.mp3",
+        "definition": "섭씨 100℃ 이상의 습한 열에 20분 이상 기구를 쐬어 소독하는 방법으로, 공중위생관리법상 이·미용 기구 소독 기준에 해당합니다."
+    },
+    {
+        "rowid": 222,
+        "term": "이⋅미용사",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_222.mp3",
+        "definition": "이용 또는 미용 업무를 수행하는 사람으로서, 관련 법규에 따라 면허를 소지해야 합니다."
+    },
+    {
+        "rowid": 223,
+        "term": "이⋅미용사 면허",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_223.mp3",
+        "definition": "이용 또는 미용 업무를 합법적으로 수행하기 위해 필요한 국가가 인정한 자격증명서입니다."
+    },
+    {
+        "rowid": 225,
+        "term": "이⋅미용사 면허 발급 제한",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_225.mp3",
+        "definition": "교육부장관이 인정하는 고등기술학교에서 6개월 이상 이·미용에 관한 소정의 과정을 이수한 자는 면허를 받을 수 없습니다."
+    },
+    {
+        "rowid": 224,
+        "term": "이⋅미용사 면허 발급 조건",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_224.mp3",
+        "definition": "전문대학 또는 교육부장관이 인정하는 이·미용 관련 고등학교를 졸업하거나, 국가기술자격법에 따른 이·미용사 자격을 취득해야 면허를 발급받을 수 있습니다."
+    },
+    {
+        "rowid": 242,
+        "term": "이⋅미용업 시설 및 설비 기준",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_242.mp3",
+        "definition": "이·미용업소가 갖추어야 할 최소한의 시설과 설비에 대한 법적 규정으로, 소독기 및 자외선 살균기 등의 소독장비를 갖추어야 합니다."
+    },
+    {
+        "rowid": 269,
+        "term": "이⋅미용업 영업소 게시 의무 사항",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_269.mp3",
+        "definition": "이·미용업 신고증, 개설자의 면허증 원본, 최종 지불 요금표 등 법적으로 영업소 내에 반드시 게시해야 하는 항목들입니다."
+    },
+    {
+        "rowid": 270,
+        "term": "이⋅미용업 영업소 게시 의무 제외 사항",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_270.mp3",
+        "definition": "근무자의 면허증 원본 및 이·미용사 국가기술자격증은 영업소 내에 반드시 게시하지 않아도 됩니다."
+    },
+    {
+        "rowid": 230,
+        "term": "이⋅미용업 영업신고",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_230.mp3",
+        "definition": "이·미용업을 시작하기 전에 관할 행정기관에 해당 영업을 신고하는 법적 절차입니다."
+    },
+    {
+        "rowid": 268,
+        "term": "이⋅미용업 영업장 조명도 기준",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_268.mp3",
+        "definition": "이·미용업소 내부에 유지해야 할 조명 밝기 기준으로, 75룩스 이상이어야 합니다."
+    },
+    {
+        "rowid": 119,
+        "term": "이산화티탄",
+        "category": "피부학",
+        "filename": "dictionary_audio_119.mp3",
+        "definition": "피부표면에 물리적인 장벽을 만들어 자외선을 반사하고 분산하는 자외선 차단 성분입니다."
+    },
+    {
+        "rowid": 424,
+        "term": "이산화티탄",
+        "category": "화장품학",
+        "filename": "dictionary_audio_424.mp3",
+        "definition": "피부 표면에 물리적인 장벽을 만들어 자외선을 반사하고 분산하는 자외선 차단 성분입니다."
+    },
+    {
+        "rowid": 43,
+        "term": "이산화황",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_43.mp3",
+        "definition": "식물에게 가장 많은 피해를 줄 수 있는 기체입니다."
+    },
+    {
+        "rowid": 219,
+        "term": "이용업",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_219.mp3",
+        "definition": "손님의 머리카락 또는 수염을 깎거나 다듬는 등의 방법으로 손님의 용모를 단정하게 하는 영업을 말합니다."
+    },
+    {
+        "rowid": 317,
+        "term": "이학적 소독법",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_317.mp3",
+        "definition": "물리적인 방법을 사용하여 미생물을 제거하거나 사멸시키는 소독법으로, 열탕 소독, 건열 멸균법, 고압증기 멸균법, 자비 소독법 등이 포함됩니다."
+    },
+    {
+        "rowid": 106,
+        "term": "이학적(물리적) 소독법",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_106.mp3",
+        "definition": "열탕 소독이 해당됩니다."
+    },
+    {
+        "rowid": 29,
+        "term": "인공 능동면역",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_29.mp3",
+        "definition": "장티푸스, 결핵, 파상풍 등의 예방접종을 통해 얻어지는 면역입니다."
+    },
+    {
+        "rowid": 295,
+        "term": "인공 능동면역",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_295.mp3",
+        "definition": "장티푸스, 결핵, 파상풍 등의 예방접종을 통해 인위적으로 항체를 생성하도록 유도하여 얻어지는 면역을 말합니다."
+    },
+    {
+        "rowid": 12,
+        "term": "인공조명 (이/미용업소)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_12.mp3",
+        "definition": "광색은 주광색에 가깝고 유해 가스 발생이 없어야 하며, 열 발생이 적고 폭발이나 발화 위험이 없어야 합니다. 충분한 조도를 위해 빛이 좌상방에서 비춰져야 합니다. 균등한 조도를 위해 직접조명이 되도록 하는 것은 올바르지 않습니다."
+    },
+    {
+        "rowid": 42,
+        "term": "인구구성 별형",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_42.mp3",
+        "definition": "일명 도시형, 유입형이라고도 하며, 생산층 인구가 전체 인구의 50% 이상이 되는 인구 구성의 유형입니다."
+    },
+    {
+        "rowid": 78,
+        "term": "인구구성 종형",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_78.mp3",
+        "definition": "14세 이하 인구가 65세 이상 인구의 약 2배 정도이며, 출생률과 사망률이 모두 낮은 형태의 인구 구성입니다."
+    },
+    {
+        "rowid": 62,
+        "term": "인구통계 (연령 구분)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_62.mp3",
+        "definition": "5~9세 인구는 만5세 이상 ~ 만10세 미만 인구를 의미합니다."
+    },
+    {
+        "rowid": 105,
+        "term": "인류 생존 위협 3요소",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_105.mp3",
+        "definition": "오늘날 인류의 생존을 위협하는 대표적인 3요소는 인구, 환경오염, 빈곤입니다."
+    },
+    {
+        "rowid": 682,
+        "term": "인조 네일의 금감/깨짐 (Cracking/Breaking of artificial nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_682.mp3",
+        "definition": "적절한 온도 이하에서 시술했을 경우 나타날 수 있는 현상입니다."
+    },
+    {
+        "rowid": 696,
+        "term": "인조 네일의 길이 (Length of artificial nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_696.mp3",
+        "definition": "아름다운 원톤 스컬프처를 위해 반드시 길어야 하는 것은 아닙니다."
+    },
+    {
+        "rowid": 681,
+        "term": "인조 네일의 노란 변색 (Yellowing of artificial nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_681.mp3",
+        "definition": "제품과 시술하는 과정에서 발생하며 보수가 필요합니다."
+    },
+    {
+        "rowid": 181,
+        "term": "인체 구성 단계",
+        "category": "피부학",
+        "filename": "dictionary_audio_181.mp3",
+        "definition": "세포, 조직, 기관, 계통, 인체의 순서로 구성됩니다."
+    },
+    {
+        "rowid": 314,
+        "term": "일반 폐기물 처리 방법",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_314.mp3",
+        "definition": "매립법, 소각법, 투기법, 비료화법 등이 있으며, 가장 위생적인 방법은 소각법입니다."
+    },
+    {
+        "rowid": 61,
+        "term": "일반폐기물 처리방법",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_61.mp3",
+        "definition": "가장 위생적인 일반폐기물 처리방법은 소각법입니다."
+    },
+    {
+        "rowid": 658,
+        "term": "일자형 (Straight/Square shape)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_658.mp3",
+        "definition": "**파고드는 발톱의 예방을 위하여 발톱의 모양을 일자형으로 하는 것이 적합합니다.**"
+    },
+    {
+        "rowid": 193,
+        "term": "입모근",
+        "category": "피부학",
+        "filename": "dictionary_audio_193.mp3",
+        "definition": "체온 조절과 관련이 있습니다."
+    },
+    {
+        "rowid": 508,
+        "term": "입모근",
+        "category": "화장품학",
+        "filename": "dictionary_audio_508.mp3",
+        "definition": "털을 세우는 근육으로, 체온 조절과 관련이 있습니다."
+    },
+    {
+        "rowid": 9,
+        "term": "자비 소독법",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_9.mp3",
+        "definition": "100℃에서 20분간 가열하여 소독하는 방법입니다."
+    },
+    {
+        "rowid": 328,
+        "term": "자비소독법",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_328.mp3",
+        "definition": "끓는 물(100℃)에 기구를 넣어 소독하는 방법으로, 일반적으로 20분간 가열합니다. 금속성 식기, 면 종류 의류, 도자기 소독에 적합합니다."
+    },
+    {
+        "rowid": 525,
+        "term": "자비소독법",
+        "category": "화장품학",
+        "filename": "dictionary_audio_525.mp3",
+        "definition": "금속성 식기, 면 종류의 의류, 도자기 소독에 적합하며, 일반적으로 100℃에서 20분간 가열하는 소독 방법입니다."
+    },
+    {
+        "rowid": 86,
+        "term": "자비소독법 (적용 대상)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_86.mp3",
+        "definition": "금속성 식기, 면 종류의 의류, 도자기의 소독에 적합한 소독 방법입니다."
+    },
+    {
+        "rowid": 729,
+        "term": "자연 네일이 약한 고객 (Clients with weak natural nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_729.mp3",
+        "definition": "네일 컬러링 후 탑코트를 2회 더 바르는 것은 권장되지 않습니다."
+    },
+    {
+        "rowid": 296,
+        "term": "자연 수동면역",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_296.mp3",
+        "definition": "출생 시 모체로부터 태아에게 전달되어 형성되는 면역으로, 선천적으로 감염에 대한 일시적인 저항력을 제공합니다."
+    },
+    {
+        "rowid": 63,
+        "term": "자연능동면역",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_63.mp3",
+        "definition": "감염병에 감염된 후 얻어지는 면역의 종류입니다."
+    },
+    {
+        "rowid": 104,
+        "term": "자연수동면역",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_104.mp3",
+        "definition": "출생 시 모체로부터 받는 면역입니다."
+    },
+    {
+        "rowid": 75,
+        "term": "자연적 환경요소",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_75.mp3",
+        "definition": "기온, 기습, 소음 등이 포함됩니다. 위생시설은 자연적 환경요소에 속하지 않습니다."
+    },
+    {
+        "rowid": 125,
+        "term": "자외선 B (UV-B)",
+        "category": "피부학",
+        "filename": "dictionary_audio_125.mp3",
+        "definition": "파장 범위는 290~320nm이며, 일광화상의 주된 원인이 됩니다."
+    },
+    {
+        "rowid": 478,
+        "term": "자외선 B (UV-B) 파장 범위",
+        "category": "화장품학",
+        "filename": "dictionary_audio_478.mp3",
+        "definition": "290~320nm 범위의 파장을 가지는 자외선입니다."
+    },
+    {
+        "rowid": 500,
+        "term": "자외선 C (UV-C) 파장",
+        "category": "화장품학",
+        "filename": "dictionary_audio_500.mp3",
+        "definition": "태양광선 중 파장이 가장 짧은 자외선입니다."
+    },
+    {
+        "rowid": 244,
+        "term": "자외선 살균기",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_244.mp3",
+        "definition": "자외선을 이용하여 기구를 살균하는 장비로, 이·미용업소의 위생을 위한 시설 기준에 포함됩니다."
+    },
+    {
+        "rowid": 83,
+        "term": "자외선 소독기",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_83.mp3",
+        "definition": "여러 개의 머리빗, 날이 열린 가위, 염색용 볼 등에 소독 효과를 기대할 수 있습니다. 여러 장의 겹쳐진 타월에는 소독 효과를 기대할 수 없습니다."
+    },
+    {
+        "rowid": 304,
+        "term": "자외선 소독기 사용 제한",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_304.mp3",
+        "definition": "자외선은 빛이 투과하기 어려운 대상 (예: 여러 장의 겹쳐진 타월)에는 소독 효과를 기대할 수 없습니다."
+    },
+    {
+        "rowid": 423,
+        "term": "자외선 차단 성분",
+        "category": "화장품학",
+        "filename": "dictionary_audio_423.mp3",
+        "definition": "피부 표면에 물리적인 장벽을 만들어 자외선을 반사하고 분산하는 성분입니다."
+    },
+    {
+        "rowid": 415,
+        "term": "자외선 차단 성분 (물리적 장벽)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_415.mp3",
+        "definition": "피부 표면에 물리적인 장벽을 만들어 자외선을 반사하고 분산하는 성분으로 이산화티탄이 있습니다."
+    },
+    {
+        "rowid": 477,
+        "term": "자외선 차단제 사용법",
+        "category": "화장품학",
+        "filename": "dictionary_audio_477.mp3",
+        "definition": "도포 후 시간이 경과되면 덧바르는 것이 효과적인 사용 방법입니다."
+    },
+    {
+        "rowid": 416,
+        "term": "자외선B (UV-B) 파장 범위",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_416.mp3",
+        "definition": "290~320nm의 파장 범위를 가집니다."
+    },
+    {
+        "rowid": 177,
+        "term": "자외선에 대한 피부의 급성 반응",
+        "category": "피부학",
+        "filename": "dictionary_audio_177.mp3",
+        "definition": "홍반 반응, 화상, 비타민 D 합성 등이 자외선에 대한 피부의 급성 반응입니다."
+    },
+    {
+        "rowid": 503,
+        "term": "자외선의 피부 급성 반응",
+        "category": "화장품학",
+        "filename": "dictionary_audio_503.mp3",
+        "definition": "자외선 노출 시 피부에 나타나는 홍반 반응, 화상, 비타민 D 합성 등을 포함합니다."
+    },
+    {
+        "rowid": 151,
+        "term": "자외선차단지수 (SPF)",
+        "category": "피부학",
+        "filename": "dictionary_audio_151.mp3",
+        "definition": "Sun Protection Factor의 약자로 자외선 차단 지수라 불리며, 자외선의 강약에 따라 차단제의 효과 시간이 변하고, 색소 침착 부위에는 1년 내내 차단제를 사용하는 것이 좋습니다."
+    },
+    {
+        "rowid": 194,
+        "term": "적외선의 피부 작용",
+        "category": "피부학",
+        "filename": "dictionary_audio_194.mp3",
+        "definition": "온열 작용, 세포 증식 작용, 모세혈관 확장 작용 등이 적외선이 피부에 미치는 작용입니다."
+    },
+    {
+        "rowid": 509,
+        "term": "적외선의 피부 작용",
+        "category": "화장품학",
+        "filename": "dictionary_audio_509.mp3",
+        "definition": "피부에 온열 작용, 세포 증식 작용, 모세혈관 확장 작용을 미칩니다."
+    },
+    {
+        "rowid": 10,
+        "term": "절지동물 매개 감염병",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_10.mp3",
+        "definition": "유행성 일본뇌염, 발진티푸스, 페스트 등이 있으며, 탄저는 해당하지 않습니다."
+    },
+    {
+        "rowid": 291,
+        "term": "절지동물 매개 감염병",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_291.mp3",
+        "definition": "모기, 진드기 등 절지동물이 병원체를 옮겨 발생하는 감염병으로, 유행성 일본뇌염, 발진티푸스, 페스트 등이 해당합니다. 탄저는 이에 해당하지 않습니다."
+    },
+    {
+        "rowid": 487,
+        "term": "점막 피부",
+        "category": "화장품학",
+        "filename": "dictionary_audio_487.mp3",
+        "definition": "혀와 경구개(입천장)를 제외한 입안의 점막은 과립층을 가지고 있지 않는 특징이 있습니다."
+    },
+    {
+        "rowid": 138,
+        "term": "점막 피부의 특징",
+        "category": "피부학",
+        "filename": "dictionary_audio_138.mp3",
+        "definition": "정상 피부와 비교하여 당김미세섬유사(tonofilament)의 발달이 미약하고, 미세융기가 잘 발달되어 있으며, 세포에 다량의 글리코겐이 존재합니다."
+    },
+    {
+        "rowid": 80,
+        "term": "제1군 감염병",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_80.mp3",
+        "definition": "콜레라, 장티푸스 등이 속합니다."
+    },
+    {
+        "rowid": 99,
+        "term": "제2급 감염병",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_99.mp3",
+        "definition": "홍역, 성홍열, 폴리오 등이 속합니다. 디프테리아는 제2급 감염병이 아닙니다."
+    },
+    {
+        "rowid": 548,
+        "term": "젤 램프",
+        "category": "화장품학",
+        "filename": "dictionary_audio_548.mp3",
+        "definition": "젤 네일을 경화시키는 데 사용되는 기기로, UV 램프는 UV-A 파장을, LED 램프는 400~700nm 정도의 파장을 사용합니다. 젤의 광택이 떨어지거나 경화 속도가 느려지면 램프 교체가 바람직합니다."
+    },
+    {
+        "rowid": 363,
+        "term": "젤 램프 기기",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_363.mp3",
+        "definition": "젤 네일의 광택이 떨어지거나 경화 속도가 떨어지면 램프를 교체하는 것이 바람직합니다. 젤 네일에 사용되는 광선은 자외선과 적외선이 아닙니다."
+    },
+    {
+        "rowid": 725,
+        "term": "젤 램프 기기 (Gel Lamp Device)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_725.mp3",
+        "definition": "LED램프는 400~700nm 정도의 파장을 사용하고, UV램프는 UV-A 파장 정도를 사용합니다. 젤 네일에 사용되는 광선은 자외선입니다. 광택이 떨어지거나 경화속도가 떨어지면 램프를 교체하는 것이 바람직합니다."
+    },
+    {
+        "rowid": 367,
+        "term": "젤 큐어링 시 히팅 현상",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_367.mp3",
+        "definition": "손톱이 얇거나 상처가 있을 경우, 또는 젤 시술이 두껍게 되었을 때 히팅 현상이 나타날 수 있습니다. 발생 시 잠시 참는 것이 아니라, 얇게 여러 번 발라 큐어링하여 예방하는 것이 바람직합니다."
+    },
+    {
+        "rowid": 190,
+        "term": "젤 큐어링 히팅 현상",
+        "category": "피부학",
+        "filename": "dictionary_audio_190.mp3",
+        "definition": "손톱이 얇거나 상처가 있을 때, 또는 젤 시술이 두껍게 되었을 때 나타날 수 있으며, 얇게 여러 번 발라 큐어링하여 대비할 수 있습니다."
+    },
+    {
+        "rowid": 569,
+        "term": "젤 큐어링 히팅 현상",
+        "category": "화장품학",
+        "filename": "dictionary_audio_569.mp3",
+        "definition": "젤 경화 시 발생하는 열감으로, 손톱이 얇거나 상처가 있을 경우, 또는 젤 시술이 두꺼울 때 나타날 수 있습니다. 얇게 여러 번 발라 큐어링하여 예방하는 것이 좋습니다."
+    },
+    {
+        "rowid": 632,
+        "term": "젤 큐어링 히팅 현상 (Gel curing heating phenomenon)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_632.mp3",
+        "definition": "손톱이 얇거나 상처가 있을 경우, 또는 젤 시술이 두껍게 되었을 경우 나타날 수 있으며, **얇게 여러 번 발라 큐어링하여 예방할 수 있습니다.**"
+    },
+    {
+        "rowid": 155,
+        "term": "조갑박리증 (오니코리시스)",
+        "category": "피부학",
+        "filename": "dictionary_audio_155.mp3",
+        "definition": "네일 샵에서 시술이 불가능한 손톱 병변입니다."
+    },
+    {
+        "rowid": 613,
+        "term": "조갑박리증 (오니코리시스, Onycholysis)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_613.mp3",
+        "definition": "네일 샵에서 시술이 불가능한 손톱 병변 중 하나입니다."
+    },
+    {
+        "rowid": 586,
+        "term": "조갑비대증 (Onychauxis)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_586.mp3",
+        "definition": "손톱이 비정상적으로 두껍게 자라는 증상입니다."
+    },
+    {
+        "rowid": 545,
+        "term": "조갑비대증 (오니콕시스)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_545.mp3",
+        "definition": "손톱이 비정상적으로 두꺼워지는 질환입니다."
+    },
+    {
+        "rowid": 383,
+        "term": "조갑염 (Onychia)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_383.mp3",
+        "definition": "네일 도구를 제대로 위생 처리하지 않고 사용했을 때 생길 수 있는 질병으로, 시술할 수 없는 손톱 병변에 해당합니다."
+    },
+    {
+        "rowid": 546,
+        "term": "조갑위축증 (오니케트로피아)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_546.mp3",
+        "definition": "손톱이 위축되거나 작아지는 증상입니다."
+    },
+    {
+        "rowid": 614,
+        "term": "조갑위측증 (오니케트로피아, Onychatrophia)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_614.mp3",
+        "definition": "손톱의 성장이 멈추거나 퇴화하는 증상입니다."
+    },
+    {
+        "rowid": 615,
+        "term": "조갑익상편 (테리지움, Pterygium)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_615.mp3",
+        "definition": "큐티클이 손톱 위로 과잉 성장하는 질병입니다."
+    },
+    {
+        "rowid": 382,
+        "term": "조갑종렬증 (Onychorrhexis)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_382.mp3",
+        "definition": "손톱이 갈라지거나 부서지는 증상으로, 네일 샵에서 시술이 불가능한 손톱 병변에 해당합니다."
+    },
+    {
+        "rowid": 164,
+        "term": "조갑종렬증 (오니코렉시스)",
+        "category": "피부학",
+        "filename": "dictionary_audio_164.mp3",
+        "definition": "손톱이 갈라지거나 부서지는 증상입니다."
+    },
+    {
+        "rowid": 541,
+        "term": "조갑종렬증 (오니코렉시스)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_541.mp3",
+        "definition": "손톱이 갈라지거나 부서지는 증상입니다."
+    },
+    {
+        "rowid": 622,
+        "term": "조갑종렬증 (오니코렉시스, Onychorexis)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_622.mp3",
+        "definition": "손톱이 갈라지거나 부서지는 증상입니다."
+    },
+    {
+        "rowid": 620,
+        "term": "조근 (네일 루트, Nail Root)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_620.mp3",
+        "definition": "**손톱이 자라기 시작하는 곳입니다.**"
+    },
+    {
+        "rowid": 616,
+        "term": "조모 (매트릭스, Matrix)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_616.mp3",
+        "definition": "**모세혈관, 림프, 신경조직이 있는 손톱의 구조로, 손톱 세포가 생성되는 곳입니다.**"
+    },
+    {
+        "rowid": 618,
+        "term": "조상 (네일 베드, Nail Bed)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_618.mp3",
+        "definition": "네일 플레이트 아래에 위치한 조직으로, 혈관에서 산소를 공급받으며 손톱의 신진대사를 돕습니다."
+    },
+    {
+        "rowid": 723,
+        "term": "조소피 (조갑소피, Cuticle)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_723.mp3",
+        "definition": "손톱의 성장은 조소피의 조직이 경화되면서 오래된 세포를 밀어내는 현상이 아닙니다."
+    },
+    {
+        "rowid": 619,
+        "term": "조판 (네일 플레이트, Nail Plate)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_619.mp3",
+        "definition": "단단한 각질 구조물로 신경과 혈관이 없으며, 조상 위에 위치합니다."
+    },
+    {
+        "rowid": 677,
+        "term": "조홍 (Jo-hong)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_677.mp3",
+        "definition": "중국에서 네일에 연지를 발랐을 때 사용된 명칭입니다."
+    },
+    {
+        "rowid": 404,
+        "term": "족배근",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_404.mp3",
+        "definition": "발의 근육 중 하나로, 발등에 위치합니다."
+    },
+    {
+        "rowid": 213,
+        "term": "족배근 (Dorsal foot muscle)",
+        "category": "피부학",
+        "filename": "dictionary_audio_213.mp3",
+        "definition": "발의 근육에 해당합니다."
+    },
+    {
+        "rowid": 666,
+        "term": "족욕기에 발 담그기 (Foot soaking in footbath)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_666.mp3",
+        "definition": "**페디큐어 작업과정 중 발톱 모양 만들기 전에 선행하는 과정입니다.**"
+    },
+    {
+        "rowid": 664,
+        "term": "죽은 세포 (Dead cells)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_664.mp3",
+        "definition": "**손톱의 주성분은 단백질이며, 죽은 세포로 구성되어 있습니다.**"
+    },
+    {
+        "rowid": 735,
+        "term": "중지 손톱 성장 (Middle finger nail growth)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_735.mp3",
+        "definition": "손톱의 성장 속도 중 가장 빠릅니다."
+    },
+    {
+        "rowid": 52,
+        "term": "증기소독 (이/미용기구)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_52.mp3",
+        "definition": "섭씨 100℃ 이상의 습한 열에 20분 이상 쐬어주는 방법입니다."
+    },
+    {
+        "rowid": 577,
+        "term": "지각 신경",
+        "category": "화장품학",
+        "filename": "dictionary_audio_577.mp3",
+        "definition": "손톱의 네일 바디에 집중되어 있어 감각을 느끼게 합니다."
+    },
+    {
+        "rowid": 146,
+        "term": "지방세포",
+        "category": "피부학",
+        "filename": "dictionary_audio_146.mp3",
+        "definition": "피부 구조 중 주로 피하조직에 위치합니다."
+    },
+    {
+        "rowid": 491,
+        "term": "지방세포 (피부)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_491.mp3",
+        "definition": "피부 구조에서 주로 피하조직에 위치하고 있는 세포입니다."
+    },
+    {
+        "rowid": 197,
+        "term": "지용성 비타민",
+        "category": "피부학",
+        "filename": "dictionary_audio_197.mp3",
+        "definition": "비타민 D, 비타민 A, 비타민 E 등이 지용성 비타민입니다."
+    },
+    {
+        "rowid": 512,
+        "term": "지용성 비타민",
+        "category": "화장품학",
+        "filename": "dictionary_audio_512.mp3",
+        "definition": "비타민 A, D, E, K와 같이 지방에 녹는 비타민들을 통칭합니다."
+    },
+    {
+        "rowid": 502,
+        "term": "진균성 피부병변",
+        "category": "화장품학",
+        "filename": "dictionary_audio_502.mp3",
+        "definition": "족부백선(무좀), 두부백선 등 진균 감염에 의해 발생하는 피부 질환입니다."
+    },
+    {
+        "rowid": 176,
+        "term": "진균에 의한 피부 병변",
+        "category": "피부학",
+        "filename": "dictionary_audio_176.mp3",
+        "definition": "족부백선, 무좀, 두부백선 등이 진균에 의해 발생하는 피부 병변입니다."
+    },
+    {
+        "rowid": 738,
+        "term": "진한 메이크업 (Heavy makeup)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_738.mp3",
+        "definition": "고객 응대 시 진한 메이크업을 하는 것은 권장되지 않습니다."
+    },
+    {
+        "rowid": 277,
+        "term": "청문",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_277.mp3",
+        "definition": "면허 취소, 면허 정지, 영업소 폐쇄 명령 등 중대한 행정처분을 내리기 전에 당사자의 의견을 듣기 위한 법적 절차입니다. 벌금 처벌은 청문 대상이 아닙니다."
+    },
+    {
+        "rowid": 58,
+        "term": "청문 대상 (공중위생업)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_58.mp3",
+        "definition": "면허취소 처분, 면허정지 처분, 영업소 폐쇄명령의 처분을 하고자 하는 때에 해당합니다. 벌금으로 처벌하고자 하는 때에는 청문의 대상이 아닙니다."
+    },
+    {
+        "rowid": 498,
+        "term": "칼슘",
+        "category": "화장품학",
+        "filename": "dictionary_audio_498.mp3",
+        "definition": "뼈와 치아의 주성분이며, 결핍 시 혈액 응고 현상이 나타나는 영양소입니다."
+    },
+    {
+        "rowid": 168,
+        "term": "칼슘 (Ca)",
+        "category": "피부학",
+        "filename": "dictionary_audio_168.mp3",
+        "definition": "뼈와 치아의 주성분이며, 결핍 시 혈액 응고 현상이 나타나는 영양소입니다."
+    },
+    {
+        "rowid": 747,
+        "term": "커브 타입 팁 (Curve Type Tip)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_747.mp3",
+        "definition": "자연 손톱이 크고 납작한 경우 커브 타입의 팁이 좋다는 설명은 사실과 다릅니다."
+    },
+    {
+        "rowid": 667,
+        "term": "컬러링 (Coloring)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_667.mp3",
+        "definition": "베이스 코트는 폴리시의 착색을 방지하며, **폴리시는 얇게 바르는 것이 빨리 건조하고 색상이 오래 유지됩니다.** 폴리시 브러시의 각도를 90도로 잡는 것이 가장 적합하다는 설명은 사실과 다릅니다."
+    },
+    {
+        "rowid": 566,
+        "term": "컬러링 (네일)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_566.mp3",
+        "definition": "네일 폴리시를 손톱에 바르는 과정으로, 베이스 코트는 착색 방지 및 밀착성 증진, 탑 코트는 광택 부여 및 지속력 향상에 사용됩니다. 폴리시는 얇게 바르는 것이 건조를 빠르게 하고 색상 유지에 좋습니다."
+    },
+    {
+        "rowid": 717,
+        "term": "컬러링 브러시 각도 (Coloring Brush Angle)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_717.mp3",
+        "definition": "폴리시 브러시의 각도를 90도로 잡는 것이 가장 적합하다는 설명은 사실과 다릅니다."
+    },
+    {
+        "rowid": 204,
+        "term": "케라틴",
+        "category": "피부학",
+        "filename": "dictionary_audio_204.mp3",
+        "definition": "손, 발톱에 가장 높은 함량으로 함유된 성분입니다."
+    },
+    {
+        "rowid": 639,
+        "term": "케라틴 (Keratin)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_639.mp3",
+        "definition": "손톱의 주성분인 경단백질로, **손·발톱 함유량이 가장 높은 성분입니다.**"
+    },
+    {
+        "rowid": 480,
+        "term": "케라틴 (피부/손톱)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_480.mp3",
+        "definition": "피부의 각질층과 손톱의 본체를 이루는 경단백질입니다."
+    },
+    {
+        "rowid": 557,
+        "term": "콘커터",
+        "category": "화장품학",
+        "filename": "dictionary_audio_557.mp3",
+        "definition": "페디큐어 시술 시 굳은살을 제거하는 도구입니다."
+    },
+    {
+        "rowid": 626,
+        "term": "콘커터 (Corn Cutter)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_626.mp3",
+        "definition": "**페디큐어 시술 시 굳은살을 제거하는 도구입니다.**"
+    },
+    {
+        "rowid": 136,
+        "term": "콜라겐",
+        "category": "피부학",
+        "filename": "dictionary_audio_136.mp3",
+        "definition": "자외선으로부터 어느 정도 피부를 보호하며, 진피조직에 투여 시 피부 주름과 처짐 현상에 효과적입니다."
+    },
+    {
+        "rowid": 413,
+        "term": "콜라겐",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_413.mp3",
+        "definition": "자외선으로부터 피부를 보호하며 진피조직에 투여하면 피부 주름과 처짐 현상에 가장 효과적인 동물성 단백질입니다."
+    },
+    {
+        "rowid": 432,
+        "term": "콜라겐",
+        "category": "화장품학",
+        "filename": "dictionary_audio_432.mp3",
+        "definition": "자외선으로부터 피부를 보호하며, 진피 조직에 존재하여 피부 주름과 처짐 현상 개선에 효과적인 성분입니다."
+    },
+    {
+        "rowid": 79,
+        "term": "콰시오르코르증",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_79.mp3",
+        "definition": "식생활이 탄수화물이 주가 되며, 단백질과 무기질이 부족한 음식물을 장기적으로 섭취함으로써 발생되는 단백질 결핍증입니다."
+    },
+    {
+        "rowid": 583,
+        "term": "큐라 (Cura)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_583.mp3",
+        "definition": "매니큐어의 어원으로 '관리'를 의미하는 라틴어입니다."
+    },
+    {
+        "rowid": 553,
+        "term": "큐티클 니퍼",
+        "category": "화장품학",
+        "filename": "dictionary_audio_553.mp3",
+        "definition": "손톱 위에 거스러미가 생긴 살이나 과도한 큐티클을 제거할 때 사용되는 도구입니다."
+    },
+    {
+        "rowid": 654,
+        "term": "큐티클 니퍼 (Cuticle Nipper)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_654.mp3",
+        "definition": "손톱 위에 거스러미가 생긴 살을 제거할 때 사용하는 도구입니다."
+    },
+    {
+        "rowid": 602,
+        "term": "큐티클 오일 (Cuticle oil)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_602.mp3",
+        "definition": "글리세린을 함유하고 있으며, **네일과 네일 주변의 피부에 트리트먼트 효과를 주기 위해 고객의 홈케어 용도로 사용합니다.**"
+    },
+    {
+        "rowid": 630,
+        "term": "큐티클 오일 사용 목적 (Cuticle oil purpose)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_630.mp3",
+        "definition": "**네일과 네일 주변의 피부에 트리트먼트 효과를 주기 위해서입니다.**"
+    },
+    {
+        "rowid": 346,
+        "term": "큐티클 정리 도구",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_346.mp3",
+        "definition": "큐티클 정리 및 제거 시 필요한 도구는 푸셔와 니퍼입니다."
+    },
+    {
+        "rowid": 671,
+        "term": "큐티클 정리 유의사항 (Cuticle trimming precautions)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_671.mp3",
+        "definition": "**큐티클은 외관상 지저분한 부분만을 정리하며, 과도한 정리는 고객에게 통증을 유발하거나 출혈이 발생할 수 있으므로 주의해야 합니다.**"
+    },
+    {
+        "rowid": 347,
+        "term": "큐티클 푸셔 각도",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_347.mp3",
+        "definition": "푸셔로 큐티클을 밀어 올릴 때 가장 적합한 각도는 45도입니다."
+    },
+    {
+        "rowid": 758,
+        "term": "큐티클 푸셔 각도 (Cuticle pusher angle)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_758.mp3",
+        "definition": "큐티클을 밀어 올릴 때 45° 각도를 유지하는 것이 적합합니다."
+    },
+    {
+        "rowid": 329,
+        "term": "크레졸 소독법",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_329.mp3",
+        "definition": "크레졸을 이용한 소독법으로, 1~3% 농도의 크레졸수를 사용합니다. 금속제품의 기구 소독에는 부적합할 수 있습니다."
+    },
+    {
+        "rowid": 704,
+        "term": "클리퍼 (Clipper)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_704.mp3",
+        "definition": "손톱의 길이를 조절할 때 사용되는 도구입니다."
+    },
+    {
+        "rowid": 556,
+        "term": "클리퍼 (손톱/발톱)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_556.mp3",
+        "definition": "손톱이나 발톱의 길이를 자르는 데 사용되는 도구입니다."
+    },
+    {
+        "rowid": 66,
+        "term": "타월 불소독 감염병",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_66.mp3",
+        "definition": "이/미용실에서 사용하는 타월을 철저하게 소독하지 않았을 때 주로 발생할 수 있는 감염병은 전염성 안질(트리코마 등)입니다."
+    },
+    {
+        "rowid": 578,
+        "term": "탄력성 (피부/네일)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_578.mp3",
+        "definition": "피부나 손톱이 원래 상태로 돌아오려는 성질로, 콜라겐과 엘라스틴이 중요한 역할을 합니다."
+    },
+    {
+        "rowid": 361,
+        "term": "탑 코트",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_361.mp3",
+        "definition": "네일 폴리시의 광택을 더해주고 지속력을 높이는 데 사용됩니다. 손톱에 영양을 주어 튼튼하게 하는 주된 기능은 아닙니다."
+    },
+    {
+        "rowid": 647,
+        "term": "탑 코트 (Top Coat)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_647.mp3",
+        "definition": "**네일 폴리시 도포 후 광택을 더해주고 지속력을 높이는 데 사용됩니다.**"
+    },
+    {
+        "rowid": 714,
+        "term": "탑코트 기능 (Top Coat Function)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_714.mp3",
+        "definition": "폴리시에 광택을 더해주고 지속력을 높입니다."
+    },
+    {
+        "rowid": 357,
+        "term": "토우 세퍼레이터",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_357.mp3",
+        "definition": "페디큐어 시술 시 발가락이 서로 닿지 않게 하기 위해 발가락 사이에 끼워주는 도구입니다."
+    },
+    {
+        "rowid": 523,
+        "term": "토우세퍼레이터",
+        "category": "화장품학",
+        "filename": "dictionary_audio_523.mp3",
+        "definition": "페디큐어 시술 시 발가락이 서로 닿지 않게 하기 위해 발가락 사이에 끼워주는 도구입니다."
+    },
+    {
+        "rowid": 608,
+        "term": "토우세퍼레이터 (Toe separator)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_608.mp3",
+        "definition": "**페디큐어 시술 과정에서 발가락이 서로 닿지 않게 하기 위해 발가락 사이에 끼워주는 도구입니다.**"
+    },
+    {
+        "rowid": 544,
+        "term": "파고드는 발톱 (오니코크립토시스)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_544.mp3",
+        "definition": "발톱을 너무 짧게 자르거나 잘못된 모양으로 다듬을 경우 발생할 수 있는 증상입니다."
+    },
+    {
+        "rowid": 356,
+        "term": "파고드는 발톱 예방 모양",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_356.mp3",
+        "definition": "파고드는 발톱을 예방하기 위한 발톱 모양으로 스퀘어형이 가장 적합합니다."
+    },
+    {
+        "rowid": 680,
+        "term": "파라핀 매니큐어 (Paraffin manicure)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_680.mp3",
+        "definition": "매니큐어의 한 종류입니다."
+    },
+    {
+        "rowid": 77,
+        "term": "파리 매개 질병",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_77.mp3",
+        "definition": "아메바성 이질, 장티푸스, 콜레라 등이 있습니다. 발진티푸스는 파리 매개 질병과 거리가 니다."
+    },
+    {
+        "rowid": 628,
+        "term": "파일 (File)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_628.mp3",
+        "definition": "네일의 거칠기 정도를 **그릿 숫자로 구분하며**, 자연 네일을 오버레이하여 보강할 때 사용하지 않는 재료입니다."
+    },
+    {
+        "rowid": 457,
+        "term": "퍼퓸 (향수)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_457.mp3",
+        "definition": "알코올 70%와 향수 원액 30%를 포함하며, 향이 3일 정도 지속되는 가장 부향률이 높은 향수 종류입니다."
+    },
+    {
+        "rowid": 730,
+        "term": "페디스 (Pedis)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_730.mp3",
+        "definition": "매니큐어의 어원인 '손'을 지칭하는 라틴어 '마누스(Manus)'와는 다른, 발을 지칭하는 라틴어입니다."
+    },
+    {
+        "rowid": 562,
+        "term": "페디큐어",
+        "category": "화장품학",
+        "filename": "dictionary_audio_562.mp3",
+        "definition": "발과 발톱을 관리하고 손질하는 것을 말합니다."
+    },
+    {
+        "rowid": 637,
+        "term": "페디큐어 (Pedicure)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_637.mp3",
+        "definition": "**발과 발톱을 관리, 손질하는 것을 말합니다.**"
+    },
+    {
+        "rowid": 702,
+        "term": "페디큐어 시술 방법 (Pedicure Procedure Methods)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_702.mp3",
+        "definition": "파고드는 발톱의 예방을 위하여 발톱의 모양을 일자형으로 하는 것이 적합합니다."
+    },
+    {
+        "rowid": 355,
+        "term": "페디큐어 시술 순서",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_355.mp3",
+        "definition": "소독하기 → 폴리시 지우기 → 발톱 모양 만들기 → 큐티클 오일 바르기 → 큐티클 정리하기의 순서로 진행됩니다."
+    },
+    {
+        "rowid": 564,
+        "term": "페디큐어 시술 순서",
+        "category": "화장품학",
+        "filename": "dictionary_audio_564.mp3",
+        "definition": "일반적으로 소독하기 → 폴리시 지우기 → 발톱 모양 만들기 → 큐티클 오일 바르기 → 큐티클 정리하기 순으로 진행됩니다."
+    },
+    {
+        "rowid": 625,
+        "term": "페디큐어 시술 순서 (Pedicure procedure order)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_625.mp3",
+        "definition": "**소독하기 - 폴리시 지우기 - 발톱 모양 만들기 - 큐티클 오일 바르기 - 큐티클 정리하기 순으로 진행됩니다.**"
+    },
+    {
+        "rowid": 345,
+        "term": "페디큐어 시술 시 굳은살 제거 도구",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_345.mp3",
+        "definition": "페디큐어 시술 시 굳은살을 제거하는 데 사용되는 도구는 콘커터입니다."
+    },
+    {
+        "rowid": 354,
+        "term": "페디큐어의 정의",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_354.mp3",
+        "definition": "발과 발톱을 관리하고 손질하는 것을 말합니다."
+    },
+    {
+        "rowid": 660,
+        "term": "페디파일 (Pedifile)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_660.mp3",
+        "definition": "발의 굳은살을 제거하는 데 사용되며, **족문 방향으로 사용됩니다.**"
+    },
+    {
+        "rowid": 330,
+        "term": "포름알데히드 (Formaldehyde)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_330.mp3",
+        "definition": "소독제로 사용되는 화학 물질 중 하나로, 물의 살균에는 오존이 더 많이 이용됩니다."
+    },
+    {
+        "rowid": 741,
+        "term": "폴리시 도포 (Polish application)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_741.mp3",
+        "definition": "얇게 바르는 것이 빨리 건조하고 색상이 오래 유지됩니다. 손톱 가장자리 피부에 최대한 가깝게 도포하는 것은 권장되지 않습니다."
+    },
+    {
+        "rowid": 148,
+        "term": "표피와 진피의 경계",
+        "category": "피부학",
+        "filename": "dictionary_audio_148.mp3",
+        "definition": "물결상 형태를 이룹니다."
+    },
+    {
+        "rowid": 492,
+        "term": "표피와 진피의 경계선",
+        "category": "화장품학",
+        "filename": "dictionary_audio_492.mp3",
+        "definition": "피부의 표피와 진피 사이의 경계는 물결 모양을 이룹니다."
+    },
+    {
+        "rowid": 124,
+        "term": "표피조막 (테리지움)",
+        "category": "피부학",
+        "filename": "dictionary_audio_124.mp3",
+        "definition": "큐티클이 과잉 성장하여 손톱 위로 자라는 질병입니다."
+    },
+    {
+        "rowid": 380,
+        "term": "표피조막 (테리지움)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_380.mp3",
+        "definition": "큐티클이 과잉 성장하여 손톱 위로 자라는 질병입니다."
+    },
+    {
+        "rowid": 543,
+        "term": "표피조막 (테리지움)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_543.mp3",
+        "definition": "큐티클이 과잉 성장하여 손톱 위로 자라는 질병입니다."
+    },
+    {
+        "rowid": 584,
+        "term": "표피조막 (테리지움, Pterygium)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_584.mp3",
+        "definition": "큐티클이 과잉 성장하여 손톱 위로 자라는 질병입니다."
+    },
+    {
+        "rowid": 599,
+        "term": "푸셔 (Pusher)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_599.mp3",
+        "definition": "**큐티클을 정리하고 밀어 올릴 때 사용하는 도구이며, 큐티클을 밀어 올릴 때 45° 각도가 가장 적합합니다.**"
+    },
+    {
+        "rowid": 554,
+        "term": "푸셔 (큐티클)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_554.mp3",
+        "definition": "큐티클을 밀어 올릴 때 사용하며, 이때 45° 각도를 유지하는 것이 적합합니다."
+    },
+    {
+        "rowid": 522,
+        "term": "풋파일 (페디파일)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_522.mp3",
+        "definition": "굳은살을 제거하는 데 사용되는 도구입니다. 발바닥의 족문 방향으로 파일링하는 것이 적합합니다."
+    },
+    {
+        "rowid": 596,
+        "term": "프라이머 (Primer)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_596.mp3",
+        "definition": "**아크릴 네일 시술 시 손톱 표면의 유수분을 제거하고 건조시켜 아크릴의 접착력을 강하게 해주는 산성 제품입니다.** 피부에 닿으면 화상을 입힐 수 있어 최소량만 사용해야 하며, 자연손톱 표면의 단백질을 녹입니다."
+    },
+    {
+        "rowid": 191,
+        "term": "프라이머 (네일)",
+        "category": "피부학",
+        "filename": "dictionary_audio_191.mp3",
+        "definition": "아크릴릭 시술 시 자연 손톱에 잘 부착되도록 돕고, 피부에 닿으면 화상을 입힐 수 있는 산성 제품이며, 손톱 표면의 유수분을 제거하고 건조시켜 접착력을 강화합니다."
+    },
+    {
+        "rowid": 551,
+        "term": "프라이머 (아크릴릭 네일)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_551.mp3",
+        "definition": "아크릴릭 네일의 접착력을 강하게 하기 위해 손톱 표면의 유·수분을 제거하고 건조시켜주는 역할을 합니다. 산성 제품으로 피부에 화상을 입힐 수 있어 최소량만 사용해야 합니다."
+    },
+    {
+        "rowid": 633,
+        "term": "프라이머 특징 (Primer characteristics)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_633.mp3",
+        "definition": "**아크릴릭 시술 시 자연손톱에 잘 부착되도록 돕고, 피부에 닿으면 화상을 입힐 수 있으며, 자연손톱 표면의 단백질을 녹입니다.**"
+    },
+    {
+        "rowid": 358,
+        "term": "프렌치 매니큐어",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_358.mp3",
+        "definition": "손톱의 프리엣지 부분을 유색 폴리시로 칠해주는 컬러링 테크닉입니다."
+    },
+    {
+        "rowid": 559,
+        "term": "프렌치 매니큐어",
+        "category": "화장품학",
+        "filename": "dictionary_audio_559.mp3",
+        "definition": "손톱의 프리에지 부분을 유색 폴리시로 칠해주는 컬러링 테크닉으로, 완만한 U자 형태로 컬러링합니다."
+    },
+    {
+        "rowid": 587,
+        "term": "프렌치 매니큐어 (French manicure)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_587.mp3",
+        "definition": "손톱의 프리에지 부분을 유색 폴리시로 칠해주는 컬러링 테크닉입니다."
+    },
+    {
+        "rowid": 692,
+        "term": "프렌치 컬러링 (French coloring)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_692.mp3",
+        "definition": "엘로우 라인에 맞추어 완만한 U자 형태로 컬러링 하는 것이 일반적입니다."
+    },
+    {
+        "rowid": 210,
+        "term": "프리 월",
+        "category": "피부학",
+        "filename": "dictionary_audio_210.mp3",
+        "definition": "에나멜을 바르는 방법 중 손톱을 가늘어 보이게 하는 기술입니다."
+    },
+    {
+        "rowid": 597,
+        "term": "프리 월 (Free Wall)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_597.mp3",
+        "definition": "에나멜을 바르는 방법 중 손톱을 가늘어 보이게 하는 기술입니다."
+    },
+    {
+        "rowid": 581,
+        "term": "프리에지 (Free edge)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_581.mp3",
+        "definition": "손톱의 끝부분으로 네일베드와 분리되어 있으며, 네일의 길이와 모양을 자유롭게 조절할 수 있습니다."
+    },
+    {
+        "rowid": 537,
+        "term": "프리에지 (자유연)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_537.mp3",
+        "definition": "손톱의 끝부분으로 네일 베드와 분리되어 있으며, 네일의 길이와 모양을 자유롭게 조절할 수 있는 부분입니다."
+    },
+    {
+        "rowid": 159,
+        "term": "프리엣지 (자유연)",
+        "category": "피부학",
+        "filename": "dictionary_audio_159.mp3",
+        "definition": "손톱의 끝부분으로 네일 베드와 분리되어 있습니다."
+    },
+    {
+        "rowid": 411,
+        "term": "피부 구조 (지방세포)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_411.mp3",
+        "definition": "피부 구조에서 지방세포가 주로 위치하고 있는 곳은 피하조직입니다."
+    },
+    {
+        "rowid": 737,
+        "term": "피부 습진 고객 (Clients with skin eczema)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_737.mp3",
+        "definition": "처치를 하면서 서비스를 하는 것은 적절하지 않습니다."
+    },
+    {
+        "rowid": 497,
+        "term": "피부 표면 형태",
+        "category": "화장품학",
+        "filename": "dictionary_audio_497.mp3",
+        "definition": "사람의 피부 표면은 주로 육각형 또는 오각형 형태를 가집니다."
+    },
+    {
+        "rowid": 408,
+        "term": "피부의 기능 (보호기능)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_408.mp3",
+        "definition": "피부 표면의 산성막은 박테리아의 감염과 미생물의 침입으로부터 피부를 보호합니다."
+    },
+    {
+        "rowid": 410,
+        "term": "피부의 기능 (영양분교환기능)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_410.mp3",
+        "definition": "프로비타민 D가 자외선을 받으면 비타민 D로 전환되는 기능이 있습니다."
+    },
+    {
+        "rowid": 409,
+        "term": "피부의 기능 (저장기능)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_409.mp3",
+        "definition": "진피조직은 신체 중 가장 큰 저장기관으로 각종 영양분과 수분을 보유하고 있습니다."
+    },
+    {
+        "rowid": 407,
+        "term": "피부의 기능 (흡수기능)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_407.mp3",
+        "definition": "피부는 외부의 온도를 흡수, 감지하는 기능이 있습니다."
+    },
+    {
+        "rowid": 405,
+        "term": "피부의 면역",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_405.mp3",
+        "definition": "B림프구는 면역글로불린이라고 불리는 항체를 생성합니다."
+    },
+    {
+        "rowid": 116,
+        "term": "피부의 보호 기능",
+        "category": "피부학",
+        "filename": "dictionary_audio_116.mp3",
+        "definition": "피부표면의 산성막은 박테리아의 감염과 미생물의 침입으로부터 피부를 보호하는 기능입니다."
+    },
+    {
+        "rowid": 419,
+        "term": "피부의 보호 기능",
+        "category": "화장품학",
+        "filename": "dictionary_audio_419.mp3",
+        "definition": "피부 표면의 산성막이 박테리아 감염과 미생물 침입으로부터 피부를 보호하는 기능입니다."
+    },
+    {
+        "rowid": 118,
+        "term": "피부의 영양분 교환 기능",
+        "category": "피부학",
+        "filename": "dictionary_audio_118.mp3",
+        "definition": "프로비타민 D가 자외선을 받으면 비타민 D로 전환되는 기능입니다."
+    },
+    {
+        "rowid": 421,
+        "term": "피부의 영양분 교환 기능",
+        "category": "화장품학",
+        "filename": "dictionary_audio_421.mp3",
+        "definition": "프로비타민 D가 자외선을 받아 비타민 D로 전환되는 피부의 기능입니다."
+    },
+    {
+        "rowid": 422,
+        "term": "피부의 저장 기능",
+        "category": "화장품학",
+        "filename": "dictionary_audio_422.mp3",
+        "definition": "진피 조직이 각종 영양분과 수분을 보유하고 있는 피부의 기능입니다."
+    },
+    {
+        "rowid": 117,
+        "term": "피부의 흡수 기능",
+        "category": "피부학",
+        "filename": "dictionary_audio_117.mp3",
+        "definition": "피부는 외부 물질을 흡수하며, 외부 온도를 감지하는 기능도 포함합니다."
+    },
+    {
+        "rowid": 420,
+        "term": "피부의 흡수 기능",
+        "category": "화장품학",
+        "filename": "dictionary_audio_420.mp3",
+        "definition": "피부가 외부의 온도를 흡수하고 감지하는 기능입니다."
+    },
+    {
+        "rowid": 192,
+        "term": "피지선",
+        "category": "피부학",
+        "filename": "dictionary_audio_192.mp3",
+        "definition": "피지를 분비하는 선으로 진피 중에 위치하며, 손바닥에는 없고 코 주위에 많이 분포합니다."
+    },
+    {
+        "rowid": 507,
+        "term": "피지선",
+        "category": "화장품학",
+        "filename": "dictionary_audio_507.mp3",
+        "definition": "피지를 분비하는 샘으로 진피에 위치하며, 손바닥에는 없으나 코 주위 등 특정 부위에 많이 발달해 있습니다."
+    },
+    {
+        "rowid": 178,
+        "term": "피지선 발달 부위",
+        "category": "피부학",
+        "filename": "dictionary_audio_178.mp3",
+        "definition": "얼굴에서 피지선이 가장 발달된 곳은 코 옆 부분입니다."
+    },
+    {
+        "rowid": 505,
+        "term": "피지선 발달 부위",
+        "category": "화장품학",
+        "filename": "dictionary_audio_505.mp3",
+        "definition": "얼굴에서 피지선이 가장 발달된 곳은 코 옆 부분입니다."
+    },
+    {
+        "rowid": 112,
+        "term": "피지선 분포 (적은 부위)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_112.mp3",
+        "definition": "피지선 분포가 적은 부위는 손바닥입니다."
+    },
+    {
+        "rowid": 624,
+        "term": "핀칭 (Pinching)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_624.mp3",
+        "definition": "아크릴릭 시술 시 **C커브 형성에 도움을 주기 위해 사용되는 기술입니다.**"
+    },
+    {
+        "rowid": 568,
+        "term": "핀칭 (아크릴릭 시술)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_568.mp3",
+        "definition": "아크릴릭 시술 시 C커브 형성에 도움을 주는 기술입니다."
+    },
+    {
+        "rowid": 565,
+        "term": "핑거볼",
+        "category": "화장품학",
+        "filename": "dictionary_audio_565.mp3",
+        "definition": "손을 담가 큐티클을 부드럽게 하는 데 사용되는 용기입니다."
+    },
+    {
+        "rowid": 595,
+        "term": "하드 젤 (Hard gel)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_595.mp3",
+        "definition": "젤 네일의 한 종류로 소프트 젤과 구분됩니다."
+    },
+    {
+        "rowid": 312,
+        "term": "하수도 주위 소독제",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_312.mp3",
+        "definition": "하수도 주변의 위생 관리를 위해 흔히 사용되는 소독제는 생석회입니다."
+    },
+    {
+        "rowid": 580,
+        "term": "하이포니키움 (Hyponychium)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_580.mp3",
+        "definition": "손톱 아래 살과 연결된 끝부분으로 박테리아의 침입을 막아주며, 손톱의 자유연 밑부분의 피부를 지칭합니다."
+    },
+    {
+        "rowid": 132,
+        "term": "하이포니키움 (하조피)",
+        "category": "피부학",
+        "filename": "dictionary_audio_132.mp3",
+        "definition": "손톱 아래 살과 연결된 끝부분으로 박테리아의 침입을 막아주며, 손톱의 자유연(프리에지) 밑부분의 피부입니다."
+    },
+    {
+        "rowid": 483,
+        "term": "하이포니키움 (하조피)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_483.mp3",
+        "definition": "손톱 아래 살과 연결된 끝부분으로 박테리아의 침입을 막아주는 역할을 합니다."
+    },
+    {
+        "rowid": 701,
+        "term": "한국 네일 미용 역사 (Korean Nail Beauty History)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_701.mp3",
+        "definition": "우리나라 네일 장식의 시작은 봉선화 꽃물 들이는 것이라 할 수 있으며, 1990년대부터 네일 산업이 점차 대중화되었고 1998년에는 민간자격증이 도입되었습니다."
+    },
+    {
+        "rowid": 678,
+        "term": "핫오일 매니큐어 (Hot oil manicure)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_678.mp3",
+        "definition": "매니큐어의 한 종류입니다."
+    },
+    {
+        "rowid": 171,
+        "term": "행네일",
+        "category": "피부학",
+        "filename": "dictionary_audio_171.mp3",
+        "definition": "네일 미용 시술이 가능한 손톱 상태입니다."
+    },
+    {
+        "rowid": 384,
+        "term": "행네일 (Hangnail)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_384.mp3",
+        "definition": "손톱 주위의 거스러미가 생긴 살로, 네일 미용 시술이 가능한 상태입니다."
+    },
+    {
+        "rowid": 653,
+        "term": "행네일 (Hangnail)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_653.mp3",
+        "definition": "네일미용 시술이 가능한 손톱 병변입니다."
+    },
+    {
+        "rowid": 264,
+        "term": "행정처분",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_264.mp3",
+        "definition": "법규 위반 시 행정기관이 내리는 조치로, 면허 취소, 영업 정지, 개선 명령 등 다양한 형태가 있습니다 [다수 출처]."
+    },
+    {
+        "rowid": 265,
+        "term": "행정처분 기준",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_265.mp3",
+        "definition": "법규 위반 유형 및 위반 차수에 따라 적용되는 행정처분의 세부적인 내용입니다."
+    },
+    {
+        "rowid": 475,
+        "term": "향수의 구비 요건",
+        "category": "화장품학",
+        "filename": "dictionary_audio_475.mp3",
+        "definition": "향에 특징이 있고, 적당히 강하며 지속성이 좋아야 하며, 시대성에 부합해야 합니다. (확산성이 낮아야 한다는 것은 잘못된 요건입니다.)"
+    },
+    {
+        "rowid": 6,
+        "term": "호기성 세균",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_6.mp3",
+        "definition": "산소를 필요로 하는 세균으로 결핵균, 백일해균, 녹농균 등이 있습니다. 파상풍균은 호기성 세균이 아닙니다."
+    },
+    {
+        "rowid": 290,
+        "term": "호흡기계 전염병",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_290.mp3",
+        "definition": "주로 기침이나 재채기 시 발생하는 비말을 통해 호흡기로 전파되는 감염병으로, 디프테리아와 인플루엔자가 포함됩니다."
+    },
+    {
+        "rowid": 441,
+        "term": "화장수 (알코올 함유량)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_441.mp3",
+        "definition": "일반적으로 10% 전후의 알코올을 함유하는 화장품입니다."
+    },
+    {
+        "rowid": 471,
+        "term": "화장품의 사용 목적",
+        "category": "화장품학",
+        "filename": "dictionary_audio_471.mp3",
+        "definition": "인체를 청결하게 하고, 미화하며, 매력을 증진시키고, 용모를 변화시키고, 피부와 모발의 건강을 유지하기 위해 사용되는 것입니다."
+    },
+    {
+        "rowid": 428,
+        "term": "화장품의 안전성",
+        "category": "화장품학",
+        "filename": "dictionary_audio_428.mp3",
+        "definition": "화장품이 인체에 해롭지 않아야 하는 품질 특성으로, 화장품의 4대 요인 중 하나입니다."
+    },
+    {
+        "rowid": 429,
+        "term": "화장품의 안정성",
+        "category": "화장품학",
+        "filename": "dictionary_audio_429.mp3",
+        "definition": "제품이 일정 기간 동안 변질되거나 분리되지 않는 것을 의미하며, 화장품의 4대 요인 중 하나입니다."
+    },
+    {
+        "rowid": 430,
+        "term": "화장품의 유효성",
+        "category": "화장품학",
+        "filename": "dictionary_audio_430.mp3",
+        "definition": "화장품이 목적하는 효과를 나타내는 능력으로, 화장품 제조 및 판매 시 중요한 품질 특성이자 화장품의 4대 요인 중 하나입니다."
+    },
+    {
+        "rowid": 438,
+        "term": "화장품의 피부 흡수율",
+        "category": "화장품학",
+        "filename": "dictionary_audio_438.mp3",
+        "definition": "화장품 성분의 분자량이 적을수록 피부 흡수율이 높아지는 경향이 있습니다."
+    },
+    {
+        "rowid": 700,
+        "term": "화학물질 보호 방법 (Chemical Protection Methods)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_700.mp3",
+        "definition": "통풍이 잘 되는 작업장에서 작업하며, 공중 스프레이 제품보다 찍어 바르거나 솔로 바르는 제품을 선택하고, 콘택트 렌즈 사용을 제한하는 등 자신과 고객을 보호해야 합니다."
+    },
+    {
+        "rowid": 326,
+        "term": "환경 (감염병)",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_326.mp3",
+        "definition": "병원체와 숙주가 상호작용하는 외부 요인으로, 감염병의 발생과 전파에 영향을 미치는 물리적, 화학적, 생물학적, 사회적 조건을 포함하며, 감염병 유행의 3대 요소 중 하나입니다."
+    },
+    {
+        "rowid": 318,
+        "term": "환경위생",
+        "category": "공중위생법규",
+        "filename": "dictionary_audio_318.mp3",
+        "definition": "세계보건기구가 규정한 보건행정의 범위에 속하는 분야로, 인간의 건강에 영향을 미치는 환경적 요소를 관리하는 것을 포함합니다."
+    },
+    {
+        "rowid": 722,
+        "term": "휘로우네일 (Furrowed nails)",
+        "category": "네일 개론",
+        "filename": "dictionary_audio_722.mp3",
+        "definition": "손톱에 고랑이 파인 증상입니다."
+    },
+    {
+        "rowid": 81,
+        "term": "흡연 (인체 영향)",
+        "category": "공중위생학",
+        "filename": "dictionary_audio_81.mp3",
+        "definition": "구강암, 식도암 등의 원인이 됩니다. 피부 혈관을 이완시켜 피부 온도를 상승시키거나, 소화촉진, 식욕증진 등에 영향을 미치지 않으며 폐기종에도 영향이 있습니다."
+    },
+    {
+        "rowid": 514,
+        "term": "흡연의 피부 영향",
+        "category": "화장품학",
+        "filename": "dictionary_audio_514.mp3",
+        "definition": "피부 표피를 얇아지게 하여 잔주름 생성을 증가시키고, 비타민 C를 파괴하며, 간접 흡연도 피부 건강에 해롭습니다."
+    },
+    {
+        "rowid": 203,
+        "term": "흡연이 인체에 미치는 영향",
+        "category": "피부학",
+        "filename": "dictionary_audio_203.mp3",
+        "definition": "암 유발, 피부의 표피를 얇아지게 하여 잔주름 생성 증가, 비타민 C 파괴 등이 있으며, 간접흡연도 인체에 해롭습니다."
+    },
+    {
+        "rowid": 209,
+        "term": "흰면포",
+        "category": "피부학",
+        "filename": "dictionary_audio_209.mp3",
+        "definition": "피부 관리가 가능한 여드름 단계입니다."
+    },
+    {
+        "rowid": 515,
+        "term": "흰면포 (화이트헤드)",
+        "category": "화장품학",
+        "filename": "dictionary_audio_515.mp3",
+        "definition": "피부 관리가 가능한 여드름의 단계 중 하나로, 피지가 모공 내에 갇혀 흰색으로 보이는 형태입니다."
+    }
+]
