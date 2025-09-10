@@ -100,7 +100,6 @@ class _SplashScreenState extends State<SplashScreen> with SingleTickerProviderSt
       await AppOpenAd.load(
         adUnitId: AdHelper.appOpenAdUnitId,
         request: const AdRequest(),
-        orientation: AppOpenAd.orientationPortrait,
         adLoadCallback: AppOpenAdLoadCallback(
           onAdLoaded: (ad) {
             print("SplashScreen: AppOpenAd 로드 성공");

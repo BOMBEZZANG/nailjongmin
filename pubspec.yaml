@@ -11,7 +11,7 @@ dependencies:
   fluttertoast: ^8.2.8
   sqflite: ^2.4.0
   shared_preferences: ^2.3.2
-  google_mobile_ads: ^4.0.0
+  google_mobile_ads: ^5.1.0
   path: ^1.8.0
   in_app_purchase: ^3.2.1
   provider: ^6.1.2
@@ -26,6 +26,9 @@ dependencies:
   vector_math: ^2.1.4
   flutter_html: ^3.0.0
   font_awesome_flutter: ^10.8.0
+  firebase_core: ^4.1.0
+  firebase_analytics: ^12.0.1
+
 dev_dependencies:
   flutter_test:
     sdk: flutter

@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 import 'package:provider/provider.dart';
@@ -802,21 +803,56 @@ void _showStatsWithAd() {
       ),
 
             SizedBox(height: 12),
-      _buildWideFeatureCard(
-        title: '마인드맵',
-        subtitle: '체계적으로 학습 내용을 정리하세요',
-        icon: Icons.account_tree_rounded,
-        color: Color(0xFFFF7043),
-        onTap: _showMindMapWithAd,
-      ),
-      SizedBox(height: 12),
-      _buildWideFeatureCard(
-        title: '학습 통계보기',
-        subtitle: '나의 학습 현황을 확인하세요',
-        icon: Icons.analytics_rounded,
-        color: Color(0xFF795548),
-        onTap: _showStatsWithAd,
-      ),
+_buildWideFeatureCard(
+  title: '미용사(네일) 실기준비 앱 다운',
+  subtitle: '실기 시험 준비도 완벽하게',
+  icon: Icons.download_rounded,
+  color: Color(0xFF9C27B0),
+  onTap: () async {
+    // Firebase Analytics 이벤트 로깅
+    try {
+      await FirebaseAnalytics.instance.logEvent(
+        name: 'nail_app_download_click',
+        parameters: {
+          'button_location': 'home_screen',
+          'user_action': 'tap',
+          'timestamp': DateTime.now().toIso8601String(),
+        },
+      );
+    } catch (e) {
+      // 에러 발생 시에도 URL 열기는 계속 진행
+    }
+    
+    const url = 'https://apps.apple.com/app/id6752212066';
+    
+    try {
+      final uri = Uri.parse(url);
+      
+      // 앱스토어 열기
+      await launchUrl(
+        uri,
+        mode: LaunchMode.externalApplication,
+      );
+      
+      // URL 열기 성공 시 추가 Analytics 로깅
+      await FirebaseAnalytics.instance.logEvent(
+        name: 'nail_app_store_opened',
+        parameters: {
+          'url': url,
+          'success': 'true',
+        },
+      );
+    } catch (e) {
+      // 에러 시 Analytics만 로깅 (사용자에게는 표시하지 않음)
+      await FirebaseAnalytics.instance.logEvent(
+        name: 'nail_app_download_error',
+        parameters: {
+          'error_message': e.toString(),
+        },
+      );
+    }
+  },
+),
     ],
   );
 }
