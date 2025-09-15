@@ -7,6 +7,7 @@ import 'package:provider/provider.dart';
 import 'package:in_app_review/in_app_review.dart';
 import 'package:fluttertoast/fluttertoast.dart';
 import 'ad_state.dart';
+import 'mediation_test.dart';
 import 'question_select.dart';
 import 'CategorySelectPage.dart';
 import 'ad_remove.dart';
@@ -28,7 +29,6 @@ import 'dictionary_select.dart';
 import 'mindmap.dart';
 import 'widgets/common/index.dart';
 
-
 class HomePage extends StatefulWidget {
   final Function(ThemeMode)? onThemeChanged;
 
@@ -47,7 +47,7 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
   String _motivationalQuote = '';
   Timer? _timer;
   bool _isAdStateInitialized = false;
-  
+
   late AnimationController _fadeController;
   late AnimationController _slideController;
   late Animation<double> _fadeAnimation;
@@ -86,38 +86,41 @@ class _HomePageState extends State<HomePage> with TickerProviderStateMixin {
     '합격의 순간, 이제 곧 입니다!',
   ];
 
-@override
-void initState() {
-  super.initState();
-  _initializePurchaseStatus();
-  _initializeMotivationalQuote();
-  _startQuoteUpdateTimer();
+  @override
+  void initState() {
+    super.initState();
+    _initializePurchaseStatus();
+    _initializeMotivationalQuote();
+    _startQuoteUpdateTimer();
 
-  _fadeController = AnimationController(
-    duration: const Duration(milliseconds: 1500),
-    vsync: this,
-  );
-  _slideController = AnimationController(
-    duration: const Duration(milliseconds: 1200),
-    vsync: this,
-  );
-  
-  _fadeAnimation = Tween<double>(begin: 0.0, end: 1.0).animate(
-    CurvedAnimation(parent: _fadeController, curve: Curves.easeInOut),
-  );
-  _slideAnimation = Tween<Offset>(begin: Offset(0, 0.3), end: Offset.zero).animate(
-    CurvedAnimation(parent: _slideController, curve: Curves.easeOutCubic),
-  );
+    _fadeController = AnimationController(
+      duration: const Duration(milliseconds: 1500),
+      vsync: this,
+    );
+    _slideController = AnimationController(
+      duration: const Duration(milliseconds: 1200),
+      vsync: this,
+    );
 
-  _fadeController.forward();
-  _slideController.forward();
+    _fadeAnimation = Tween<double>(begin: 0.0, end: 1.0).animate(
+      CurvedAnimation(parent: _fadeController, curve: Curves.easeInOut),
+    );
+    _slideAnimation = Tween<Offset>(
+      begin: Offset(0, 0.3),
+      end: Offset.zero,
+    ).animate(
+      CurvedAnimation(parent: _slideController, curve: Curves.easeOutCubic),
+    );
 
-  WidgetsBinding.instance.addPostFrameCallback((_) {
-    print("addPostFrameCallback triggered");
-    _requestTrackingPermission(context);
-  });
+    _fadeController.forward();
+    _slideController.forward();
 
-  WidgetsBinding.instance.addPostFrameCallback((_) async {
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      print("addPostFrameCallback triggered");
+      _requestTrackingPermission(context);
+    });
+
+    WidgetsBinding.instance.addPostFrameCallback((_) async {
       await _initializeAdState();
     });
   }
@@ -136,7 +139,9 @@ void initState() {
     print('Initializing AdState...');
     final adState = Provider.of<AdState>(context, listen: false);
     await adState.isInitialized;
-    print('AdState initialization complete: adsRemoved = ${adState.adsRemoved}');
+    print(
+      'AdState initialization complete: adsRemoved = ${adState.adsRemoved}',
+    );
     setState(() {
       _isAdStateInitialized = true;
     });
@@ -149,17 +154,17 @@ void initState() {
     }
   }
 
-// _initializePurchaseStatus 메서드를 수정
-Future<void> _initializePurchaseStatus() async {
-  SharedPreferences prefs = await SharedPreferences.getInstance();
-  bool adRemoved = prefs.getBool('ad_removed') ?? false;
+  // _initializePurchaseStatus 메서드를 수정
+  Future<void> _initializePurchaseStatus() async {
+    SharedPreferences prefs = await SharedPreferences.getInstance();
+    bool adRemoved = prefs.getBool('ad_removed') ?? false;
 
-  // AdState만 업데이트 (로컬 _adRemoved 상태 제거)
-  final adState = Provider.of<AdState>(context, listen: false);
-  adState.adsRemoved = adRemoved;
+    // AdState만 업데이트 (로컬 _adRemoved 상태 제거)
+    final adState = Provider.of<AdState>(context, listen: false);
+    adState.adsRemoved = adRemoved;
 
-  adsRemovedGlobal = adRemoved;
-}
+    adsRemovedGlobal = adRemoved;
+  }
 
   Future<void> _initializeMotivationalQuote() async {
     SharedPreferences prefs = await SharedPreferences.getInstance();
@@ -184,7 +189,8 @@ Future<void> _initializePurchaseStatus() async {
 
   Future<void> _updateMotivationalQuote() async {
     SharedPreferences prefs = await SharedPreferences.getInstance();
-    String newQuote = motivationalQuotes[Random().nextInt(motivationalQuotes.length)];
+    String newQuote =
+        motivationalQuotes[Random().nextInt(motivationalQuotes.length)];
     int currentTimestamp = DateTime.now().millisecondsSinceEpoch ~/ 1000;
 
     await prefs.setString('motivational_quote', newQuote);
@@ -201,78 +207,83 @@ Future<void> _initializePurchaseStatus() async {
     });
   }
 
-void _launchReview() async {
-  print("Launching review...");
-  if (await _inAppReview.isAvailable()) {
-    print("In-app review is available, requesting review...");
-    await _inAppReview.requestReview();
-    print("Review request completed");
-  } else {
-    print("In-app review not available, redirecting to App Store...");
-    ScaffoldMessenger.of(context).showSnackBar(
-      SnackBar(
-        content: Text(
-          '현재 리뷰가 지원되지 않습니다. 앱 스토어로 이동합니다.',
-          style: TextStyle(
-            color: Theme.of(context).brightness == Brightness.dark
-                ? Colors.white
-                : Colors.black,
+  void _launchReview() async {
+    print("Launching review...");
+    if (await _inAppReview.isAvailable()) {
+      print("In-app review is available, requesting review...");
+      await _inAppReview.requestReview();
+      print("Review request completed");
+    } else {
+      print("In-app review not available, redirecting to App Store...");
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(
+            '현재 리뷰가 지원되지 않습니다. 앱 스토어로 이동합니다.',
+            style: TextStyle(
+              color:
+                  Theme.of(context).brightness == Brightness.dark
+                      ? Colors.white
+                      : Colors.black,
+            ),
           ),
         ),
-      ),
-    );
-    
-    const url = 'https://apps.apple.com/app/id6747970390';
-    if (await canLaunchUrl(Uri.parse(url))) {
-      await launchUrl(Uri.parse(url));
-    } else {
-      print("Failed to launch App Store URL");
+      );
+
+      const url = 'https://apps.apple.com/app/id6747970390';
+      if (await canLaunchUrl(Uri.parse(url))) {
+        await launchUrl(Uri.parse(url));
+      } else {
+        print("Failed to launch App Store URL");
+      }
     }
   }
-}
 
-Future<void> _requestTrackingPermission(BuildContext context) async {
-  bool isTestEnvironment = Platform.environment.containsKey('FLUTTER_TEST');
-  print("isTestEnvironment: $isTestEnvironment");
+  Future<void> _requestTrackingPermission(BuildContext context) async {
+    bool isTestEnvironment = Platform.environment.containsKey('FLUTTER_TEST');
+    print("isTestEnvironment: $isTestEnvironment");
 
-  final adState = Provider.of<AdState>(context, listen: false);
-  bool disableAdsForTesting = adState.adsRemoved || kDisableAdsForTesting;
-  print("disableAdsForTesting: $disableAdsForTesting (adsRemoved: ${adState.adsRemoved}, kDisableAdsForTesting: $kDisableAdsForTesting)");
+    final adState = Provider.of<AdState>(context, listen: false);
+    bool disableAdsForTesting = adState.adsRemoved || kDisableAdsForTesting;
+    print(
+      "disableAdsForTesting: $disableAdsForTesting (adsRemoved: ${adState.adsRemoved}, kDisableAdsForTesting: $kDisableAdsForTesting)",
+    );
 
-  if (isTestEnvironment || disableAdsForTesting) {
-    print("Skipping ATT request due to test environment or ads disabled");
-    return;
+    if (isTestEnvironment || disableAdsForTesting) {
+      print("Skipping ATT request due to test environment or ads disabled");
+      return;
+    }
+
+    SharedPreferences prefs = await SharedPreferences.getInstance();
+    bool hasRequestedTracking =
+        prefs.getBool('has_requested_tracking') ?? false;
+    print("hasRequestedTracking: $hasRequestedTracking");
+
+    if (hasRequestedTracking) {
+      print("Skipping ATT request: already requested");
+      return;
+    }
+
+    final status = await AppTrackingTransparency.trackingAuthorizationStatus;
+    print("Tracking status: $status");
+    if (status == TrackingStatus.notDetermined) {
+      print("Requesting ATT permission...");
+      await AppTrackingTransparency.requestTrackingAuthorization();
+      final newStatus =
+          await AppTrackingTransparency.trackingAuthorizationStatus;
+      print("New ATT status after request: $newStatus");
+      await prefs.setBool('has_requested_tracking', true);
+      print("ATT permission requested and saved");
+    } else {
+      print("ATT status already determined: $status");
+    }
+
+    if (!adsRemovedGlobal) {
+      _loadInterstitialAd();
+      _loadRewardedAd();
+    }
   }
 
-  SharedPreferences prefs = await SharedPreferences.getInstance();
-  bool hasRequestedTracking = prefs.getBool('has_requested_tracking') ?? false;
-  print("hasRequestedTracking: $hasRequestedTracking");
-
-  if (hasRequestedTracking) {
-    print("Skipping ATT request: already requested");
-    return;
-  }
-
-  final status = await AppTrackingTransparency.trackingAuthorizationStatus;
-  print("Tracking status: $status");
-  if (status == TrackingStatus.notDetermined) {
-    print("Requesting ATT permission...");
-    await AppTrackingTransparency.requestTrackingAuthorization();
-    final newStatus = await AppTrackingTransparency.trackingAuthorizationStatus;
-    print("New ATT status after request: $newStatus");
-    await prefs.setBool('has_requested_tracking', true);
-    print("ATT permission requested and saved");
-  } else {
-    print("ATT status already determined: $status");
-  }
-
-  if (!adsRemovedGlobal) {
-    _loadInterstitialAd();
-    _loadRewardedAd();
-  }
-}
-
-void _loadInterstitialAd() {
+  void _loadInterstitialAd() {
     final adState = Provider.of<AdState>(context, listen: false);
     if (adState.adsRemoved || kDisableAdsForTesting) {
       print("Skipping ad load: ads removed or testing mode");
@@ -284,16 +295,15 @@ void _loadInterstitialAd() {
 
       InterstitialAd.load(
         adUnitId: AdHelper.interstitialAdUnitId,
-        request: AdRequest(
-          nonPersonalizedAds: !personalized,
-        ),
+        request: AdRequest(nonPersonalizedAds: !personalized),
         adLoadCallback: InterstitialAdLoadCallback(
           onAdLoaded: (ad) {
             setState(() {
               _interstitialAd = ad;
               _isAdLoaded = true;
             });
-            _interstitialAd!.fullScreenContentCallback = FullScreenContentCallback(
+            _interstitialAd!
+                .fullScreenContentCallback = FullScreenContentCallback(
               onAdDismissedFullScreenContent: (ad) {
                 ad.dispose();
                 setState(() {
@@ -337,50 +347,43 @@ void _loadInterstitialAd() {
 
       RewardedAd.load(
         adUnitId: AdHelper.rewardedAdUnitId,
-        request: AdRequest(
-          nonPersonalizedAds: !personalized,
-        ),
+        request: AdRequest(nonPersonalizedAds: !personalized),
         rewardedAdLoadCallback: RewardedAdLoadCallback(
           onAdLoaded: (RewardedAd ad) {
+            print('✅ RewardedAd loaded successfully');
+
+            // 미디에이션 어댑터 정보 확인
+            final responseInfo = ad.responseInfo;
+            print(
+              '📊 Mediation Adapter: ${responseInfo?.mediationAdapterClassName}',
+            );
+            print('📊 Response ID: ${responseInfo?.responseId}');
+
             setState(() {
               _rewardedAd = ad;
               _isRewardedAdLoaded = true;
             });
-            _rewardedAd!.fullScreenContentCallback = FullScreenContentCallback(
-              onAdDismissedFullScreenContent: (RewardedAd ad) {
-                ad.dispose();
-                setState(() {
-                  _isRewardedAdLoaded = false;
-                });
-                if (!adState.adsRemoved && !kDisableAdsForTesting) {
-                  _loadRewardedAd();
-                }
-              },
-              onAdFailedToShowFullScreenContent: (RewardedAd ad, AdError error) {
-                ad.dispose();
-                setState(() {
-                  _isRewardedAdLoaded = false;
-                });
-                if (!adState.adsRemoved && !kDisableAdsForTesting) {
-                  _loadRewardedAd();
-                }
-              },
-            );
           },
           onAdFailedToLoad: (LoadAdError error) {
-            print('RewardedAd failed to load: $error');
-            setState(() {
-              _isRewardedAdLoaded = false;
-            });
+            print('❌ RewardedAd failed to load: ${error.message}');
+            print('Error code: ${error.code}');
+            print('Domain: ${error.domain}');
+
+            // 미디에이션 관련 에러 정보
+            final responseInfo = error.responseInfo;
+            print('Response Info: ${responseInfo?.toString()}');
           },
         ),
       );
     });
   }
 
-void _showStatsWithAd() {
+  void _showStatsWithAd() {
     final adState = Provider.of<AdState>(context, listen: false);
-    if (adState.adsRemoved || kDisableAdsForTesting || !_isAdLoaded || _interstitialAd == null) {
+    if (adState.adsRemoved ||
+        kDisableAdsForTesting ||
+        !_isAdLoaded ||
+        _interstitialAd == null) {
       _navigateToStats();
       return;
     }
@@ -411,7 +414,10 @@ void _showStatsWithAd() {
   }
 
   void _navigateToStats() {
-    Navigator.push(context, MaterialPageRoute(builder: (context) => StatisticsPage()));
+    Navigator.push(
+      context,
+      MaterialPageRoute(builder: (context) => StatisticsPage()),
+    );
   }
 
   // 마인드맵 광고 및 내비게이션 함수 추가
@@ -429,23 +435,24 @@ void _showStatsWithAd() {
 
     showDialog(
       context: context,
-      builder: (context) => AlertDialog(
-        title: Text("마인드맵 보기"),
-        content: Text("마인드맵을 보기 위해 광고를 시청하시겠습니까?"),
-        actions: [
-          TextButton(
-            child: Text("아니요"),
-            onPressed: () => Navigator.pop(context),
+      builder:
+          (context) => AlertDialog(
+            title: Text("마인드맵 보기"),
+            content: Text("마인드맵을 보기 위해 광고를 시청하시겠습니까?"),
+            actions: [
+              TextButton(
+                child: Text("아니요"),
+                onPressed: () => Navigator.pop(context),
+              ),
+              TextButton(
+                child: Text("예: 시청하기"),
+                onPressed: () {
+                  Navigator.pop(context);
+                  _showRewardedAdAndNavigateToMindMap();
+                },
+              ),
+            ],
           ),
-          TextButton(
-            child: Text("예: 시청하기"),
-            onPressed: () {
-              Navigator.pop(context);
-              _showRewardedAdAndNavigateToMindMap();
-            },
-          ),
-        ],
-      ),
     );
   }
 
@@ -470,9 +477,7 @@ void _showStatsWithAd() {
   void _navigateToMindMap() {
     Navigator.push(
       context,
-      MaterialPageRoute(
-        builder: (context) => MindMapScreen(),
-      ),
+      MaterialPageRoute(builder: (context) => MindMapScreen()),
     );
   }
 
@@ -490,23 +495,24 @@ void _showStatsWithAd() {
 
     showDialog(
       context: context,
-      builder: (context) => AlertDialog(
-        title: Text("OX 퀴즈"),
-        content: Text("OX 퀴즈를 풀기 위해 광고를 시청하시겠습니까?"),
-        actions: [
-          TextButton(
-            child: Text("아니요"),
-            onPressed: () => Navigator.pop(context),
+      builder:
+          (context) => AlertDialog(
+            title: Text("OX 퀴즈"),
+            content: Text("OX 퀴즈를 풀기 위해 광고를 시청하시겠습니까?"),
+            actions: [
+              TextButton(
+                child: Text("아니요"),
+                onPressed: () => Navigator.pop(context),
+              ),
+              TextButton(
+                child: Text("예: 시청하기"),
+                onPressed: () {
+                  Navigator.pop(context);
+                  _showRewardedAdAndNavigateToOXQuiz();
+                },
+              ),
+            ],
           ),
-          TextButton(
-            child: Text("예: 시청하기"),
-            onPressed: () {
-              Navigator.pop(context);
-              _showRewardedAdAndNavigateToOXQuiz();
-            },
-          ),
-        ],
-      ),
     );
   }
 
@@ -531,9 +537,7 @@ void _showStatsWithAd() {
   void _navigateToOXQuiz() {
     Navigator.push(
       context,
-      MaterialPageRoute(
-        builder: (context) => OXQuizPage(category: "전체문제"),
-      ),
+      MaterialPageRoute(builder: (context) => OXQuizPage(category: "전체문제")),
     );
   }
 
@@ -542,8 +546,8 @@ void _showStatsWithAd() {
     final isDarkMode = Theme.of(context).brightness == Brightness.dark;
 
     // 광고제거 배너 표시 여부 결정
-  final adState = Provider.of<AdState>(context);
-  bool showBanner = !adState.adsRemoved;
+    final adState = Provider.of<AdState>(context);
+    bool showBanner = !adState.adsRemoved;
     return Scaffold(
       body: ThemedBackgroundWidget(
         isDarkMode: isDarkMode,
@@ -555,17 +559,14 @@ void _showStatsWithAd() {
               child: Column(
                 children: [
                   _buildModernHeader(isDarkMode),
-                  
+
                   if (_motivationalQuote.isNotEmpty)
                     _buildMotivationalCard(isDarkMode),
-                  
-                  Expanded(
-                    child: _buildMainContent(isDarkMode),
-                  ),
-                  
+
+                  Expanded(child: _buildMainContent(isDarkMode)),
+
                   // 광고제거 배너 표시
-                  if (showBanner)
-                    _buildModernBanner('광고 제거', isDarkMode),
+                  if (showBanner) _buildModernBanner('광고 제거', isDarkMode),
                 ],
               ),
             ),
@@ -582,22 +583,23 @@ void _showStatsWithAd() {
       child: Row(
         children: [
           Builder(
-            builder: (context) => GestureDetector(
-              onTap: () => Scaffold.of(context).openDrawer(),
-              child: Container(
-                padding: EdgeInsets.all(8),
-                decoration: BoxDecoration(
-                  color: Colors.white.withOpacity(0.2),
-                  borderRadius: BorderRadius.circular(12),
-                  border: Border.all(color: Colors.white.withOpacity(0.3)),
+            builder:
+                (context) => GestureDetector(
+                  onTap: () => Scaffold.of(context).openDrawer(),
+                  child: Container(
+                    padding: EdgeInsets.all(8),
+                    decoration: BoxDecoration(
+                      color: Colors.white.withOpacity(0.2),
+                      borderRadius: BorderRadius.circular(12),
+                      border: Border.all(color: Colors.white.withOpacity(0.3)),
+                    ),
+                    child: Icon(
+                      Icons.menu_rounded,
+                      color: isDarkMode ? Colors.white : Colors.black87,
+                      size: 24,
+                    ),
+                  ),
                 ),
-                child: Icon(
-                  Icons.menu_rounded,
-                  color: isDarkMode ? Colors.white : Colors.black87,
-                  size: 24,
-                ),
-              ),
-            ),
           ),
           SizedBox(width: 16),
           Expanded(
@@ -616,7 +618,10 @@ void _showStatsWithAd() {
                 Text(
                   '합격을 향한 여정을 시작하세요',
                   style: TextStyle(
-                    color: isDarkMode ? Colors.white.withOpacity(0.8) : Colors.black54,
+                    color:
+                        isDarkMode
+                            ? Colors.white.withOpacity(0.8)
+                            : Colors.black54,
                     fontSize: 14,
                     fontWeight: FontWeight.w400,
                   ),
@@ -642,9 +647,17 @@ void _showStatsWithAd() {
       margin: EdgeInsets.symmetric(horizontal: 20, vertical: 8),
       padding: EdgeInsets.all(20),
       decoration: BoxDecoration(
-        color: isDarkMode ? Colors.white.withOpacity(0.15) : Colors.white.withOpacity(0.7),
+        color:
+            isDarkMode
+                ? Colors.white.withOpacity(0.15)
+                : Colors.white.withOpacity(0.7),
         borderRadius: BorderRadius.circular(20),
-        border: Border.all(color: isDarkMode ? Colors.white.withOpacity(0.2) : Colors.black.withOpacity(0.1)),
+        border: Border.all(
+          color:
+              isDarkMode
+                  ? Colors.white.withOpacity(0.2)
+                  : Colors.black.withOpacity(0.1),
+        ),
         boxShadow: [
           BoxShadow(
             color: Colors.black.withOpacity(0.1),
@@ -691,7 +704,7 @@ void _showStatsWithAd() {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           SizedBox(height: 20),
-          
+
           Text(
             '학습 메뉴',
             style: TextStyle(
@@ -701,11 +714,11 @@ void _showStatsWithAd() {
             ),
           ),
           SizedBox(height: 16),
-          
+
           _buildMainFeatureCards(),
-          
+
           SizedBox(height: 24),
-          
+
           Text(
             '추가 기능',
             style: TextStyle(
@@ -715,9 +728,9 @@ void _showStatsWithAd() {
             ),
           ),
           SizedBox(height: 16),
-          
+
           _buildAdditionalFeatureCards(),
-          
+
           SizedBox(height: 20),
         ],
       ),
@@ -734,7 +747,13 @@ void _showStatsWithAd() {
                 title: '연도별\n문제풀기',
                 icon: Icons.calendar_month_rounded,
                 color: Color(0xFF00897B),
-                onTap: () => Navigator.push(context, MaterialPageRoute(builder: (context) => QuestionSelectPage())),
+                onTap:
+                    () => Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => QuestionSelectPage(),
+                      ),
+                    ),
               ),
             ),
             SizedBox(width: 12),
@@ -743,7 +762,13 @@ void _showStatsWithAd() {
                 title: '과목별\n문제풀기',
                 icon: Icons.library_books_rounded,
                 color: Color(0xFF1E88E5),
-                onTap: () => Navigator.push(context, MaterialPageRoute(builder: (context) => CategorySelectPage())),
+                onTap:
+                    () => Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => CategorySelectPage(),
+                      ),
+                    ),
               ),
             ),
           ],
@@ -756,7 +781,13 @@ void _showStatsWithAd() {
                 title: '랜덤\n문제풀기',
                 icon: Icons.shuffle_rounded,
                 color: Color(0xFFFB8C00),
-                onTap: () => Navigator.push(context, MaterialPageRoute(builder: (context) => RandomQuestionSelectPage())),
+                onTap:
+                    () => Navigator.push(
+                      context,
+                      MaterialPageRoute(
+                        builder: (context) => RandomQuestionSelectPage(),
+                      ),
+                    ),
               ),
             ),
             SizedBox(width: 12),
@@ -776,86 +807,91 @@ void _showStatsWithAd() {
   }
 
   Widget _buildAdditionalFeatureCards() {
-  return Column(
-    children: [
-      _buildWideFeatureCard(
-        title: '용어사전',
-        subtitle: '핵심 용어를 학습하고 암기하세요',
-        icon: Icons.menu_book_rounded,
-        color: Color(0xFF6366F1),
-        onTap: () => Navigator.push(context, MaterialPageRoute(builder: (context) => DictionarySelectPage())),
-      ),
-      SizedBox(height: 12),
-      _buildWideFeatureCard(
-        title: '기출 음성듣기',
-        subtitle: '이동 중에도 학습하세요',
-        icon: Icons.headphones_rounded,
-        color: Color(0xFF4CAF50),
-        onTap: () => Navigator.push(context, MaterialPageRoute(builder: (context) => AudioSelectPage())),
-      ),
-      SizedBox(height: 12),
-      _buildWideFeatureCard(
-        title: '핵심강의 듣기',
-        subtitle: '핵심 내용을 빠르게 습득',
-        icon: Icons.lightbulb_outline_rounded,
-        color: Color(0xFF5E35B1),
-        onTap: () => Navigator.push(context, MaterialPageRoute(builder: (context) => SummarySelectPage())),
-      ),
+    return Column(
+      children: [
+        _buildWideFeatureCard(
+          title: '용어사전',
+          subtitle: '핵심 용어를 학습하고 암기하세요',
+          icon: Icons.menu_book_rounded,
+          color: Color(0xFF6366F1),
+          onTap:
+              () => Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => DictionarySelectPage()),
+              ),
+        ),
+        SizedBox(height: 12),
+        _buildWideFeatureCard(
+          title: '기출 음성듣기',
+          subtitle: '이동 중에도 학습하세요',
+          icon: Icons.headphones_rounded,
+          color: Color(0xFF4CAF50),
+          onTap:
+              () => Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => AudioSelectPage()),
+              ),
+        ),
+        SizedBox(height: 12),
+        _buildWideFeatureCard(
+          title: '핵심강의 듣기',
+          subtitle: '핵심 내용을 빠르게 습득',
+          icon: Icons.lightbulb_outline_rounded,
+          color: Color(0xFF5E35B1),
+          onTap:
+              () => Navigator.push(
+                context,
+                MaterialPageRoute(builder: (context) => SummarySelectPage()),
+              ),
+        ),
 
-            SizedBox(height: 12),
-_buildWideFeatureCard(
-  title: '미용사(네일) 실기준비 앱 다운',
-  subtitle: '실기 시험 준비도 완벽하게',
-  icon: Icons.download_rounded,
-  color: Color(0xFF9C27B0),
-  onTap: () async {
-    // Firebase Analytics 이벤트 로깅
-    try {
-      await FirebaseAnalytics.instance.logEvent(
-        name: 'nail_app_download_click',
-        parameters: {
-          'button_location': 'home_screen',
-          'user_action': 'tap',
-          'timestamp': DateTime.now().toIso8601String(),
-        },
-      );
-    } catch (e) {
-      // 에러 발생 시에도 URL 열기는 계속 진행
-    }
-    
-    const url = 'https://apps.apple.com/app/id6752212066';
-    
-    try {
-      final uri = Uri.parse(url);
-      
-      // 앱스토어 열기
-      await launchUrl(
-        uri,
-        mode: LaunchMode.externalApplication,
-      );
-      
-      // URL 열기 성공 시 추가 Analytics 로깅
-      await FirebaseAnalytics.instance.logEvent(
-        name: 'nail_app_store_opened',
-        parameters: {
-          'url': url,
-          'success': 'true',
-        },
-      );
-    } catch (e) {
-      // 에러 시 Analytics만 로깅 (사용자에게는 표시하지 않음)
-      await FirebaseAnalytics.instance.logEvent(
-        name: 'nail_app_download_error',
-        parameters: {
-          'error_message': e.toString(),
-        },
-      );
-    }
-  },
-),
-    ],
-  );
-}
+        SizedBox(height: 12),
+        _buildWideFeatureCard(
+          title: '미용사(네일) 실기준비 앱 다운',
+          subtitle: '실기 시험 준비도 완벽하게',
+          icon: Icons.download_rounded,
+          color: Color(0xFF9C27B0),
+          onTap: () async {
+            // Firebase Analytics 이벤트 로깅
+            try {
+              await FirebaseAnalytics.instance.logEvent(
+                name: 'nail_app_download_click',
+                parameters: {
+                  'button_location': 'home_screen',
+                  'user_action': 'tap',
+                  'timestamp': DateTime.now().toIso8601String(),
+                },
+              );
+            } catch (e) {
+              // 에러 발생 시에도 URL 열기는 계속 진행
+            }
+
+            const url = 'https://apps.apple.com/app/id6752212066';
+
+            try {
+              final uri = Uri.parse(url);
+
+              // 앱스토어 열기
+              await launchUrl(uri, mode: LaunchMode.externalApplication);
+
+              // URL 열기 성공 시 추가 Analytics 로깅
+              await FirebaseAnalytics.instance.logEvent(
+                name: 'nail_app_store_opened',
+                parameters: {'url': url, 'success': 'true'},
+              );
+            } catch (e) {
+              // 에러 시 Analytics만 로깅 (사용자에게는 표시하지 않음)
+              await FirebaseAnalytics.instance.logEvent(
+                name: 'nail_app_download_error',
+                parameters: {'error_message': e.toString()},
+              );
+            }
+          },
+        ),
+      ],
+    );
+  }
+
   Widget _buildFeatureCard({
     required String title,
     required IconData icon,
@@ -869,10 +905,7 @@ _buildWideFeatureCard(
         height: 120,
         decoration: BoxDecoration(
           gradient: LinearGradient(
-            colors: [
-              color, 
-              Color.lerp(color, Colors.black, 0.2)!
-            ],
+            colors: [color, Color.lerp(color, Colors.black, 0.2)!],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
           ),
@@ -888,10 +921,7 @@ _buildWideFeatureCard(
         child: Container(
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(20),
-            border: Border.all(
-              color: Colors.white.withOpacity(0.2),
-              width: 1,
-            ),
+            border: Border.all(color: Colors.white.withOpacity(0.2), width: 1),
           ),
           child: Stack(
             children: [
@@ -918,11 +948,7 @@ _buildWideFeatureCard(
                         color: Colors.white.withOpacity(0.2),
                         borderRadius: BorderRadius.circular(12),
                       ),
-                      child: Icon(
-                        icon,
-                        color: Colors.white,
-                        size: 24,
-                      ),
+                      child: Icon(icon, color: Colors.white, size: 24),
                     ),
                     Spacer(),
                     Text(
@@ -934,9 +960,7 @@ _buildWideFeatureCard(
                         height: 1.2,
                       ),
                     ),
-                    if (isSpecial) ...[
-                      SizedBox(height: 4),
-                    ],
+                    if (isSpecial) ...[SizedBox(height: 4)],
                   ],
                 ),
               ),
@@ -968,7 +992,10 @@ _buildWideFeatureCard(
   Widget _buildModernBanner(String bannerText, bool isDarkMode) {
     return GestureDetector(
       onTap: () {
-        Navigator.push(context, MaterialPageRoute(builder: (context) => AdRemovePage())).then((_) {
+        Navigator.push(
+          context,
+          MaterialPageRoute(builder: (context) => AdRemovePage()),
+        ).then((_) {
           _initializePurchaseStatus(); // 광고제거 페이지에서 돌아온 후 상태 업데이트
         });
       },
@@ -977,10 +1004,7 @@ _buildWideFeatureCard(
         padding: EdgeInsets.symmetric(vertical: 16, horizontal: 20),
         decoration: BoxDecoration(
           gradient: LinearGradient(
-            colors: [
-              Color(0xFFD4AF37),
-              Color(0xFFDAA520),
-            ],
+            colors: [Color(0xFFD4AF37), Color(0xFFDAA520)],
             begin: Alignment.centerLeft,
             end: Alignment.centerRight,
           ),
@@ -1046,9 +1070,10 @@ _buildWideFeatureCard(
       child: Container(
         decoration: BoxDecoration(
           gradient: LinearGradient(
-            colors: isDarkMode
-                ? [Color(0xFF2C2C2C), Color(0xFF3E3E3E)]
-                : [Color(0xFFF8F9FA), Color(0xFFE9ECEF)],
+            colors:
+                isDarkMode
+                    ? [Color(0xFF2C2C2C), Color(0xFF3E3E3E)]
+                    : [Color(0xFFF8F9FA), Color(0xFFE9ECEF)],
             begin: Alignment.topCenter,
             end: Alignment.bottomCenter,
           ),
@@ -1059,10 +1084,7 @@ _buildWideFeatureCard(
             DrawerHeader(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
-                  colors: [
-                    Colors.white.withOpacity(0.1),
-                    Colors.transparent,
-                  ],
+                  colors: [Colors.white.withOpacity(0.1), Colors.transparent],
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
                 ),
@@ -1094,10 +1116,7 @@ _buildWideFeatureCard(
                   ),
                   Text(
                     '기출문제 학습 앱',
-                    style: TextStyle(
-                      color: Colors.white70,
-                      fontSize: 14,
-                    ),
+                    style: TextStyle(color: Colors.white70, fontSize: 14),
                   ),
                 ],
               ),
@@ -1126,9 +1145,25 @@ _buildWideFeatureCard(
               isDarkMode: isDarkMode,
               onTap: () {
                 Navigator.pop(context);
-                Navigator.push(context, MaterialPageRoute(builder: (context) => AdRemovePage())).then((_) {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => AdRemovePage()),
+                ).then((_) {
                   _initializePurchaseStatus();
                 });
+              },
+            ),
+            // home.dart의 drawer에 추가
+            _buildDrawerItem(
+              icon: Icons.bug_report,
+              title: '미디에이션 테스트',
+              isDarkMode: isDarkMode,
+              onTap: () {
+                Navigator.pop(context);
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(builder: (context) => MediationTestPage()),
+                );
               },
             ),
             _buildDrawerItem(
@@ -1140,7 +1175,10 @@ _buildWideFeatureCard(
                 Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (context) => SettingPage(onThemeChanged: widget.onThemeChanged ?? (mode) {}),
+                    builder:
+                        (context) => SettingPage(
+                          onThemeChanged: widget.onThemeChanged ?? (mode) {},
+                        ),
                   ),
                 );
               },
@@ -1161,10 +1199,15 @@ _buildWideFeatureCard(
       leading: Container(
         padding: EdgeInsets.all(8),
         decoration: BoxDecoration(
-          color: isDarkMode ? Colors.white.withOpacity(0.1) : Colors.grey.shade200,
+          color:
+              isDarkMode ? Colors.white.withOpacity(0.1) : Colors.grey.shade200,
           borderRadius: BorderRadius.circular(8),
         ),
-        child: Icon(icon, color: isDarkMode ? Colors.white : Colors.black87, size: 20),
+        child: Icon(
+          icon,
+          color: isDarkMode ? Colors.white : Colors.black87,
+          size: 20,
+        ),
       ),
       title: Text(
         title,
